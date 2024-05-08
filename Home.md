@@ -39,9 +39,15 @@ Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr 
 
 ## Algorithmus Kategorie: MOD 10
 
-### CAS
+### CAS-Nummer
 
 - [CAS(Chemical Abstracts Service)-Registernummer](https://de.wikipedia.org/wiki/CAS-Nummer)
+
+## Algorithmus Kategorie: MOD 11
+
+### EG-Nummer (EC number)
+
+- [EG-Stoff-Inventar des Europäischen Chemikalienrechts](https://de.wikipedia.org/wiki/EG-Nummer)
 
 ## Algorithmus Kategorie: MOD 10 (Luhn)
 
