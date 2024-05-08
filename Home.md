@@ -49,6 +49,10 @@ Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr 
 
 - [EG-Stoff-Inventar des Europäischen Chemikalienrechts](https://de.wikipedia.org/wiki/EG-Nummer)
 
+### EG-Index-Nummer
+
+- [EG-Index-Nummer für Gefahrstoffe](https://de.wikipedia.org/wiki/EG-Index-Nummer)
+
 ## Algorithmus Kategorie: MOD 10 (Luhn)
 
 ### SIRENE
