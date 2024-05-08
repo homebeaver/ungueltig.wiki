@@ -31,9 +31,17 @@ Das Validieren von Postleitzahlen und Telefonnummern ist anspruchsvoll, weil es 
 
 Im Zahlungsverkehr ist eine Validierung unerlässlich. Mit der Globalisierung wurde die IBAN eingeführt, die inzwischen ein europäischer Exportschlager geworden ist. In fast 80 Ländern gibt es sie:
 
+- [IBAN](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer#Pr%C3%BCfsumme)
+
 # Codes mit Prüfziffern
 
 Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr gezielter Fälschungen geeignet.
+
+## Algorithmus Kategorie: MOD 10
+
+### CAS
+
+- [CAS(Chemical Abstracts Service)-Registernummer](https://de.wikipedia.org/wiki/CAS-Nummer)
 
 ## Algorithmus Kategorie: MOD 10 (Luhn)
 
