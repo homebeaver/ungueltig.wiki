@@ -41,7 +41,10 @@ Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr 
 
 ### CAS-Nummer
 
-- [CAS(Chemical Abstracts Service)-Registernummer](https://de.wikipedia.org/wiki/CAS-Nummer)
+- [CAS(Chemical Abstracts Service)-Registernummer (de.wikipedia)](https://de.wikipedia.org/wiki/CAS-Nummer)
+- https://commonchemistry.cas.org/api-overview
+- Beispiel: https://commonchemistry.cas.org/detail?cas_rn=58-08-2
+- https://commonchemistry.cas.org/api/search?q=water
 
 ## Algorithmus Kategorie: MOD 11
 
