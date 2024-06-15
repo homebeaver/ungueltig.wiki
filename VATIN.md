@@ -6,10 +6,13 @@ Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format d
 [[image/viesDE999999995.PNG]]
 Beispiele `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
 
+Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des Unternehmens angezeigt.  
+[[image/viesFRK7399859412.PNG]]
+
 - [VATIN (wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
-pro Land Name, Format, Beispiele, PZ-Verfahren // TODO
+pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO
 
 ### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
 USt-IdNr. DE neun, nur Ziffern 
