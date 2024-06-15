@@ -2,7 +2,9 @@
 
 ## VAT identification number (VATIN)
 
-Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren und eine eigene Benennung. Einheitlich ist die [Gültigkeitsprüfung](https://ec.europa.eu/taxation_customs/vies/#/vat-validation), die die EU im MwSt-Informationsaustauschsystem ([MIAS](https://de.wikipedia.org/wiki/Mehrwertsteuer-Informationsaustauschsystem)) anbietet. Mit MIAS-[VIES](https://en.wikipedia.org/wiki/VAT_Information_Exchange_System) werden MwSt-Nummern nicht nur validiert, es wird auch deren Gültigkeit festgestellt. Beispiele `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
+Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren und eine eigene Benennung. Einheitlich ist die [Gültigkeitsprüfung](https://ec.europa.eu/taxation_customs/vies/#/vat-validation), die die EU im MwSt-Informationsaustauschsystem ([MIAS](https://de.wikipedia.org/wiki/Mehrwertsteuer-Informationsaustauschsystem)) anbietet. Mit MIAS-[VIES](https://en.wikipedia.org/wiki/VAT_Information_Exchange_System) werden MwSt-Nummern nicht nur validiert, es wird auch deren Gültigkeit festgestellt. 
+[[image/viesDE999999995.PNG]]
+Beispiele `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
 
 - [VATIN (wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
