@@ -11,4 +11,5 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 Verfahren veröffentlicht in bgbl1993s0726.pdf 
 Bundesgesetzblatt Jahrgang 1993, Teil I (ZMDV), Seite 736, Anlage 3 (zu § 9)
+[[image/ZMDV1993Anlage3.PNG]]
 
