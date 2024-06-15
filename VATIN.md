@@ -9,7 +9,7 @@ Beispiele `DE 128514248` ist gültig während `DE 999999995` valide aber nicht g
 Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des Unternehmens angezeigt.  
 [[image/viesFRK7399859412.PNG]]
 
-- [VATIN (wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
+- [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO
@@ -19,9 +19,23 @@ Land:| Bezeichnung (kurz): | Format:
 AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n 
 DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n 
 FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999
+IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n
 
 ### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
 USt-IdNr. DE neun, nur Ziffern 
 
 ### FRANKREICH le numéro d’identification à la taxe sur la valeur ajoutée 
 keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
+
+### ITALIEN il numero di registrazione IVA 
+P.IVA IT elf, nur Ziffern 
+
+Partita IVA (IVA = Imposta sul Valore Aggiunto) 
+
+Beispiel: `IT 00950501007` - gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
+
+    x1-7 darf nicht 000000 sein
+    y1-3 = 001-100, 120, 121
+
+11 digits (the first 7 digits is a progressive number, the following 3 means the province of residence, the last digit is a check number 
+- [Luhn's Algorithm](https://en.wikipedia.org/wiki/Luhn_algorithm) nach [(en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
