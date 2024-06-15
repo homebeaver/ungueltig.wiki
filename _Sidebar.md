@@ -2,4 +2,4 @@
 # Codes mit Prüfziffern
 ## Kreditkarten
 ## IBAN
-## [[Umsatzsteuer-Identifikationsnummer|VATIN]]
+## [[VAT-Identifikationsnummer|VATIN]]
