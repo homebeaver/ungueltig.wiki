@@ -14,6 +14,12 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO
 
+Land:| Bezeichnung (kurz): | Format: 
+-- | --------------------- | --------
+AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n 
+DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n 
+FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999
+
 ### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
 USt-IdNr. DE neun, nur Ziffern 
 
