@@ -14,7 +14,7 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
-pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO
+pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO https://de.wikipedia.org/wiki/Security_through_obscurity
 
 Land:| Bezeichnung (kurz): | Format: 
 -- | --------------------- | --------
