@@ -4,9 +4,9 @@
 
 Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren und eine eigene Benennung. Einheitlich ist die [Gültigkeitsprüfung](https://ec.europa.eu/taxation_customs/vies/#/vat-validation), die die EU im MwSt-Informationsaustauschsystem ([MIAS](https://de.wikipedia.org/wiki/Mehrwertsteuer-Informationsaustauschsystem)) anbietet. Mit MIAS-[VIES](https://en.wikipedia.org/wiki/VAT_Information_Exchange_System) werden MwSt-Nummern nicht nur validiert, es wird auch deren Gültigkeit festgestellt. MIAS ist eine Suchmaschine, sie ruft MwSt-Registrierungsdaten aus den Datenbanken der EU-Länder ab.
 [[image/viesDE999999995.PNG]]
-Beispiele `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
+Beispiele: `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
 
-Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des Unternehmens angezeigt.  
+Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des Unternehmens angezeigt. Wenn diese Angaben nicht erscheinen, bedeutet dies, dass der betreffende Staat diese Daten nicht zur Anzeige freigegeben hat.
 [[image/viesFRK7399859412.PNG]]
 
 - [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
