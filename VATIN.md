@@ -8,8 +8,10 @@ Beispiele: `DE 128514248` ist gültig während `DE 999999995` valide aber nicht 
 
 Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des Unternehmens angezeigt. Wenn diese Angaben nicht erscheinen, bedeutet dies, dass der betreffende Staat diese Daten nicht zur Anzeige freigegeben hat.
 [[image/viesFRK7399859412.PNG]]
+<!--- siehe FAQ Q17 --->
 
 - [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
+- [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO
