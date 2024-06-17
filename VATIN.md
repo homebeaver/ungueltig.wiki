@@ -20,7 +20,7 @@ pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder 
 Land:| Bezeichnung (kurz): | Format: | Details:
 -- | --------------------- | -------- | ---
 AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n | [[VATIN_AT]] 
-DE | [[Umsatzsteuer-Identifikationsnummer (USt-IdNr)| VATIN_DE]] | 99999999n | [[VATIN_DE]]
+DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr) | 99999999n | [[VATIN_DE]]
 FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999
 IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n
 
