@@ -17,10 +17,10 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO https://de.wikipedia.org/wiki/Security_through_obscurity
 
-Land:| Bezeichnung (kurz): | Format: 
--- | --------------------- | --------
-AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n 
-DE | [[Umsatzsteuer-Identifikationsnummer (USt-IdNr)|VATIN-DE]] | 99999999n 
+Land:| Bezeichnung (kurz): | Format: | Details:
+-- | --------------------- | -------- | ---
+AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n | [[VATIN-AT]] 
+DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr) | 99999999n | [[VATIN-DE]]
 FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999
 IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n
 
