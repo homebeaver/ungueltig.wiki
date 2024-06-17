@@ -2,11 +2,17 @@
 
 ### ITALIEN il numero di registrazione IVA 
 
-P.IVA IT elf, nur Ziffern 
+#### Abkürzung 
 
-Partita IVA (IVA = Imposta sul Valore Aggiunto) 
+P.IVA : Partita IVA (IVA = Imposta sul Valore Aggiunto) 
 
-Beispiel: `IT 00950501007` - gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
+#### Beispiele
+
+`IT 00950501007` - gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
+
+#### Länge, Format, Algorithmus 
+
+elf, nur Ziffern
 
     x1-7 darf nicht 000000 sein
     y1-3 = 001-100, 120, 121
