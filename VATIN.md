@@ -21,11 +21,10 @@ Land:| Bezeichnung (kurz): | Format: | Details:
 -- | --------------------- | -------- | ---
 AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n | [[VATIN_AT]] 
 DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr) | 99999999n | [[VATIN_DE]]
-FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999
-IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n
+FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999 | [[VATIN_FR]]
+IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n | [[VATIN_IT]]
 
-### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
-USt-IdNr. DE neun, nur Ziffern 
+### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
 
 ### FRANKREICH le numéro d’identification à la taxe sur la valeur ajoutée 
 keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
