@@ -12,6 +12,7 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 
 - [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
+- [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO https://de.wikipedia.org/wiki/Security_through_obscurity
