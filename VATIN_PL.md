@@ -4,7 +4,7 @@
 
 #### Abkürzung 
 
-NIP : Partita IVA (IVA = Imposta sul Valore Aggiunto) 
+NIP :  
 
 #### Beispiele
 
