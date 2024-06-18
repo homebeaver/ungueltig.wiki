@@ -23,7 +23,7 @@ AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n   | 
 DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n   | [[VATIN_DE]]
 FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999 | [[VATIN_FR]]
 IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n | [[VATIN_IT]]
-PL | POLEN Numer identyfikacji podatkowej (NIP)                 | 999999999n  | [[VATIN_PL]]
+PL | Numer identyfikacji podatkowej (NIP)                       | 999999999n  | [[VATIN_PL]]
 
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
 
