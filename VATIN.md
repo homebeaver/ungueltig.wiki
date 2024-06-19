@@ -17,13 +17,14 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 
 pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder nicht) // TODO https://de.wikipedia.org/wiki/Security_through_obscurity
 
-Land:| Bezeichnung (kurz): | Format:  | Details:
--- | --------------------- | -------- | ---
-AT | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n   | [[VATIN_AT]] 
-DE | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n   | [[VATIN_DE]]
-FR | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999 | [[VATIN_FR]]
-IT | il numero di registrazione IVA (P.IVA)                     | 9999999999n | [[VATIN_IT]]
-PL | Numer identyfikacji podatkowej (NIP)                       | 999999999n  | [[VATIN_PL]]
+Landdetails: | Bezeichnung (kurz): | Format:  | Algorithmus Kategorie:
+------------ | ------------------- | -------- | ---
+[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n   | MODULUS_10 Variante
+[[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 09999999nn  | MODULUS_97
+[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n   | MODULUS_10+MODULUS_11 
+[[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999 | MODULUS_97
+[[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 9999999999n | LUHN
+[[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 999999999n  | MODULUS_11
 
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
 
