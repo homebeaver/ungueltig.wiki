@@ -19,12 +19,13 @@ pro Land Name, Format, Beispiele (mit Adresse?), PZ-Verfahren (öffentlich oder 
 
 Landdetails: | Bezeichnung (kurz): | Format:  | Algorithmus Kategorie:
 ------------ | ------------------- | -------- | ---
-[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U9999999n   | MODULUS_10 Variante
-[[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 09999999nn  | MODULUS_97
-[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 99999999n   | MODULUS_10+MODULUS_11 
-[[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa999999999 | MODULUS_97
-[[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 9999999999n | LUHN
-[[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 999999999n  | MODULUS_11
+[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U1234567n   | MOD 10 Variante
+[[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678nn  | MOD 97
+[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | MOD 10 + MOD 11 
+[[VATIN_DK]] | Nmomsregistreringsnummer (SE-nr.)                          | 12345678    | MOD 11 
+[[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
+[[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n | LUHN
+[[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n  | MOD 11
 
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
 
