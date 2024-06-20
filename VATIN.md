@@ -37,9 +37,4 @@ keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein B
 
 ### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
 
-### NORDIRLAND value added tax registration number (VAT Reg.No.)
-
-XI neun oder zwölf, nur Ziffern 
-für Verwaltungen und Gesund- 
-heitswesen: fünf, die ersten zwei 
-Stellen GD oder HA; 
+### [[NORDIRLAND value added tax registration number|VATIN_XI]]
