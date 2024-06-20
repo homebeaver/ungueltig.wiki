@@ -9,6 +9,9 @@ Seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und 
 - VAT Reg.No.
 
 #### Beispiele
+VAT Mod 97 :  562 2359 45
+
+VAT Mod 9755 : 562 2359 87
 
 #### Format
 
@@ -18,6 +21,8 @@ für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder H
 Das ist doch widersprüchlich, was ??? da schreibt!
 
 In der AT-Doku steht das noch das GB-Format. MOD97!
+
+UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum 10 March 2009.ppt
 
 #### Prüfziffer
 
