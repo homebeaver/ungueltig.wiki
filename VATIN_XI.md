@@ -12,6 +12,8 @@ Seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und 
 
 XI 366303068 : gültig https://www.donnellygroup.co.uk/ Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068
 
+XI 174918964 : ungültig https://www.respond.co.uk/ VAT Number GB 174 9189 64
+
 XI 434031494 : valide, aber nicht gültig (aus AT-Doku)
 
 VAT Mod 97 :  562 2359 45
