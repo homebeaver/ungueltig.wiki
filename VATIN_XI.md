@@ -1,15 +1,22 @@
 <!--- ### VATIN_XI --->
 
-### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
-USt-IdNr. DE neun, nur Ziffern 
+### NORDIRLAND value added tax registration number
 
-Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer) ist eine eigenständige Nummer, die Unternehmen in Deutschland zusätzlich zur Steuernummer vom [BZSt](https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/Vergabe_USt_IdNr/vergabe_ust_idnr_node.html) erteilt wird. Die Identifikationsnummer dient zur Abwicklung des Waren- und Dienstleistungsverkehrs innerhalb der EU. 
+Seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die Nummer beginnt mit dem Ländercode. Nordirland hat aber Keins, daher wird XI verwendet.
+
+#### Abkürzungen
+
+- VAT Reg.No.
 
 #### Beispiele
 
+#### Format
+
+XI neun oder zwölf, nur Ziffern 
+für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA; 
+
+Das ist doch widersprüchlich, was ??? da schreibt!
+
 #### Prüfziffer
 
-Verfahren veröffentlicht in bgbl1993s0726.pdf 
-[Bundesgesetzblatt Jahrgang 1993, Teil I (ZMDV), Seite 726ff](https://dejure.org/BGBl/1993/BGBl._I_S._726)
-[[image/ZMDV1993Anlage3.PNG]]
 
