@@ -18,14 +18,18 @@ VAT Mod 97 :  562 2359 45
 
 VAT Mod 9755 : 562 2359 87
 
-#### Format
+#### Formate (Länge)
 
-XI neun oder zwölf, nur Ziffern 
-für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA; 
-
-Das ist doch widersprüchlich, was das bzst.de da schreibt!
+- XI + neun oder zwölf, nur Ziffern 
+- für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA; 
+Das ist doch widersprüchlich, was das bzst.de da schreibt! en-wiki: The current modulus-97 series ran out during 2010, so a parallel series of numbers was introduced from November 2009 for new registrations, restarting at 100 nnnn nn and following the same format but with the last two digits derived from an alternative algorithm known as "9755"
 
 In der AT-Doku steht noch das GB-Format. MOD97!
+
+Format 1 : This format applies to Government departments and Health authorities. Also GD123 oder HA567. Wo bleibt die PZ? Das klärt en-wiki:
+The GD and HA formats may also be formatted as GB888 8xxx yy for EU compatibility, where xxx is the 3-digit number from the short format and yy is the 2-digit modulus-97 check number.
+
+Format 2 : This format applies to all others 
 
 UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum 10 March 2009.ppt
 
