@@ -10,7 +10,8 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 [[image/viesFRK7399859412.PNG]]
 <!--- siehe FAQ Q17 --->
 
-- [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
+- [VATIN (en wikipedia) mit Algorithmen](https://en.wikipedia.org/wiki/VAT_identification_number)
+- http://sima.cat/nif.php - mit Algorithmen
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
 - [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
 - [USt-IdNr in den EU-Mitgliedstaaten](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
