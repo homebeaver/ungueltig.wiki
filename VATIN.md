@@ -26,6 +26,7 @@ Landdetails: | Bezeichnung (kurz): | Format:  | Algorithmus Kategorie:
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n | LUHN
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n  | MOD 11
+[[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 123456789n  | ??
 
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
 
@@ -35,3 +36,10 @@ keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein B
 ### [[ITALIEN il numero di registrazione IVA|VATIN_IT]] 
 
 ### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
+
+### NORDIRLAND value added tax registration number (VAT Reg.No.)
+
+XI neun oder zwölf, nur Ziffern 
+für Verwaltungen und Gesund- 
+heitswesen: fünf, die ersten zwei 
+Stellen GD oder HA; 
