@@ -18,9 +18,9 @@ VAT Mod 9755 : 562 2359 87
 XI neun oder zwölf, nur Ziffern 
 für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA; 
 
-Das ist doch widersprüchlich, was ??? da schreibt!
+Das ist doch widersprüchlich, was das bzst.de da schreibt!
 
-In der AT-Doku steht das noch das GB-Format. MOD97!
+In der AT-Doku steht noch das GB-Format. MOD97!
 
 UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum 10 March 2009.ppt
 
