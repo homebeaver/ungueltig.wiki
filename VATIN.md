@@ -11,6 +11,7 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 <!--- siehe FAQ Q17 --->
 
 - [VATIN (en wikipedia) mit Algorithmen](https://en.wikipedia.org/wiki/VAT_identification_number)
+- http://www.pruefziffernberechnung.de/ - mit Algorithmen 
 - http://sima.cat/nif.php - mit Algorithmen
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
 - [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
