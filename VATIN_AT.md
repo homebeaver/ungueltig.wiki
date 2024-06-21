@@ -1,12 +1,12 @@
 <!--- ### VATIN_AT --->
 
-### IRLAND value added tax identification number
+### ÖSTERREICH Umsatzsteuer-Identifikationsnummer (UID-Nr)
  
 xxx
 
 #### Abkürzungen
 
-- VAT No
+- UID-Nr
 
 #### Name und die Adresse freigegeben 
 JA
