@@ -8,6 +8,8 @@ xxx
 
 - VAT No
 
+#### Name und die Adresse freigegeben 
+JA
 #### Beispiele
 
 IE 9700053D : APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, HOLLYHILL, CORK, CORK
@@ -18,6 +20,8 @@ IE 9700053D : APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE,
 oder 
 - neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , 9. Stelle Buchstaben von A bis I
 
-#### Prüfziffer
+#### Prüfzeichensystem
+
+Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 
