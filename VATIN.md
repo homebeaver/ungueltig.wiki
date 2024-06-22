@@ -24,6 +24,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U1234567n   | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678nn  | MOD 97
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | MOD 10 + MOD 11 
+[[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
 [[VATIN_IE]] | value added tax identification number (VAT No)             | 1234567aX   | MOD 23
@@ -32,6 +33,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn  | MOD 97
 
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
+
+### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]]
 
 ### FRANKREICH le numéro d’identification à la taxe sur la valeur ajoutée 
 keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
