@@ -41,3 +41,6 @@ keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein B
 ### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
 
 ### [[NORDIRLAND value added tax registration number|VATIN_XI]]
+
+### [[ÖSTERREICH Umsatzsteueridentifikationsnummer|VATIN_AT]]
+
