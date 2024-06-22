@@ -8,7 +8,7 @@ xxx
 
 - UID-Nr.
 
-#### Name und die Adresse freigegeben 
+#### Name und Adresse freigegeben 
 JA
 #### Beispiele
 
