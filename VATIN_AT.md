@@ -12,7 +12,7 @@ xxx
 JA
 #### Beispiele
 
-- AT U54065602 : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
+- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
 - AT U13585627 : valide, aber ungültig 
 
 #### Länge und Formate
