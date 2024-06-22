@@ -1,12 +1,12 @@
 <!--- ### VATIN_FI --->
 
-### todo Umsatzsteueridentifikationsnummer
+### Arvonlisâverorekisterointi-numero
  
 xxx
 
 #### Abkürzungen
 
-- UID-Nr.
+- ALV-NRO
 
 #### Name und die Adresse freigegeben 
 JA
@@ -21,7 +21,7 @@ JA
 
 #### Prüfzeichensystem
 
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
