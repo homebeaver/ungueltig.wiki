@@ -2,7 +2,7 @@
 
 ## VAT identification number (VATIN)
 
-Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren und eine eigene Benennung. Einheitlich ist die [Gültigkeitsprüfung](https://ec.europa.eu/taxation_customs/vies/#/vat-validation), die die EU im MwSt-Informationsaustauschsystem ([MIAS](https://de.wikipedia.org/wiki/Mehrwertsteuer-Informationsaustauschsystem)) anbietet. Mit MIAS-[VIES](https://en.wikipedia.org/wiki/VAT_Information_Exchange_System) werden MwSt-Nummern nicht nur validiert, es wird auch deren Gültigkeit festgestellt. MIAS ist eine Suchmaschine, sie ruft MwSt-Registrierungsdaten aus den Datenbanken der EU-Länder ab.
+Es gibt keine einheitliche VATIN in Europa. Jeder Staat hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren und eine eigene Benennung. Einheitlich ist die [Gültigkeitsprüfung](https://ec.europa.eu/taxation_customs/vies/#/vat-validation), die die EU im MwSt-Informationsaustauschsystem ([MIAS](https://de.wikipedia.org/wiki/Mehrwertsteuer-Informationsaustauschsystem)) anbietet. Mit MIAS-[VIES](https://en.wikipedia.org/wiki/VAT_Information_Exchange_System) werden MwSt-Nummern auf deren Gültigkeit geprüft. MIAS ist eine Suchmaschine, sie ruft MwSt-Registrierungsdaten aus den Datenbanken der EU-Länder ab.
 [[image/viesDE999999995.PNG]]
 Beispiele: `DE 128514248` ist gültig während `DE 999999995` valide aber nicht gültig ist.
 
@@ -10,6 +10,7 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 [[image/viesFRK7399859412.PNG]]
 <!--- siehe FAQ Q17 --->
 
+Diese links liefern Informationen zur VATIN:
 - [VATIN (en wikipedia) mit Algorithmen](https://en.wikipedia.org/wiki/VAT_identification_number)
 - [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml) - mit Algorithmen 
 - http://sima.cat/nif.php - mit Algorithmen
