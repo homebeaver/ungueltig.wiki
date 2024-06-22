@@ -1,27 +1,32 @@
 <!--- ### VATIN_AT --->
 
-### ÖSTERREICH Umsatzsteuer-Identifikationsnummer (UID-Nr)
+### ÖSTERREICH Umsatzsteueridentifikationsnummer
  
 xxx
 
 #### Abkürzungen
 
-- UID-Nr
+- UID-Nr.
 
 #### Name und die Adresse freigegeben 
 JA
 #### Beispiele
 
-IE 9700053D : APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, HOLLYHILL, CORK, CORK
+- AT U54065602 : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
+- AT U13585627 
 
 #### Formate (Länge)
 
-- acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
-oder 
-- neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , 9. Stelle Buchstaben von A bis I
+- neun, die erste Stelle muss der Buchstabe „U“ sein
 
 #### Prüfzeichensystem
 
-Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+
+- [BMF_UID_Konstruktionsregeln](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
+- Der Algorithmus auf http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZAT isk komplett falsch 
+
 
 
