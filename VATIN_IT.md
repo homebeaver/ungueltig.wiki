@@ -16,7 +16,7 @@ JA
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `00000010215` : valide, aber ungültig (aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at)
 - IT `12345670785` : valide, aber ungültig (aus pruefziffernberechnung.de)
-- IT `12345678901` : nicht valide, y1-3 = 890 (aus sap.com)
+- IT `12345678903` : nicht valide, da y1-3 = 890 (aus icosaedro.it) - ist aber Luhn-valide
 
 #### Länge und Formate
 
