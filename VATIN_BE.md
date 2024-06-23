@@ -1,12 +1,13 @@
 <!--- ### VATIN_BE --->
 
-### todo Umsatzsteueridentifikationsnummer
+### todo Numéro T.V.A. BTW-nummer
  
 xxx
 
 #### Abkürzungen
 
-- UID-Nr.
+- Nº TVA 
+- BTW-nr.
 
 #### Name und Adresse freigegeben 
 JA
@@ -17,11 +18,11 @@ JA
 
 #### Länge und Formate
 
-- neun, die erste Stelle muss der Buchstabe „U“ sein
+- 02345678nn
 
 #### Prüfzeichensystem
 
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 97 Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
