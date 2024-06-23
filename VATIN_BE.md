@@ -10,8 +10,8 @@ Besonderheiten:
 
 #### Abkürzungen
 
-- Nº TVA 
-- BTW-nr.
+- Nº TVA (taxe sur la valeur ajoutée)
+- BTW-nr. (belasting toegevoegde waarde)
 
 #### Name und Adresse freigegeben 
 JA
