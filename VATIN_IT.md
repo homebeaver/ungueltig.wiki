@@ -14,6 +14,7 @@ JA
 
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
+- IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php
 - IT `00000010215` : valide, aber ungültig (aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at)
 - IT `12345670785` : valide, aber ungültig (aus pruefziffernberechnung.de)
 - IT `12345678903` : nicht valide, da y1-3 = 890 (aus icosaedro.it) - ist aber Luhn-valide
