@@ -19,6 +19,7 @@ JA
 
 - BE `0441826783` : gültig AG ROM, Industriestrasse 38, 4700 Eupen
 - BE `441826783`  : dto neunstellig, nicht gültig
+- BE `0888888895` : gültig 
 - BE `0136695962` : valide, aber ungültig 
 - BE `0776091951` : valide, aber ungültig 
 
