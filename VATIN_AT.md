@@ -2,14 +2,16 @@
 
 ### ÖSTERREICH Umsatzsteueridentifikationsnummer
  
-xxx
+Bei den Österreichern bekommt man Infos über die Konstruktionsregeln der eigenen VATIN und auch für die Länder, die die Veröffentlichung freigegeben haben.
 
 #### Abkürzungen
 
 - UID-Nr.
 
-#### Name und Adresse freigegeben 
-JA
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
+
 #### Beispiele
 
 - AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
