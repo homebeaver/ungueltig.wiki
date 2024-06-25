@@ -19,7 +19,7 @@ Diese links liefern Informationen zur VATIN:
 - [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
 - [USt-IdNr in den EU-Mitgliedstaaten PDF von bzst.de](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 
-Einige Länder (ES, FR, GR) machen keine Angaben, wie deren VATIN aufgebaut ist [„Sicherheit durch Unklarheit“](https://de.wikipedia.org/wiki/Security_through_obscurity). Die EU-Vorgabe war ja auch sehr vage: Länderprefix und bis 12 Zeichen mit einem [Prüfziffernverfahren](https://de.wikipedia.org/wiki/Pr%C3%BCfziffer) versehen. Die folgende Tabelle verschafft einen Überblick.
+Viele Länder (ES, FR, GR, ...) machen keine Angaben, wie deren VATIN aufgebaut ist [„Sicherheit durch Unklarheit“](https://de.wikipedia.org/wiki/Security_through_obscurity). Die EU-Vorgabe war ja auch sehr vage: Länderprefix und bis 12 Zeichen mit einem [Prüfziffernverfahren](https://de.wikipedia.org/wiki/Pr%C3%BCfziffer) versehen. Die folgende Tabelle verschafft einen Überblick.
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
