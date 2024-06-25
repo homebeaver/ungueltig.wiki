@@ -13,8 +13,10 @@ Besonderheiten:
 - Nº TVA (taxe sur la valeur ajoutée)
 - BTW-nr. (belasting toegevoegde waarde)
 
-#### Name und Adresse freigegeben 
-JA
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
+
 #### Beispiele
 
 - BE `0441826783` : gültig AG ROM, Industriestrasse 38, 4700 Eupen
@@ -29,7 +31,7 @@ zehn, nur Ziffern; (alte neunstellige USt-IdNrn. werden durch Voranstellen der Z
 
 #### Prüfzeichensystem
 
-Das verwendete MOD 97 Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
