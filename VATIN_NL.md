@@ -9,6 +9,7 @@ Besonderheiten:
 #### Abkürzungen
 
 - BTW-nr. (belasting toegevoegde waarde)
+- OB-Nummer
 
 #### Freigabe 
 - Konstruktionsregeln : JA
@@ -16,7 +17,7 @@ Besonderheiten:
 
 #### Beispiele
 
-- NL `010000446B01` : 
+- NL `010000446B01` : valide, aber ungültig 
 - BE `441826783`  : dto neunstellig, nicht gültig
 - BE `0888888895` : gültig 
 - BE `0136695962` : valide, aber ungültig 
