@@ -1,7 +1,7 @@
 <!--- ### VATIN_NL --->
 
 ### xxx
-Die VATIN btw-identificatie (btw-id) besteht aus der [Bürgerservicenummer](https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/inhalt/was-ist-die-buergerservicenummer). Die Bürgerservicenummer ist eine einzigartige Nummer für alle, die etwas mit den niederländischen Behörden zu tun haben. 
+Die VATIN btw-identificatie (BTW-id) hat den gleichen Aufbau wie die OB-Nummer mit NL Präfix. Die OB-Nummer besteht aus der [Bürgerservicenummer](https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/inhalt/was-ist-die-buergerservicenummer). Die Bürgerservicenummer ist eine einzigartige Nummer für alle, die etwas mit den niederländischen Behörden zu tun haben. 
 
 Besonderheiten:
 - die Prüfziffer ist nicht am Ende, sondern vor dem B
@@ -27,6 +27,15 @@ Besonderheiten:
 #### Länge und Formate
 
 zwölf Zeichen 
+
+Uw btw-id ziet er zo uit:
+
+- landcode NL
+- 9 cijfers
+- letter B
+- 2 cijfers, ook wel 'subnummer' genoemd
+
+Een voorbeeld van een btw-id: NL123456789B01
 
 Uw ob-nummer ziet er zo uit:
 
