@@ -13,12 +13,12 @@ Besonderheiten:
 
 #### Freigabe 
 - Konstruktionsregeln : JA
-- Name und Adresse : ??
+- Name und Adresse : JA
 
 #### Beispiele
 
 - NL `010000446B01` : valide, aber ungültig 
-- BE `441826783`  : dto neunstellig, nicht gültig
+- NL `003660564B01` : gültig STAM + DE KONING BOUW B.V.
 - BE `0888888895` : gültig 
 - BE `0136695962` : valide, aber ungültig 
 - BE `0776091951` : valide, aber ungültig 
