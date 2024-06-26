@@ -4,6 +4,7 @@
 
 Besonderheiten:
 - die Prüfziffer ist nicht am Ende, sondern vor dem B
+- die letzten drei Zeichen spielen für die Prüfzifferberchnung keine Rolle 
 
 
 #### Abkürzungen
@@ -38,6 +39,6 @@ Die verwendete Variante des MOD 11 Verfahrens ist kein [ISO 7064 Sicherheitsverf
 #### Quellen
 
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
-- Das Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) basiert auf dem "alten" neunstelligen Format, ist aber korrekt und der Algorithmus funktioniert auch mit dem zehnstelligen Format
+- Mit Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE)
 - https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/btw-identficatie-omzetbelastingnummer
 
