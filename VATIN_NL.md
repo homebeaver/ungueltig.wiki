@@ -1,6 +1,7 @@
 <!--- ### VATIN_NL --->
 
 ### xxx
+Die VATIN besteht aus der [Bürgerservicenummer](https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/inhalt/was-ist-die-buergerservicenummer). Die Bürgerservicenummer ist eine einzigartige Nummer für alle, die etwas mit den niederländischen Behörden zu tun haben. 
 
 Besonderheiten:
 - die Prüfziffer ist nicht am Ende, sondern vor dem B
@@ -11,6 +12,7 @@ Besonderheiten:
 
 - BTW : belasting toegevoegde waarde
 - OB-Nummer : omzetbelastingnummer
+- BSN : burgerservicenummer
 
 #### Freigabe 
 - Konstruktionsregeln : JA
@@ -40,5 +42,5 @@ Die verwendete Variante des MOD 11 Verfahrens ist kein [ISO 7064 Sicherheitsverf
 
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
 - Mit Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE)
-- https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/btw-identficatie-omzetbelastingnummer
+- [Steuerbehörde belastingdienst.nl](https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/btw-identficatie-omzetbelastingnummer)
 
