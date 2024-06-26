@@ -1,7 +1,7 @@
 <!--- ### VATIN_NL --->
 
 ### xxx
-Die VATIN besteht aus der [Bürgerservicenummer](https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/inhalt/was-ist-die-buergerservicenummer). Die Bürgerservicenummer ist eine einzigartige Nummer für alle, die etwas mit den niederländischen Behörden zu tun haben. 
+Die VATIN btw-identificatie (btw-id) besteht aus der [Bürgerservicenummer](https://www.belastingdienst.nl/wps/wcm/connect/de/privatpersonen/inhalt/was-ist-die-buergerservicenummer). Die Bürgerservicenummer ist eine einzigartige Nummer für alle, die etwas mit den niederländischen Behörden zu tun haben. 
 
 Besonderheiten:
 - die Prüfziffer ist nicht am Ende, sondern vor dem B
