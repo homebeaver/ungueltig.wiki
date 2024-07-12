@@ -15,10 +15,10 @@ Konstruktionsregeln veröffentlicht in bgbl1993s0726.pdf
 [[image/ZMDV1993Anlage3.PNG]]
 
 #### Beispiele
-- DE `128514248` : gültig aus https://www.geigergruppe.com/de-de/impressum/
-- DE `205130669` : gültig aus [https](https://www.itdz-berlin.de/allgemeines/impressum/)
-            "DE000000003", // theoretisches Minimum mit PZ
-            "DE136695976", // aus http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE
+- DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
+- DE `205130669` : gültig aus [itdz-berlin.de/Impressum](https://www.itdz-berlin.de/allgemeines/impressum/)
+- DE `000000003` // theoretisches Minimum mit Prüfziffer 
+- DE `136695976` // aus http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE
 
 #### Länge und Formate
 - neun, nur Ziffern 
