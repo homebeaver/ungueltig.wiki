@@ -15,6 +15,7 @@ Es gibt zwei Formate
 
 #### Beispiele
 - LT `582708716` : gültig UAB "ASIMA"
+- LT `237153113` : gültig UAB "RIMI"
 - LT `100014579016` : gültig UAB Senoji rotonda, Vilniaus
 
 Mitgliedstaat | LT
