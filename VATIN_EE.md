@@ -1,22 +1,21 @@
 <!--- ### VATIN_EE --->
 
 ### ESTLAND Käibemaksukohustuslase registreeri-misnumber 
- 
-xxx
+Bei den Esten kann man die "Personal identification code/registry code" / [VAT identification number](https://apps.emta.ee/saqu/public/kmkrnr) direkt pfüfen, ohne VIES zu bemühen.
 
 #### Abkürzungen
-
 - KMKR-number
 
-#### Name und die Adresse freigegeben 
-JA
-#### Beispiele
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
 
-- EE 100594102 : gültig 
-- EE 100931558 : valide, aber ungültig 
+#### Beispiele
+- EE `100594102` : gültig MOVEK GRUPP OÜ
+- EE `100931558` : valide, aber ungültig, da gelöscht - Name OÜ VANALINNA REISID
+- EE `100207415` : valide, aber ungültig, da gelöscht - aus BMF_UID_Konstruktionsregeln.pdf
 
 #### Länge und Formate
-
 -  neun, nur Ziffern
 
 #### Prüfzeichensystem
@@ -26,6 +25,7 @@ Das verwendete MOD 10 Verfahren ist ????? **kein** [ISO 7064 Sicherheitsverfahre
 #### Quellen
 
 - [Estonian Tax and Customs Board](https://www.emta.ee/en/admin/content/handbook_article/742)
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
 
 
 
