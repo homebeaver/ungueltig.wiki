@@ -1,8 +1,7 @@
 <!--- ### VATIN_ZZZ --->
 
 ### Template ÖSTERREICH Umsatzsteueridentifikationsnummer
- 
-Bei den Österreichern bekommt man Infos über die Konstruktionsregeln der eigenen VATIN und auch für die Länder, die die Veröffentlichung freigegeben haben.
+... text ...
 
 #### Abkürzungen
 
@@ -13,7 +12,7 @@ Bei den Österreichern bekommt man Infos über die Konstruktionsregeln der eigen
 - Name und Adresse : JA
 
 #### Beispiele
-
+- DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
 - AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
 - AT `U13585627` : valide, aber ungültig 
 
