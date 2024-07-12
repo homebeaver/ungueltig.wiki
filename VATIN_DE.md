@@ -18,7 +18,7 @@ Konstruktionsregeln veröffentlicht in bgbl1993s0726.pdf
 - DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
 - DE `205130669` : gültig aus [itdz-berlin.de/Impressum](https://www.itdz-berlin.de/allgemeines/impressum/)
 - DE `000000003` // theoretisches Minimum mit Prüfziffer 
-- DE `136695976` // aus http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE
+- DE `136695976` // aus [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE)
 
 #### Länge und Formate
 - neun, nur Ziffern 
