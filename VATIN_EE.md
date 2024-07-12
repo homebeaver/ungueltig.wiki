@@ -14,7 +14,7 @@ Bei den Esten kann man die "Personal identification code/registry code" / [VAT i
 #### Beispiele
 - EE `100594102` : gültig MOVEK GRUPP OÜ
 - EE `101571629` : gültig Kaubamaja AS, Tallinn
-- EE `101295701` : gültig pikajalaresto.ee, Tallinn
+- EE `101295701` : gültig A&T Prisce OÜ pikajalaresto.ee, Tallinn
 - EE `102264744` : gültig Hansatall, Tartu
 - EE `100931558` : valide, aber ungültig, da gelöscht - Name OÜ VANALINNA REISID
 - EE `100207415` : valide, aber ungültig, da gelöscht - aus BMF_UID_Konstruktionsregeln.pdf
