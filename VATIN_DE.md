@@ -1,15 +1,34 @@
 <!--- ### VATIN_DE --->
 
 ### DEUTSCHLAND Umsatzsteuer-Identifikationsnummer 
-USt-IdNr. DE neun, nur Ziffern 
-
 Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer) ist eine eigenständige Nummer, die Unternehmen in Deutschland zusätzlich zur Steuernummer vom [BZSt](https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/Vergabe_USt_IdNr/vergabe_ust_idnr_node.html) erteilt wird. Die Identifikationsnummer dient zur Abwicklung des Waren- und Dienstleistungsverkehrs innerhalb der EU. 
 
-#### Beispiele
+#### Abkürzungen
+- USt-IdNr.
 
-#### Prüfziffer
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : NEIN
 
-Verfahren veröffentlicht in bgbl1993s0726.pdf 
+Konstruktionsregeln veröffentlicht in bgbl1993s0726.pdf 
 [Bundesgesetzblatt Jahrgang 1993, Teil I (ZMDV), Seite 726ff](https://dejure.org/BGBl/1993/BGBl._I_S._726)
 [[image/ZMDV1993Anlage3.PNG]]
 
+#### Beispiele
+- DE `128514248` : gültig aus https://www.geigergruppe.com/de-de/impressum/
+- DE `205130669` : gültig aus [https](https://www.itdz-berlin.de/allgemeines/impressum/)
+            "DE000000003", // theoretisches Minimum mit PZ
+            "DE136695976", // aus http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE
+
+#### Länge und Formate
+- neun, nur Ziffern 
+
+#### Prüfzeichensystem
+
+Das verwendete Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Algorithmus ist eine Mischung aus MOD 10 und MOD 11 Verfahren.
+
+#### Quellen
+
+- [Bundesgesetzblatt Jahrgang 1993, Teil I (ZMDV), Seite 726ff](https://dejure.org/BGBl/1993/BGBl._I_S._726)
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
+- [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDE)
