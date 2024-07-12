@@ -1,10 +1,11 @@
 <!--- ### VATIN_EE --->
 
 ### ESTLAND Käibemaksukohustuslase registreeri-misnumber 
-Bei den Esten kann man die "Personal identification code/registry code" / [VAT identification number](https://apps.emta.ee/saqu/public/kmkrnr) direkt pfüfen, ohne VIES zu bemühen.
+Bei den Esten kann man die "Personal identification code/registry code" / [VAT identification number](https://apps.emta.ee/saqu/public/kmkrnr) direkt prüfen, ohne VIES zu bemühen.
 
 #### Abkürzungen
 - KMKR-number
+- KMNR
 
 #### Freigabe 
 - Konstruktionsregeln : JA
