@@ -1,10 +1,28 @@
-Mitgliedstaat / Nordirland
-LV
-MwSt-Nummer
-54103040601
-Zeitpunkt des Eingangs der Anfrage
-06/07/2024 14:38:14
-Name
-"ŽAGARKALNS" SIA
-Adresse
-"Vimbas", Meijermuiža, Drabešu pag., Cēsu nov., LV-4101
+<!--- ### VATIN_LV --->
+
+### LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs
+ 
+... text ...
+
+#### Abkürzungen
+
+- PVN reģistrācijas numurs
+
+#### Freigabe 
+- Konstruktionsregeln : NEIN
+- Name und Adresse : JA
+
+#### Beispiele
+- LV `54103040601` : gültig "ŽAGARKALNS" SIA
+- LV `40003567907` : gültig Pasažieru vilciens, [vivi.lv](https://www.vivi.lv/en/)
+- LV `40003009497` : valide, aber ungültig aus SAP 
+
+#### Länge und Formate
+
+- elf, nur Ziffern
+
+#### Prüfzeichensystem
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+- [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
