@@ -5,7 +5,7 @@ Es gibt zwei Formate
 - beginnend mit n>3: Legal persons
 - beginnend mit n<4: Natural person, in VIES immer ungültig
 
-Nationale [DB-Abfragen](https://www6.vid.gov.lv/PVN) für beide Formate.
+Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 
 #### Abkürzungen
 
@@ -20,7 +20,7 @@ Nationale [DB-Abfragen](https://www6.vid.gov.lv/PVN) für beide Formate.
 - LV `40003567907` : gültig Pasažieru vilciens, [vivi.lv](https://www.vivi.lv/en/)
 - LV `40003009497` : valide, aber ungültig, da inaktiv (PROFESIONĀLĀS KARJERAS IZVĒLES CENTRS). Quelle: SAP 
 - LV `90000069281` : gültig Valsts ieņēmumu dienests, Rīga, aus [vid.gov.lv](https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs)
-- LV `07091910933` : Natural person PUMPURA REGĪNA 
+- LV `07091910933` : Natural person (inaktiv) PUMPURA REGĪNA 
 
 #### Länge und Formate
 
