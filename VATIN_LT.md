@@ -17,6 +17,7 @@ Es gibt zwei Formate
 - LT `582708716` : gültig UAB "ASIMA"
 - LT `237153113` : gültig UAB "RIMI"
 - LT `230335113` : gültig "Maxima"
+- LT `321389515` : gültig [kautra.lt](https://www.kautra.lt/kontaktai/)
 - LT `100014579016` : gültig UAB Senoji rotonda, Vilniaus
 - LT `100008668610` : gültig UAB Geltonas namas, Neringa
 
