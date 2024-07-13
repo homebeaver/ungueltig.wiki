@@ -22,6 +22,7 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 - LV `90000069281` : gültig Valsts ieņēmumu dienests, Rīga, aus [vid.gov.lv](https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs)
 - LV `40203551190` : gültig, aus https://company.lursoft.lv/en/marani-resto/
 - LV `40103161235` : gültig "C.P.S. BALTIC", Riga
+- LV `40003022654` : gültig "LIDO", Riga
 - LV `07091910933` : Natural person (inaktiv) PUMPURA REGĪNA 
 
 #### Länge und Formate
