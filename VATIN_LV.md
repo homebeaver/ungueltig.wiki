@@ -16,6 +16,7 @@
 - LV `54103040601` : gültig "ŽAGARKALNS" SIA
 - LV `40003567907` : gültig Pasažieru vilciens, [vivi.lv](https://www.vivi.lv/en/)
 - LV `40003009497` : valide, aber ungültig aus SAP 
+- LV `90000069281` : aus https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs
 
 #### Länge und Formate
 
