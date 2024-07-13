@@ -18,6 +18,7 @@ Es gibt zwei Formate
 - LT `237153113` : gültig UAB "RIMI"
 - LT `230335113` : gültig "Maxima"
 - LT `100014579016` : gültig UAB Senoji rotonda, Vilniaus
+- LT `100008668610` : gültig UAB Geltonas namas, Neringa
 
 Mitgliedstaat | LT
 -- | --
