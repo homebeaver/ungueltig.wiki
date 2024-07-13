@@ -3,9 +3,9 @@
 ### LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs
 Es gibt zwei Formate
 - beginnend mit n>3: Legal persons
-- beginnend mit n<4: Natural person, immer ungültig
+- beginnend mit n<4: Natural person, in VIES immer ungültig
 
-Abfragen in https://www6.vid.gov.lv/PVN
+Nationale [DB-Abfragen](https://www6.vid.gov.lv/PVN) für beide Formate.
 
 #### Abkürzungen
 
@@ -20,6 +20,7 @@ Abfragen in https://www6.vid.gov.lv/PVN
 - LV `40003567907` : gültig Pasažieru vilciens, [vivi.lv](https://www.vivi.lv/en/)
 - LV `40003009497` : valide, aber ungültig, da inaktiv (PROFESIONĀLĀS KARJERAS IZVĒLES CENTRS). Quelle: SAP 
 - LV `90000069281` : gültig Valsts ieņēmumu dienests, Rīga, aus [vid.gov.lv](https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs)
+- LV `07091910933` : Natural person PUMPURA REGĪNA 
 
 #### Länge und Formate
 
