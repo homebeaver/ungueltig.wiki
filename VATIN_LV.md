@@ -5,6 +5,8 @@ Es gibt zwei Formate
 - beginnend mit n>3: Legal persons
 - beginnend mit n<4: Natural person, immer ungültig
 
+Abfragen in https://www6.vid.gov.lv/PVN
+
 #### Abkürzungen
 
 - PVN reģistrācijas numurs
@@ -16,7 +18,7 @@ Es gibt zwei Formate
 #### Beispiele
 - LV `54103040601` : gültig "ŽAGARKALNS" SIA
 - LV `40003567907` : gültig Pasažieru vilciens, [vivi.lv](https://www.vivi.lv/en/)
-- LV `40003009497` : valide, aber ungültig aus SAP 
+- LV `40003009497` : valide, aber ungültig, da inaktiv (PROFESIONĀLĀS KARJERAS IZVĒLES CENTRS). Quelle: SAP 
 - LV `90000069281` : gültig Valsts ieņēmumu dienests, Rīga, aus [vid.gov.lv](https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs)
 
 #### Länge und Formate
