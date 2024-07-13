@@ -21,8 +21,9 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 - LV `40003009497` : valide, aber ungültig, da inaktiv (PROFESIONĀLĀS KARJERAS IZVĒLES CENTRS). Quelle: SAP 
 - LV `90000069281` : gültig Valsts ieņēmumu dienests, Rīga, aus [vid.gov.lv](https://www.vid.gov.lv/en/search?q=re%C4%A3istr%C4%81cijas%20numurs)
 - LV `40203551190` : gültig, aus https://company.lursoft.lv/en/marani-resto/
-- LV `40103161235` : gültig "C.P.S. BALTIC", Riga
-- LV `40003022654` : gültig "LIDO", Riga
+- LV `40103161235` : gültig "C.P.S. BALTIC", Rīga
+- LV `40103151608` : gültig "LEM MODA", Rīga
+- LV `40003022654` : gültig "LIDO", Rīga
 - LV `07091910933` : Natural person (inaktiv) PUMPURA REGĪNA 
 
 #### Länge und Formate
