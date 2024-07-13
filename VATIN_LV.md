@@ -3,7 +3,7 @@
 ### LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs
 Es gibt zwei Formate
 - beginnend mit n>3: Legal persons
-- beginnend mit n<4: Natural person
+- beginnend mit n<4: Natural person, immer ungültig
 
 #### Abkürzungen
 
