@@ -6,7 +6,7 @@ Es gibt zwei Formate
 - Format zwölfstellig: Temporarily Registered Taxpayers 
 
 #### Abkürzungen
-- PVM moketojo kodas
+- PVM MK : mokėtojo kodas
 - PVM : Pridėtinės vertės mokestis
 
 #### Freigabe 
