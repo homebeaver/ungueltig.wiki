@@ -14,6 +14,7 @@ Bei den Esten kann man die "Personal identification code/registry code" / [VAT i
 #### Beispiele
 - EE `100594102` : gültig MOVEK GRUPP OÜ
 - EE `101571629` : gültig Kaubamaja AS, Tallinn
+- EE `100825871` : gültig Osaühing LUCULLUS, Tallinn
 - EE `101295701` : gültig A&T Prisce OÜ pikajalaresto.ee, Tallinn
 - EE `102264744` : gültig Hansatall, Tartu
 - EE `100931558` : valide, aber ungültig, da gelöscht - Name OÜ VANALINNA REISID
