@@ -35,7 +35,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_IE]] | TODO value added tax identification number (VAT No)             | 1234567aX   | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n | LUHN
 [[VATIN_LU]] | todo (xx) | 1234567nn   | MOD 89
-[[VATIN_LT]] | To-Do (xx) | 123 | MOD xx
+[[VATIN_LT]] | To-Do (PVM MK) | 12345678(123)n | MOD 11
 [[VATIN_LV]] | To-Do (xx) | 123 | MOD xx
 [[VATIN_NL]] | todo BTW-identificatienummer (OB-Nummer)                   | 12345678pB12| MOD 11
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n  | MOD 11
