@@ -1,5 +1,5 @@
 # [[einfache Codes]]
-# Codes mit Prüfziffern
+# [[Codes mit Prüfziffern|Prüfziffern]]
 ## Kreditkarten
 ## IBAN
 ## [[VAT-Identifikationsnummer|VATIN]]
