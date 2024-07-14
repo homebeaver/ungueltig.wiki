@@ -25,7 +25,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 ------- | ------------------ | ------ | ---
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U1234567n   | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678nn  | MOD 97
-[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | MOD 10 + MOD 11 
+[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
 [[VATIN_EL]] | todo (xx) | 12345678n   | MOD xx
