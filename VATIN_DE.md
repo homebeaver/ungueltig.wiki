@@ -24,8 +24,7 @@ Konstruktionsregeln veröffentlicht in bgbl1993s0726.pdf
 - neun, nur Ziffern 
 
 #### Prüfzeichensystem
-
-Das verwendete Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Algorithmus ist eine Mischung aus MOD 10 und MOD 11 Verfahren.
+Das verwendete [[MOD-11,10]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
