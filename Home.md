@@ -29,8 +29,8 @@ siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 
 <!--- hybride Systeme : zwei verschiedene Divisoren. --->
 ### MOD 11,10
-- [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
-- [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]]
+- [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer (TIN)|TIN_DE]]
+- [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer (VATIN)|VATIN_DE]]
 
 ### MOD 27,26
 ### MOD 37,36 
