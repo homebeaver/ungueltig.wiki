@@ -13,7 +13,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 
-# Codes mit Prüfziffern
+# [[Codes mit Prüfziffern|Prüfziffern]]
 
 Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr gezielter Fälschungen geeignet.
 
