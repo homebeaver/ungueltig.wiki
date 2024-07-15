@@ -35,11 +35,11 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_IE]] | TODO value added tax identification number (VAT No)             | 1234567aX   | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n | LUHN
 [[VATIN_LU]] | todo (xx) | 1234567nn   | MOD 89
-[[VATIN_LT]] | To-Do (PVM MK) | 12345678(123)n | MOD 11
-[[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | 4234567890n | MOD 11
-[[VATIN_NL]] | todo BTW-identificatienummer (OB-Nummer)                   | 12345678pB12| MOD 11
-[[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n  | MOD 11
-[[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn  | MOD 97
+[[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | 12345678(991)n | MOD 11
+[[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | 4234567890n    | MOD 11
+[[VATIN_NL]] | todo BTW-identificatienummer (OB-Nummer)                   | 12345678pB12   | MOD 11
+[[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n     | MOD 11
+[[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
