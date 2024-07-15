@@ -24,6 +24,10 @@ siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 ### MOD 11-2
 ### MOD 37-2
 ### [[MOD 97-10]]
+- [[IBAN]]
+- [[LEI]]
+- [[Leitweg-ID]]
+- [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_DE]] ([[VATIN]])
 ### MOD 661-26
 ### MOD 1271-36
 
