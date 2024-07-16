@@ -12,8 +12,8 @@ keine
 
 #### Beispiele
 - DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+- LU `13669580` : gültig, aber ungültig. Aus sap-docu.
+- LU `10000356` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.
 
 #### Länge und Formate
 
