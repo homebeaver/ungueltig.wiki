@@ -12,6 +12,7 @@ keine
 
 #### Beispiele
 - LU `25180625` : gültig aus [snct.lu/Impressum](https://www.snct.lu/)
+- LU `15027442` : gültig HITEC LUXEMBOURG SA, L-8212 MAMER
 - LU `13669580` : valide, aber ungültig. Aus sap-docu und [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU)
 - LU `10000356` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.
 
