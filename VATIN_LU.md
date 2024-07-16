@@ -4,7 +4,7 @@
 ... text ...
 
 #### Abkürzungen
-keine
+- No. TVA
 
 #### Freigabe 
 - Konstruktionsregeln : JA
