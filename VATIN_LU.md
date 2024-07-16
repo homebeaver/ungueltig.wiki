@@ -12,7 +12,7 @@ keine
 
 #### Beispiele
 - LU `25180625` : gültig aus [snct.lu/Impressum](https://www.snct.lu/)
-- LU `13669580` : gültig, aber ungültig. Aus sap-docu und [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU)
+- LU `13669580` : valide, aber ungültig. Aus sap-docu und [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU)
 - LU `10000356` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.
 
 #### Länge und Formate
@@ -25,7 +25,5 @@ Das verwendete MOD 89 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
 - Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU) 
-- https://finanzen.belgium.be/de/unternehmen/mwst
-
 
 
