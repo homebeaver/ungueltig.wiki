@@ -1,11 +1,11 @@
 <!--- ### VATIN_HR --->
 
 ### KROATIEN Porez na dodanu vrijednost hrvatskog identifikacijski broj 
-... text ...
+Identisch zu der nationalen Identifikationsnummer (OIB) des Unternehmens 
 
 #### Abkürzungen
 
-- PDV ID broj
+- PDV ID broj : Porez na dodanu vrijednost
 - OIB : Osobni identifikacijski broj 
 
 #### Freigabe 
