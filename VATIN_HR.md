@@ -6,7 +6,7 @@
 #### Abkürzungen
 
 - PDV ID broj
-- OIB 
+- OIB : Osobni identifikacijski broj 
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
