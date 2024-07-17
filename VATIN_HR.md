@@ -14,7 +14,8 @@ Identisch zu der nationalen Identifikationsnummer (OIB) des Unternehmens
 
 #### Beispiele
 - HR `33392005961` : gültig NASTAVNI ZAVOD ZA JAVNO ZDRAVSTVO DR. ANDRIJA ŠTA, Zagreb
-- HR `todo` : valide, aber ungültig 
+- HR `00000000010` : valide, aber ungültig (theoretisches Minimum)
+- HR `99999999994` : valide, aber ungültig (theoretisches Maximum)
 
 #### Länge und Formate
 -  elf, nur Ziffern
