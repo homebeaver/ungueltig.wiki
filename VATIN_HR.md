@@ -5,7 +5,8 @@
 
 #### Abkürzungen
 
-- HR PDV ID broj
+- PDV ID broj
+- OIB 
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
