@@ -14,6 +14,9 @@ Ab 01.01.2013 new Style 9 characters.
 #### Beispiele
 - IE `9700053D` : gültig APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, CORK
 - IE `6388047V` : gültig GOOGLE IRELAND LIMITED
+- IE `8473625E` : achtstellig, ungültig aus pruefziffernberechnung.de
+- IE `3628739L` : achtstellig, ungültig aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
+- IE `3628739UA` : neunstellig, ungültig aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
 
 #### Länge und Formate
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
