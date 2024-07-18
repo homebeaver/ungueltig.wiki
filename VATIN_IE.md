@@ -1,7 +1,7 @@
 <!--- ### VATIN_IE --->
 
 ### IRLAND value added tax identification number
-Ab 01.01.2013 new Style 9 characters.
+Ab 01.01.2013 new Style 8 or 9 characters.
 
 #### Abkürzungen
 
