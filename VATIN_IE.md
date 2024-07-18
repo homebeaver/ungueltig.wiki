@@ -17,6 +17,7 @@ Ab 01.01.2013 new Style 8 or 9 characters.
 - IE `8473625E` : achtstellig, ungültig aus pruefziffernberechnung.de
 - IE `3628739L` : achtstellig, ungültig aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
 - IE `3628739UA` : neunstellig, ungültig aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
+- IE `6433435F` `6433435OA` : aus https://old.formvalidation.io/validators/vat/
 - IE `9950958B` gültig, IE 2251597K, IE 8/Y/93637V, IE 6693587J aus https://www.adresslabor.de/en/products/vat-id-no-check.html
 
 #### Länge und Formate
