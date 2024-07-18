@@ -12,8 +12,8 @@ Ab 01.01.2013 new Style 9 characters.
 - Name und Adresse : JA
 
 #### Beispiele
-IE `9700053D` : gültig APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, CORK
-IE `6388047V` : gültig GOOGLE IRELAND LIMITED
+- IE `9700053D` : gültig APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, CORK
+- IE `6388047V` : gültig GOOGLE IRELAND LIMITED
 
 #### Länge und Formate
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
