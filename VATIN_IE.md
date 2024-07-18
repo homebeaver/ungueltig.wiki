@@ -1,29 +1,29 @@
 <!--- ### VATIN_IE --->
 
 ### IRLAND value added tax identification number
- 
-xxx
+Ab 01.01.2013 new Style 9 characters.
 
 #### Abkürzungen
 
 - VAT No
 
-#### Name und die Adresse freigegeben 
-JA
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
+
 #### Beispiele
+IE `9700053D` : gültig APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, CORK
+IE `6388047V` : gültig GOOGLE IRELAND LIMITED
 
-IE `9700053D` : APPLE DISTRIBUTION INTERNATIONAL LTD, HOLLYHILL INDUSTRIAL ESTATE, CORK
-
-IE `6388047V` : GOOGLE IRELAND LIMITED
-
-#### Formate (Länge)
-
-- acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
+#### Länge und Formate
+- (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
 oder 
 - neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , 9. Stelle Buchstaben von A bis I
 
 #### Prüfzeichensystem
-
 Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
+#### Quellen
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos für drei Formate: Version 1 (old Style), Version 2 (new Style 8 characters), Version 3 (new Style 9 characters)
+- Das Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) basiert auf dem achtstelligen Format
 
