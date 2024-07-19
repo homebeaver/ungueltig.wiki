@@ -20,6 +20,7 @@ Es gibt zwei Formate
 - LT `321389515` : gültig [kautra.lt](https://www.kautra.lt/kontaktai/)
 - LT `100014579016` : gültig UAB Senoji rotonda, Vilniaus
 - LT `100008668610` : gültig UAB Geltonas namas, Neringa
+- LT `100005076414` : UAB "PAKRUOJO PARKAI"
 
 Mitgliedstaat | LT
 -- | --
