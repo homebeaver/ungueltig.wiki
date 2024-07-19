@@ -35,6 +35,7 @@ siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 ### [[MOD 11,10]]
 - [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] ([[VATIN]])
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer (TIN)|TIN_DE]]
+- [[KROATIEN Porez na dodanu vrijednost hrvatskog identifikacijski broj|VATIN_HR]] ([[VATIN]])
 
 ### MOD 27,26
 ### MOD 37,36 
