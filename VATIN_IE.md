@@ -6,6 +6,7 @@ Ab 01.01.2013 new Style 8 or 9 characters.
 #### Abkürzungen
 
 - VAT No
+- CBL
 
 #### Freigabe 
 - Konstruktionsregeln : JA
