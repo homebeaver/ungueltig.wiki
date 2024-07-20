@@ -38,4 +38,8 @@ UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum
 
 #### Prüfziffer
 
+#### Quellen 
+
+https://www.gov.uk/hmrc-internal-manuals/vat-government-and-public-bodies/vatgpb9400
+
 
