@@ -1,7 +1,7 @@
 <!--- ### VATIN_IE --->
 
 ### IRLAND value added tax identification number
-Ab 01.01.2013 new Style 8 or 9 characters.
+Ab 01.01.2013 new Style 8 or 9 characters. Beim neunstelligen Format ist die Prüfziffer an vorletzter Stelle.
 
 #### Abkürzungen
 
@@ -21,12 +21,12 @@ Ab 01.01.2013 new Style 8 or 9 characters.
 - IE `6433435F` : gültig EOBO LIMITED, SHANNON aus https://old.formvalidation.io/validators/vat/
 - IE `6433435OA` : valide, aber ungültig, aus https://old.formvalidation.io/validators/vat/
 - IE `9950958B` : gültig HAUPPAUGE DIGITAL EUROPE SARL, DUBLIN aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html) und
-- IE `2251597K`, `8Y93637V` (old Style), `6693587J` ungültig
+- IE `2251597K`, `8Y93637V` (old Style), `6693587J` alle ungültig
 
 #### Länge und Formate
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
 oder 
-- neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , 9. Stelle Buchstaben von A bis I
+- neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , optionale 9. Stelle Buchstaben von A bis I
 
 #### Prüfzeichensystem
 Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
