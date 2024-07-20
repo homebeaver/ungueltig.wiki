@@ -20,8 +20,8 @@ Ab 01.01.2013 new Style 8 or 9 characters.
 - IE `3628739UA` : neunstellig, ungültig aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
 - IE `6433435F` : gültig EOBO LIMITED, SHANNON aus https://old.formvalidation.io/validators/vat/
 - IE `6433435OA` : valide, aber ungültig, aus https://old.formvalidation.io/validators/vat/
-- IE `9950958B` : gültig HAUPPAUGE DIGITAL EUROPE SARL, DUBLIN aus [adresslabor.de](aus https://www.adresslabor.de/en/products/vat-id-no-check.html)
-- IE `2251597K`, IE 8/Y/93637V, IE 6693587J aus https://www.adresslabor.de/en/products/vat-id-no-check.html
+- IE `9950958B` : gültig HAUPPAUGE DIGITAL EUROPE SARL, DUBLIN aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html) und
+- IE `2251597K`, `8Y93637V` (old Style), `6693587J` ungültig
 
 #### Länge und Formate
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
