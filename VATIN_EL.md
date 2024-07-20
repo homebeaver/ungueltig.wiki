@@ -1,11 +1,11 @@
 <!--- ### VATIN_EL --->
 
 ### GRIECHENLAND Arithmos Forologikou Mitroou FPA 
-A..M. EL 
+Todo
 
 #### Abkürzungen
-
-- UID-Nr.
+- A.Φ.M.
+- ΦΠΑ 
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
@@ -13,8 +13,12 @@ A..M. EL
 
 #### Beispiele
 - EL `040127797` : valide, aber ungültig. Quelle: SAP 
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+- GR `023456780` : ungültig aus https://old.formvalidation.io/validators/vat/
+- EL `123456781` : ungültig 
+- EL `094259216` : gültig ΙΝΤΕΡ ΝΤΥΝΑΜΙΚ ΑΝΩΝ ΤΟΥΡ ΞΕΝΟΔ ΚΑΙ ΕΜΠΟΡ ΕΤΑΙΡΕΙΑ, aus https://old.formvalidation.io/validators/vat/
+- EL `998537832` : gültig TRYGONS ΑΕ aus aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html) und
+- EL `094327684` : gültig GENERALI HELLAS Α Α Ε
+- EL `94327684`  : valide, aber ungültig 
 
 #### Länge und Formate
 
