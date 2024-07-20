@@ -29,12 +29,12 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
-[[VATIN_EL]] | todo (xx) | 12345678n   | MOD xx
+[[VATIN_EL]] | todo Arithmos Forologikou Mitroou FPA (A.Φ.M.)               | 12345678n   | MOD 11,10 ?
 [[VATIN_ES]] | todo (xx) | X2345678X   | MOD xx
 [[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | 1234567n    | MOD 11
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
 [[VATIN_HR]] | Porez na dodanu vrijednost hrvatskog identifikacijski broj (PDV ID) | 1234567890n | [[MOD 11,10]]
-[[VATIN_IE]] | TODO value added tax identification number (VAT No)           | 1234567aX   | MOD 23
+[[VATIN_IE]] | value added tax identification number (VAT No)           | 1234567aX   | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n    | LUHN
 [[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | 123456nn       | MOD 89
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | 12345678(991)n | MOD 11
