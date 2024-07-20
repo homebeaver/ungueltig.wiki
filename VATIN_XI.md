@@ -4,6 +4,8 @@
 
 Seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet.
 
+https://www.tax.service.gov.uk/check-vat-number/enter-vat-details
+
 #### Abkürzungen
 
 - VAT Reg.No.
