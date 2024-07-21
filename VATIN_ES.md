@@ -16,7 +16,7 @@ Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine
 - ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` : gültig aus https://old.formvalidation.io/validators/vat/
-- ES `54362315K` `X5253868R` : valide, aber ungültig (gleiche Quelle)
+- ES `54362315K` `X5253868R` `M1234567L` : valide, aber ungültig (gleiche Quelle)
 
 - <html><body>
 <!--StartFragment-->
