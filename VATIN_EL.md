@@ -27,7 +27,7 @@ Der Prefix ist nicht der Ländercode `GR`, sondern `EL` - der Code für die Grie
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZEL)
+- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZGR)
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
 
 
