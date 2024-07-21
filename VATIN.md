@@ -32,7 +32,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | 12345678n   | MOD 11
-[[VATIN_ES]] | todo (xx) | X2345678X   | MOD xx
+[[VATIN_ES]] | todo el número de identificación a efectos del Impuesto sobre el Valor Anadido (N.IVA) | X1234567X | MOD 10
 [[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | 1234567n    | MOD 11
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
 [[VATIN_HR]] | Porez na dodanu vrijednost hrvatskog identifikacijski broj (PDV ID) | 1234567890n | [[MOD 11,10]]
