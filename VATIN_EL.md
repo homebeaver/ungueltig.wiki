@@ -9,7 +9,7 @@ Todo
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
-- Name und Adresse : ??
+- Name und Adresse : JA
 
 #### Beispiele
 - EL `040127797` : valide, aber ungültig. Quelle: SAP 
