@@ -1,7 +1,7 @@
 <!--- ### VATIN_EL --->
 
 ### GRIECHENLAND Arithmos Forologikou Mitroou FPA 
-Todo
+Der Prefix ist nicht der Ländercode `GR`, sondern `EL` - der Code für die Griechische Sprache.
 
 #### Abkürzungen
 - A.Φ.M.
@@ -12,27 +12,22 @@ Todo
 - Name und Adresse : JA
 
 #### Beispiele
+- EL `123456783` : valide, aber ungültig. Quelle: pruefziffernberechnung.de
 - EL `040127797` : valide, aber ungültig. Quelle: SAP 
-- GR `023456780` : ungültig aus https://old.formvalidation.io/validators/vat/
-- EL `123456781` : ungültig 
-- EL `094259216` : gültig ΙΝΤΕΡ ΝΤΥΝΑΜΙΚ ΑΝΩΝ ΤΟΥΡ ΞΕΝΟΔ ΚΑΙ ΕΜΠΟΡ ΕΤΑΙΡΕΙΑ, aus https://old.formvalidation.io/validators/vat/
+- GR `023456780` : nicht valide wg. Prefix, aus https://old.formvalidation.io/validators/vat/
+- EL `094259216` : gültig ΙΝΤΕΡ ΝΤΥΝΑΜΙΚ ΑΝΩΝ ΤΟΥΡ ΞΕΝΟΔ ΚΑΙ ΕΜΠΟΡ ΕΤΑΙΡΕΙΑ
 - EL `998537832` : gültig TRYGONS ΑΕ aus aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html) und
 - EL `094327684` : gültig GENERALI HELLAS Α Α Ε
-- EL `94327684`  : valide, aber ungültig 
+- EL `94327684`  : nicht valide, da zu kurz
 
 #### Länge und Formate
-
 - neun, nur Ziffern
 
 #### Prüfzeichensystem
-
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
-
-bzw.
-
-Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
+- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZEL)
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
 
 
