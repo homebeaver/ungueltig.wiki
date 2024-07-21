@@ -33,7 +33,6 @@ Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
-- Das Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) mit Algorithmus
-
+- Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZAT) ist komplett falsch (Quersumme fehlerhaft) 
 
 
