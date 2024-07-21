@@ -12,7 +12,7 @@ Der Prefix ist nicht der Ländercode `GR`, sondern `EL` - der Code für die Grie
 - Name und Adresse : JA
 
 #### Beispiele
-- EL `123456783` : valide, aber ungültig. Quelle: pruefziffernberechnung.de
+- EL `123456783` : gültig ΚΟΛΛΑΡΟΣ ΑΝΤΩΝΙΟΣ ΕΥΑΓΓΕΛΟΣ. Quelle: pruefziffernberechnung.de
 - EL `040127797` : valide, aber ungültig. Quelle: SAP 
 - GR `023456780` : nicht valide wg. Prefix, aus https://old.formvalidation.io/validators/vat/
 - EL `094259216` : gültig ΙΝΤΕΡ ΝΤΥΝΑΜΙΚ ΑΝΩΝ ΤΟΥΡ ΞΕΝΟΔ ΚΑΙ ΕΜΠΟΡ ΕΤΑΙΡΕΙΑ
