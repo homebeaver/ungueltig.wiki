@@ -4,17 +4,26 @@
 Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine Firmensteuernummer, andernfalls um die einer Privatperson. Da bei Letzteren die Steuernummer mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch ist, erfolgt die Berechnung nach dem dort beschriebenen Muster.
 
 #### Abkürzungen
-
+- NIF-IVA
 - N.IVA
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
-- Name und Adresse : ??
+- Name und Adresse : NEIN
 
 #### Beispiele
-- ES `A13585625` : valide, aber ungültig. Aus pruefziffernberechnung.de
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+- ES `A13585625` : valide, aber ungültig. Firmensteuernummer, aus pruefziffernberechnung.de
+- ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
+- ES `A58818501` : valide, aber ungültig 
+- ES `X2482300W` : gültig aus https://old.formvalidation.io/validators/vat/
+- ES `54362315K` : valide, aber ungültig aus
+
+- <html><body>
+<!--StartFragment-->
+  | ES 54362315K
+  ESX2482300W  ESX5253868R  ESM1234567L  ESJ99216582  ESB58378431  ESB64717838  ES54362315Z  ESX2482300A  ESJ99216583
+-- | --
+
 
 #### Länge und Formate
 - neun, die erste und die letzte Stelle bzw. die erste oder die letzte Stelle kann ein Buchstabe sein 
