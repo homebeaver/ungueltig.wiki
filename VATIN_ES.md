@@ -24,7 +24,10 @@ Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine
 - neun, die erste und die letzte Stelle bzw. die erste oder die letzte Stelle kann ein Buchstabe sein 
 
 #### Prüfzeichensystem
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+MOD 23 für Personenkennzahl, NIF-IVA.
+LUHN sonst, aber wie kommt es zu `X2482300W`?
+
+Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
