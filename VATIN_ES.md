@@ -5,6 +5,7 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
 - erste Stelle numerisch : Privatperson, die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `KLM` : DNI für Personen unter 14 Jahren (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
+- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:
 
 Formato | Destinatario
 ------- | --
@@ -15,7 +16,6 @@ Formato | Destinatario
 `N` + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
 `W` + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
 
-- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
 #### Abkürzungen
 - NIF-IVA
@@ -29,6 +29,7 @@ Formato | Destinatario
 
 #### Beispiele
 - ES `A13585625` : valide, aber ungültig. Firmensteuernummer, aus pruefziffernberechnung.de
+- ES `54362315K` : valide, aber ungültig. Privatperson, gleiche Quelle.
 - ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` `B58378431`: gültig aus https://old.formvalidation.io/validators/vat/
