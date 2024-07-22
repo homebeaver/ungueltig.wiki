@@ -3,7 +3,7 @@
 ### SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido 
 Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
 - erste Stelle numerisch : die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet
-- erste Stelle einer der Buchstaben XYZ : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird ebenfalls per MOD 23 berechnet
+- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird ebenfalls per MOD 23 berechnet
 - bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
 #### Abkürzungen
