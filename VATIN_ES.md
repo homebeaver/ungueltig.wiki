@@ -8,8 +8,8 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
 
 Formato | Destinatario
 ------- | --
-P + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
-Q + 7 dígitos + dígito control (alfabético) | Organismos públicos
+`P` + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
+`Q` + 7 dígitos + dígito control (alfabético) | Organismos públicos
 R + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
 S + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
 N + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
