@@ -10,10 +10,10 @@ Formato | Destinatario
 ------- | --
 `P` + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
 `Q` + 7 dígitos + dígito control (alfabético) | Organismos públicos
-R + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
-S + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
-N + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
-W + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
+`R` + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
+`S` + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
+`N` + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
+`W` + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
 
 - bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
