@@ -2,8 +2,20 @@
 
 ### SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido 
 Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
-- erste Stelle numerisch : die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet
-- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird ebenfalls per MOD 23 berechnet
+- erste Stelle numerisch : Privatperson, die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `KLM` : DNI für Personen unter 14 Jahren (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
+<html><body>
+<!--StartFragment-->
+NIF P | P + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
+-- | -- | --
+NIF Q | Q + 7 dígitos + dígito control (alfabético) | Organismos públicos
+NIF R | R + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
+NIF S | S + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
+
+<!--EndFragment-->
+</body>
+</html>
 - bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
 #### Abkürzungen
@@ -36,6 +48,7 @@ Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
-- Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZES) ist komplett falsch (Quersumme fehlerhaft) 
+- Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZES) ohne Hinweis auf LUHN
+- [juntadeandalucia.es](http://www.juntadeandalucia.es/servicios/madeja/contenido/recurso/677)
 
 
