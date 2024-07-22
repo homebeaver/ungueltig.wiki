@@ -1,12 +1,16 @@
 <!--- ### VATIN_ES --->
 
 ### SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido 
-Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine Firmensteuernummer, andernfalls um die einer Privatperson. Da bei Letzteren die Steuernummer mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch ist, erfolgt die Berechnung nach dem dort beschriebenen Muster.
+Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
+- erste Stelle numerisch : die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet
+- erste Stelle einer der Buchstaben XYZ : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird ebenfalls per MOD 23 berechnet
+- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
 #### Abkürzungen
 - NIF-IVA
 - N.IVA
 - DNI : Documento nacional de identidad
+- NIE : Número de Identificación de Extranjero
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
@@ -17,7 +21,7 @@ Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine
 - ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` `B58378431`: gültig aus https://old.formvalidation.io/validators/vat/
-- ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` `54362315Z` `X2482300A` `J99216583` : valide, aber ungültig (gleiche Quelle)
+- ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` : valide, aber ungültig (gleiche Quelle), `54362315Z` `X2482300A` `J99216583` : nicht valide.
 - ES `B28318236` `B63618474` `F20096525` gültig 
 - ES B63879597, ES J-61863718 sind ungültig 
 
