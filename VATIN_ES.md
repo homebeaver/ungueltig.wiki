@@ -32,7 +32,8 @@ Formato | Destinatario
 - ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` `B58378431`: gültig aus https://old.formvalidation.io/validators/vat/
-- ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` : valide, aber ungültig (gleiche Quelle), `54362315Z` `X2482300A` `J99216583` : nicht valide.
+- ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` : valide, aber ungültig (gleiche Quelle), 
+- ES `54362315Z` `X2482300A` `J99216583` : nicht valide.
 - ES `B28318236` `B63618474` `F20096525` gültig 
 - ES B63879597, ES J-61863718 sind ungültig 
 
