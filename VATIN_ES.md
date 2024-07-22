@@ -34,9 +34,12 @@ Formato | Destinatario
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` `B58378431`: gültig aus https://old.formvalidation.io/validators/vat/
 - ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` : valide, aber ungültig (gleiche Quelle), 
-- ES `54362315Z` `X2482300A` `J99216583` : nicht valide.
-- ES `B28318236` `B63618474` `F20096525` gültig 
-- ES B63879597, ES J-61863718 sind ungültig 
+- ES `54362315Z` `X2482300A` `J99216583` : nicht valide (gleiche Quelle).
+- ES `B28318236` `B63618474` `F20096525` gültig aus https://www.adresslabor.de/en/products/vat-id-no-check.html
+- ES `B63879597` `61863718` sind ungültig 
+- ES `W8265365J` : gültig aus [stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/es/cif.spec.ts)
+- // 'J99216582', 'B86670460', 'Q2876031B', 'N0112768G', 'W8265365J'
+
 
 #### Länge und Formate
 - neun, die erste und die letzte Stelle bzw. die erste oder die letzte Stelle kann ein Buchstabe sein 
