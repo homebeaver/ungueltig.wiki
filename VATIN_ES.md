@@ -6,13 +6,14 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `KLM` : DNI für Personen unter 14 Jahren (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 
-Tipo | Formato | Destinatario
----- | -- | --
-NIF P | P + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
-NIF Q | Q + 7 dígitos + dígito control (alfabético) | Organismos públicos
-NIF R | R + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
-NIF S | S + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
-
+Formato | Destinatario
+------- | --
+P + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
+Q + 7 dígitos + dígito control (alfabético) | Organismos públicos
+R + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
+S + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
+N + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
+W + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
 
 - bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfziffer wird per LUHN berechnet
 
