@@ -30,7 +30,7 @@ Formato | Destinatario
 #### Beispiele
 - ES `A13585625` : valide, aber ungültig. Firmensteuernummer, aus pruefziffernberechnung.de
 - ES `54362315K` : valide, aber ungültig. Privatperson, gleiche Quelle.
-- ES `14567852X` : valide, aber ungültig. Privatperson, aus sap.com und
+- ES `14567852X` : nicht valide. Privatperson, aus sap.com und
 - ES `A58818501` : valide, aber ungültig 
 - ES `X2482300W` `B58378431`: gültig aus https://old.formvalidation.io/validators/vat/
 - ES `54362315K` `X5253868R` `M1234567L` `J99216582` `B64717838` : valide, aber ungültig (gleiche Quelle), 
