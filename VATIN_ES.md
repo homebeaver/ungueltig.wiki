@@ -6,6 +6,7 @@ Ist die erste Stelle nach dem Länderkürzel ein Buchstabe, handelt sich um eine
 #### Abkürzungen
 - NIF-IVA
 - N.IVA
+- DNI : Documento nacional de identidad
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
