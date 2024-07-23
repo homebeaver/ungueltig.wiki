@@ -4,7 +4,8 @@ Es geht um Kodierungen, Validierung, Prüfziffern usw.
 
 - [wikipedia Identifikatoren](https://de.wikipedia.org/wiki/Identifikator#Beispiele)
 - https://de.wikipedia.org/wiki/ISO/IEC_7064
-- http://www.pruefziffernberechnung.de/ - dort werden 56 Verfahren aufgeführt
+- https://de.wikipedia.org/wiki/Luhn-Algorithmus
+- http://www.pruefziffernberechnung.de/ - dort werden 56 Anwendungen aufgeführt
 - http://commons.apache.org/proper/commons-validator/
 - https://github.com/koblas/stdnum-js - codes by countries, from Albania (Vat Identifier) to ZA (South African Tax Identification Number)
 
