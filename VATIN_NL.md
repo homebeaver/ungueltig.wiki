@@ -23,6 +23,8 @@ Besonderheiten:
 - NL `010000446B01` : valide, aber ungültig 
 - NL `003660564B01` : gültig STAM + DE KONING BOUW B.V. EINDHOVEN
 - NL `111234567B01` : valide 
+- NL `004495445B01` : gültig OPENJONGERENVERENIGING DE KOORNBEURS, DELFT
+- NL 8099.44.686.B.01., NL 8038.72.987.B01
 
 #### Länge und Formate
 
