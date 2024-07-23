@@ -28,6 +28,9 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 ------- | ------------------ | ------ | ---
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U1234567n   | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678nn  | [[MOD 97-10]]
+[[VATIN_BG]] | TO-DO Dank dobawena stoinost (DDS)                 | 12345678(9)p  | ??
+[[VATIN_CY]] | TO-DO Arithmos Egrafis FPA                | 12345678P  | ??
+[[VATIN_CZ]] | TO-DO danove identifikacni cislo (DIC)                 | 1234567(89)p  | ??
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
@@ -36,13 +39,20 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | 1234567n    | MOD 11
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | aa123456789 | MOD 97
 [[VATIN_HR]] | Porez na dodanu vrijednost hrvatskog identifikacijski broj (PDV ID) | 1234567890n | [[MOD 11,10]]
+[[VATIN_HU]] | TO-DO közösségi adószám                | 1234567p  | ??
 [[VATIN_IE]] | value added tax identification number (VAT No)           | 1234567aX   | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n    | LUHN
 [[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | 123456nn       | MOD 89
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | 12345678(991)n | MOD 11
 [[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | 4234567890n    | MOD 11
-[[VATIN_NL]] | todo BTW-identificatienummer (OB-Nummer)                   | 12345678pB12   | MOD 11
+[[VATIN_MT]] | TO-DO value added tax identification number (VAT No)       | 1234567p  | ??
+[[VATIN_NL]] | to-do BTW-identificatienummer (OB-Nummer)                   | 12345678pB12   | MOD 11
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n     | MOD 11
+[[VATIN_PT]] | TO-DO o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC)               | 12345678p  | ??
+[[VATIN_RO]] | TO-DO cod de înregistrare în scopuri de TVA (TVA)               | 123456789p  | ??
+[[VATIN_SE]] | TO-DO Registreringsnummer för mervärdesskatt (MomsNr.)          | 12345678901  | ??
+[[VATIN_SK]] | TO-DO Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 123456789p  | ??
+[[VATIN_SI]] | TO-DO davčna številka (DDV)              | 1234567p  | ??
 [[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
