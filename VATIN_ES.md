@@ -38,21 +38,19 @@ Formato | Destinatario
 - ES `B28318236` `B63618474` `F20096525` gültig aus https://www.adresslabor.de/en/products/vat-id-no-check.html
 - ES `B63879597` `J61863718` sind valide, aber ungültig 
 - ES `W8265365J` : gültig aus [stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/es/cif.spec.ts)
-- // 'J99216582', 'B86670460', 'Q2876031B', 'N0112768G', 'W8265365J'
-
+- ES `J99216582` `B86670460` `Q2876031B` `N0112768G` sind valide, aber ungültig 
 
 #### Länge und Formate
-- neun, die erste und die letzte Stelle bzw. die erste oder die letzte Stelle kann ein Buchstabe sein 
+- neun, die erste oder die letzte Stelle kann ein Buchstabe sein 
 
 #### Prüfzeichensystem
-MOD 23 für Personenkennzahl, NIF-IVA.
-LUHN sonst, aber wie kommt es zu `X2482300W`?
+[[MOD 23]] und [[LUHN]]
 
 Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
 - Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZES) ohne Hinweis auf LUHN
-- [juntadeandalucia.es](http://www.juntadeandalucia.es/servicios/madeja/contenido/recurso/677)
+- [Formatos válidos para el NIF juntadeandalucia.es](http://www.juntadeandalucia.es/servicios/madeja/contenido/recurso/677)
 
 
