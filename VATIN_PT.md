@@ -1,0 +1,31 @@
+<!--- ### VATIN_PT --->
+
+### PORTUGAL o número de identificacao para efeitos do imposto sobre o valor acrescentado 
+... text ...
+
+#### Abkürzungen
+- NIPC 
+
+#### Freigabe 
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
+
+#### Beispiele
+- PT `502757191` : valide, aber ungültig. Quelle bmf.gv.at
+- PT `136695973` : valide, aber ungültig. Quelle pruefziffernberechnung.de
+- PT `501964843` : valide, aber ungültig. Quelle https://old.formvalidation.io/validators/vat/
+- PT `504308548` : valide, aber ungültig. Quelle https://www.adresslabor.de/en/products/vat-id-no-check.html
+- PT `510728189` : gültig CLARANET II SOLUTIONS, S.A. PORTO
+
+#### Länge und Formate
+- neun, nur Ziffern
+
+#### Prüfzeichensystem
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
+- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE)
+
+
+
