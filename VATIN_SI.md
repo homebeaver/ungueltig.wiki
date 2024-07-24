@@ -14,7 +14,7 @@
 - SI `15012557` : valide, aber ungültig. Quelle bmf.gv.at
 - SI `59082437` : valide, aber ungültig. Quelle pruefziffernberechnung.de
 - SI `50223054` : gültig POSTOJNSKA JAMA, D.D. POSTOJNA. Quelle https://old.formvalidation.io/validators/vat/
-- PT `45063575` `56494416` : valide, aber ungültig. Quelle https://www.adresslabor.de/en/products/vat-id-no-check.html
+- SI `45063575` `56494416` : valide, aber ungültig. Quelle https://www.adresslabor.de/en/products/vat-id-no-check.html
 - SI `21649405` : gültig STANOVANJSKO PODJETJE KONJICE D.O.O.
 
 #### Länge und Formate
