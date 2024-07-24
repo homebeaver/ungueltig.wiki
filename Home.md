@@ -6,8 +6,8 @@ Zunehmend werden wir mit Codes konfrontiert. Ausweis-, Steuer- Kreditkartennumme
 Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre verschwand die 4-stellige Postleitzahl. Sie wurde durch eine 5-stellige ersetzt. Ländercodes sind uns geläufig DE, CH, usw. Welche ISO 3166-1 alpha-2 codes sind gültig? Sind sie eindeutig? Hat jedes Land einen alpha-2 code?
 
 - [wikipedia Identifikatoren](https://de.wikipedia.org/wiki/Identifikator#Beispiele)
-- [wikipedia normierte Prüfzeichensysteme](https://de.wikipedia.org/wiki/ISO/IEC_7064)
-- https://de.wikipedia.org/wiki/Luhn-Algorithmus
+- [wikipedia normierte Prüfzeichensysteme ISO/IEC_7064](https://de.wikipedia.org/wiki/ISO/IEC_7064#Normierte_Systeme)
+- [wikipedia Luhn ISO/IEC 7812-1](https://de.wikipedia.org/wiki/Luhn-Algorithmus)
 - http://www.pruefziffernberechnung.de/ - dort werden 56 Anwendungen aufgeführt
 - http://commons.apache.org/proper/commons-validator/
 - https://github.com/koblas/stdnum-js - codes by countries, from Albania (Vat Identifier) to ZA (South African Tax Identification Number)
