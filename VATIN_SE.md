@@ -1,7 +1,7 @@
 <!--- ### VATIN_SE --->
 
 ### SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer) 
-... text ...
+Die letzten zwei Stellen werden für die Validierung weggelassen.
 
 #### Abkürzungen
 
@@ -12,9 +12,12 @@
 - Name und Adresse : JA
 
 #### Beispiele
-- DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+- SE `136695975523` : valide, aber ungültig. Quelle bmf.gv.at
+- SE `556188840401` : gültig OLLE SVENSSONS PARTIAFFÄR AKTIEBOLAG. Quelle pruefziffernberechnung.de
+- SE `123456789701` : valide, aber ungültig. Quelle https://old.formvalidation.io/validators/vat/
+- SE `556052851401` : gültig Scandinavian Eyewear AB, JÖNKÖPING. Quelle https://www.adresslabor.de/en/products/vat-id-no-check.html
+- SE `556680144401` : gültig XLN Audio AB, STOCKHOLM
+- SE `556510247101` : gültig amo kraftkabel AB, ALSTERMO
 
 #### Länge und Formate
 
@@ -26,8 +29,7 @@ Das verwendete LUHN Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
-- Das Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) basiert auf dem "alten" neunstelligen Format, ist aber korrekt und der Algorithmus funktioniert auch mit dem zehnstelligen Format
-- https://finanzen.belgium.be/de/unternehmen/mwst
+- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) 
 
 
 
