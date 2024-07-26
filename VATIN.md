@@ -50,7 +50,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n     | MOD 11
 [[VATIN_PT]] | o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC) | 12345678p | [[MOD 11]]
 [[VATIN_RO]] | TO-DO cod de înregistrare în scopuri de TVA (TVA)               | 123456789p  | ??
-[[VATIN_SE]] | TO-DO Registreringsnummer för mervärdesskatt (MomsNr.)          | 12345678901  | ??
+[[VATIN_SE]] | TO-DO Registreringsnummer för mervärdesskatt (MomsNr.)          | 123456789p01  | [[LUHN]]
 [[VATIN_SK]] | TO-DO Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 123456789p  | ??
 [[VATIN_SI]] | davčna številka (DDV)                                      | 1234567p  | [[MOD 11]]
 [[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
