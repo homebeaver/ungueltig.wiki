@@ -5,7 +5,6 @@ HU
 ... text ...
 
 #### Abkürzungen
-
 - ÁFA
 
 #### Freigabe 
@@ -14,11 +13,9 @@ HU
 
 #### Beispiele
 - HU `21376414` `10597190` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.pdf bmf.gv.at
-- HU `10597190` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+- HU `12892312` : gültig CNCEDU KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG - Aus https://old.formvalidation.io/validators/vat/
 
 #### Länge und Formate
-
 - acht, nur Ziffern
 
 #### Prüfzeichensystem
