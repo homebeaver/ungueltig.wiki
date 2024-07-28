@@ -1,11 +1,14 @@
 <!--- ### VATIN_BG --->
 
 ### BULGARIEN Dank dobawena stoinost 
- BG 
-... text ...
+ * The Bulgarian VAT (Данък върху добавената стойност) number is either 9 (for legal entities)
+ * or 10 digits (for physical persons, foreigners and others) long. 
+ * Each type of number has its own check digit algorithm.
+
+At the beginning of January 2022, the Bulgarian tax authorities changed the VAT identification number (VAT ID) of a large number of natural persons. The Bulgarian VAT ID consisted of 12 digits (BG + 10 digits) for these individuals and is now replaced by an 11 digit VAT ID (BG + 9 digits). The VAT IDs to be replaced will have an end date of 03-01-2022. The new VAT IDs have a start date of 04-01-2022.
 
 #### Abkürzungen
-- DDS = ДДС
+- DDS = ДДС : Данък върху добавената стойност
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
