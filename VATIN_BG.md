@@ -13,13 +13,7 @@
 
 #### Beispiele
 - BG `175074752` : gültig ПРОФИ КРЕДИТ БЪЛГАРИЯ - ЕООД. Aus [old.formvalidation.io](https://old.formvalidation.io/validators/vat/)
-- BG `7523169263` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
-[BG175074752](javascript: void(0);)
-[BG 7523169263](javascript: void(0);)
-[BG8032056031](javascript: void(0);)
-[BG7542011030](javascript: void(0);)
-[BG7111042925](javascript: void(0);)
+- BG `7523169263` `8032056031` `7542011030`: valide, aber ungültig (gleiche Quelle)
 
 #### Länge und Formate
 - neun oder zehn, nur Ziffern
