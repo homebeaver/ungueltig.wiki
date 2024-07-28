@@ -18,6 +18,11 @@ At the beginning of January 2022, the Bulgarian tax authorities changed the VAT 
 - BG `175074752` : gültig ПРОФИ КРЕДИТ БЪЛГАРИЯ - ЕООД. Aus [old.formvalidation.io](https://old.formvalidation.io/validators/vat/)
 - BG `7523169263` `8032056031` `7542011030` `7111042925`: valide, aber ungültig (gleiche Quelle)
 
+Mitgliedstaat BG
+MwSt-Nummer
+207839658
+Name
+ЕКОНТ ЕКСПРЕС - АД
 #### Länge und Formate
 - neun oder zehn, nur Ziffern
 
