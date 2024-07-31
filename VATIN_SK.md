@@ -8,7 +8,7 @@
 
 #### Freigabe 
 - Konstruktionsregeln : JA
-- Name und Adresse : JA
+- Name und Adresse : ??
 
 #### Beispiele
 - SK `4030000007` : valide, aber ungültig. Aus bmf.gv.at
