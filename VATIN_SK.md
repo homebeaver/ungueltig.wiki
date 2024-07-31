@@ -1,7 +1,7 @@
 <!--- ### VATIN_SK --->
 
 ### SLOWAKEI Identifikačné číslo pre daň z pridanej hodnoty
-... text ...
+Es gibt keine Prüfziffer. Die DPH muss durch 11 teilbar sein.
 
 #### Abkürzungen
 - IČ DPH
@@ -11,7 +11,8 @@
 - Name und Adresse : JA
 
 #### Beispiele
-- SK : `2120567108` valide [SEDLÁČEK, advokátska kancelária s.r.o](http://aksedlacek.sk/kontakt)
+- SK : `2120567108` valide [Markon s.r.o. Bratislava](https://www.markon.sk/kontakt)
+- SK : `2021896096` valide [SEDLÁČEK, advokátska kancelária s.r.o](http://aksedlacek.sk/kontakt)
 - SK `4030000007` : valide, aber ungültig. Aus bmf.gv.at
 - SK `2022749619` : valide, aber ungültig. Aus https://old.formvalidation.io/validators/vat/
 
