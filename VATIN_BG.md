@@ -2,7 +2,9 @@
 
 ### BULGARIEN Dank dobawena stoinost 
 Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige [[TIN]].
- * The Bulgarian VAT (Данък върху добавената стойност) number is either 9 (for legal entities)
+
+The Bulgarian VAT (Данък върху добавената стойност) number [Quelle: koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/bg/vat.ts)
+ * is either 9 (for legal entities)
  * or 10 digits (for physical persons, foreigners and others) long. 
  * Each type of number has its own check digit algorithm.
 
