@@ -1,6 +1,7 @@
 <!--- ### VATIN_BG --->
 
 ### BULGARIEN Dank dobawena stoinost 
+Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige [[TIN]].
  * The Bulgarian VAT (Данък върху добавената стойност) number is either 9 (for legal entities)
  * or 10 digits (for physical persons, foreigners and others) long. 
  * Each type of number has its own check digit algorithm.
@@ -15,15 +16,17 @@ At the beginning of January 2022, the Bulgarian tax authorities changed the VAT 
 - Name und Adresse : JA
 
 #### Beispiele
-- BG `207839658` : gültig ЕКОНТ ЕКСПРЕС - АД
-- BG `175074752` : gültig ПРОФИ КРЕДИТ БЪЛГАРИЯ - ЕООД. Aus [old.formvalidation.io](https://old.formvalidation.io/validators/vat/)
-- BG `7523169263` `8032056031` `7542011030` `7111042925`: valide, aber ungültig (gleiche Quelle)
 
 Mitgliedstaat | BG
 -- | --
 MwSt-Nummer | 831650349
 Name | НЕСТЛЕ БЪЛГАРИЯ - АД
 Adresse | жк ЛЮЛИН 1ЕВРОПА №128 обл.СОФИЯ, гр.СОФИЯ 1360
+
+- BG `831650349` : gültig (Nestlé) НЕСТЛЕ БЪЛГАРИЯ - АД
+- BG `207839658` : gültig ЕКОНТ ЕКСПРЕС - АД
+- BG `175074752` : gültig ПРОФИ КРЕДИТ БЪЛГАРИЯ - ЕООД. Aus [old.formvalidation.io](https://old.formvalidation.io/validators/vat/)
+- BG `7523169263` `8032056031` `7542011030` `7111042925`: valide, aber ungültig (gleiche Quelle)
 
 #### Länge und Formate
 - neun oder zehn, nur Ziffern
