@@ -10,4 +10,6 @@ MwSt-Nummer | 11198699
 Name | MEGAOIL SRL
 Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 
+- RO 15641860 : gültig [FERTIAGRO S.R.L.](https://fertiagro.ro/contact-us/)
+
 
