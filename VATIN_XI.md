@@ -4,7 +4,7 @@
 
 Seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet.
 
-https://www.tax.service.gov.uk/check-vat-number/enter-vat-details
+Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine UK-nr ist.
 
 #### Abkürzungen
 
@@ -13,15 +13,9 @@ https://www.tax.service.gov.uk/check-vat-number/enter-vat-details
 #### Beispiele
 Mitgliedstaat / Nordirland | XI
 ---- | ----
-MwSt-Nummer | 110305878
+MwSt-Nummer | `110305878`
 Name | BULLSEYE COUNTRY SPORT LTD
-Adresse |
-20 DROMORE ROAD
-CALEDON
-
-
-
-BT68 4XS
+Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
 - XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
 
