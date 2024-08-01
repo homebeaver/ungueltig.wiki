@@ -11,7 +11,19 @@ https://www.tax.service.gov.uk/check-vat-number/enter-vat-details
 - VAT Reg.No.
 
 #### Beispiele
-XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
+Mitgliedstaat / Nordirland | XI
+---- | ----
+MwSt-Nummer | 110305878
+Name | BULLSEYE COUNTRY SPORT LTD
+Adresse |
+20 DROMORE ROAD
+CALEDON
+
+
+
+BT68 4XS
+
+- XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
 
 XI 366303068 : gültig https://www.donnellygroup.co.uk/ Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068
 
