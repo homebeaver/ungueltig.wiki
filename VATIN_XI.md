@@ -14,7 +14,7 @@ Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/ch
 Mitgliedstaat / Nordirland | XI
 ---- | ----
 MwSt-Nummer | `110305878`
-Name | BULLSEYE COUNTRY SPORT LTD
+Name | [BULLSEYE COUNTRY SPORT LTD](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
 Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
 - XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
