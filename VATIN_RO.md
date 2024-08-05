@@ -3,6 +3,8 @@
 ### RUMÄNIEN cod de înregistrare în scopuri de TVA 
 (sap:) Romania VAT number is called Codul de identificare fiscală (CIF)
 
+Nationale Validierung: https://www.anaf.ro/RegistruTVA/
+
 #### Abkürzungen
 - TVA 
 
