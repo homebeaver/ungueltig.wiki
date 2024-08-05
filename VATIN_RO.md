@@ -1,17 +1,17 @@
 <!--- ### VATIN_RO --->
 
 ### RUMÄNIEN cod de înregistrare în scopuri de TVA 
-(wiki) Romania VAT number is called Codul de identificare fiscală (CIF)
+(sap:) Romania VAT number is called Codul de identificare fiscală (CIF)
 
 #### Abkürzungen
 - TVA 
 
 #### Freigabe 
-- Konstruktionsregeln : JA
+- Konstruktionsregeln : NEIN
 - Name und Adresse : JA
 
 #### Beispiele
-Aus SAP : 
+Aus sap.com : 
 
 Mitgliedstaat | RO
 -- | --
@@ -28,12 +28,7 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 - maximal zehn, nur Ziffern Ziffernfolge nicht mit Ø beginnend
 
 #### Prüfzeichensystem
-
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
-
-bzw.
-
-Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675257.html
