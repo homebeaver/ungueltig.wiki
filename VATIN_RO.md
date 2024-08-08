@@ -27,7 +27,7 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 
 
 #### Länge und Formate
-- maximal zehn, nur Ziffern Ziffernfolge nicht mit Ø beginnend
+- maximal zehn, nur Ziffern. Ziffernfolge nicht mit Ø beginnend
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
