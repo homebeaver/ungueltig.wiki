@@ -45,7 +45,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | 123456nn       | MOD 89
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | 12345678(991)n | MOD 11
 [[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | 4234567890n    | MOD 11
-[[VATIN_MT]] | TO-DO value added tax identification number (VAT No)       | 1234567p  | ??
+[[VATIN_MT]] | TO-DO value added tax identification number (VAT No)       | 123456pp  | MOD 37
 [[VATIN_NL]] | BTW-identificatienummer (OB-Nummer)                        | 12345678pB12   | MOD 11
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n     | MOD 11
 [[VATIN_PT]] | o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC) | 12345678p | [[MOD 11]]
