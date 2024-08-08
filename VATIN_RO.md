@@ -27,7 +27,7 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 - RO `27825131` : gültig [NUTRISOYA SRL](https://nutrisoya.ro/)
 - RO `17292740` : gültig [ATLAS MOTORS SRL](https://www.atlassib.ro/contact/)
 - RO `19125650` : gültig [KONIG FRANKSTAHL SRL](https://konigfrankstahl.ro/de/kontakt/)
-
+- RO 6255950 https://www.pletl.ro/contact
 
 #### Länge und Formate
 - maximal zehn, nur Ziffern. Ziffernfolge nicht mit Ø beginnend
