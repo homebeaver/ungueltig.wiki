@@ -1,7 +1,7 @@
 <!--- ### VATIN_RO --->
 
 ### RUMÄNIEN cod de înregistrare în scopuri de TVA 
-Rumänische Steuernummern sind fast immer 7-stellig. Sie können aber zwischen 2 und 10 Zeichen lang sein.
+Rumänische Steuernummern sind fast immer 8-stellig. Sie können aber zwischen 2 und 10 Zeichen lang sein.
 
 (sap:) Romania VAT number is called Codul de identificare fiscală (CIF)
 
