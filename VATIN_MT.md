@@ -1,18 +1,19 @@
 <!--- ### VATIN_MT --->
 
 ### MALTA value added tax identification number 
-... text ...
+Man kann kaum gültige VATINs aus Malta finden.
 
 #### Abkürzungen
 - VAT No
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
-- Name und Adresse : JA?
+- Name und Adresse : JA
 
 #### Beispiele
 - MT `15121333` : valide, aber ungültig. Aus sap.com
 - MT `11679112` : valide, aber ungültig. Aus https://old.formvalidation.io/validators/vat/
+- MT `20200019` : gültig. BAJADA NEW ENERGY LIMITED, MRS3000 Marsa
 
 #### Länge und Formate
 - acht, nur Ziffern 
