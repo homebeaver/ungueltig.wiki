@@ -1,7 +1,8 @@
 <!--- ### VATIN_CZ --->
 
 ### TSCHECHISCH REPUBLIK daňové identifiační číslo (DIČ) 
-... text ...
+- 8-stellig : legal entities
+- 9-stellig und 10-stellig : individuals
 
 #### Abkürzungen
 - DIČ
@@ -12,8 +13,9 @@
 
 #### Beispiele
 - CZ `46505334` : valide und gültig, Skip Events s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus sap.com
+- CZ `395601439` `640903926`: valide, aber ungültig. (9-stellig - gleiche Quelle)
 - CZ `25123891` : gültig K+K Hotel s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus https://old.formvalidation.io/validators/vat/
-- CZ `7103192745` : gültig Josef Mazánek, CHABAŘOVICE
+- CZ `7103192745` : gültig Josef Mazánek, CHABAŘOVICE (born 71)
 - CZ `991231123` `640903926 `: valide, aber ungültig. Gleiche Quelle
 
 #### Länge und Formate
