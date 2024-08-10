@@ -6,6 +6,7 @@
 
 #### Abkürzungen
 - DIČ
+- IČO : Identifikační číslo osoby https://cs.wikipedia.org/wiki/Identifika%C4%8Dn%C3%AD_%C4%8D%C3%ADslo_osoby
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
