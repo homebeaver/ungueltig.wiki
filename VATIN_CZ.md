@@ -1,0 +1,30 @@
+<!--- ### VATIN_CZ --->
+
+### TSCHECHISCH REPUBLIK daňové identifiační číslo (DIČ) 
+... text ...
+
+#### Abkürzungen
+- DIČ
+
+#### Freigabe 
+- Konstruktionsregeln : NEIN
+- Name und Adresse : JA
+
+#### Beispiele
+- CZ `46505334` : valide und gültig, Skip Events s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus sap.com
+- CZ `25123891` : gültig K+K Hotel s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus https://old.formvalidation.io/validators/vat/
+- CZ `7103192745` : gültig Josef Mazánek, CHABAŘOVICE
+- CZ `991231123` `640903926 `: valide, aber ungültig. Gleiche Quelle
+
+#### Länge und Formate
+- acht, neun oder zehn, nur Ziffern 
+
+#### Prüfzeichensystem
+Das verwendete MOD 11,10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+- https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674496.html
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der maltesischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt. 
+
+
+
