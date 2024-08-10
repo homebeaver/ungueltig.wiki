@@ -1,6 +1,6 @@
 <!--- ### VATIN_CZ --->
 
-### TSCHECHISCH REPUBLIK daňové identifiační číslo (DIČ) 
+### TSCHECHISCHE REPUBLIK daňové identifiační číslo (DIČ) 
 - 8-stellig : legal entities
 - 9-stellig und 10-stellig : individuals
 
