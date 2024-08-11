@@ -4,6 +4,8 @@
 - 8-stellig : legal entities
 - 9-stellig und 10-stellig : individuals
 
+https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int_dp_prij.cgi?ZPRAC=FDPHI2&poc_dic=2&OK=Zobraz
+
 #### Abkürzungen
 - DIČ
 - IČO : Identifikační číslo osoby https://cs.wikipedia.org/wiki/Identifika%C4%8Dn%C3%AD_%C4%8D%C3%ADslo_osoby
