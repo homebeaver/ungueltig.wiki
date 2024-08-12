@@ -1,10 +1,10 @@
 <!--- ### VATIN_CZ --->
 
 ### TSCHECHISCHE REPUBLIK daňové identifiační číslo (DIČ) 
-Es gibt mehrere Formen mit unterschiedlichen Längen und Formaten:
+Die DIČ ist identisch mit der Steuernummer für die Einkommensteuer (TIN) in Tschechien. Es gibt mehrere Formen mit unterschiedlichen Längen und Formaten:
 - 8-stellig : für Unternehmen (legal entities)
 
-drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das Geschlecht ableiten lässt 
+drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das Geschlecht ableiten lässt ([siehe Personenkennzeichen](https://de.wikipedia.org/wiki/Personenkennzeichen))
 - 9-stellig ohne Prüfziffer, Validierung nicht möglich 
 - 9-stellig mit Prüfziffer 
 - und 10-stellig mit Prüfziffer 
