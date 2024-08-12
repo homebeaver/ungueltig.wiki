@@ -1,8 +1,13 @@
 <!--- ### VATIN_CZ --->
 
 ### TSCHECHISCHE REPUBLIK daňové identifiační číslo (DIČ) 
-- 8-stellig : legal entities
-- 9-stellig und 10-stellig : individuals
+Es gibt mehrere Formen mit unterschiedlichen Längen und Formaten:
+- 8-stellig : für Unternehmen (legal entities)
+
+drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das Geschlecht ableiten lässt 
+- 9-stellig ohne Prüfziffer, Validierung nicht möglich 
+- 9-stellig mit Prüfziffer 
+- und 10-stellig mit Prüfziffer 
 
 https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int_dp_prij.cgi?ZPRAC=FDPHI2&poc_dic=2&OK=Zobraz
 
