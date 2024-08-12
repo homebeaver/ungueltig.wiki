@@ -22,6 +22,7 @@ https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int
 
 #### Beispiele
 - CZ `00311391` : gültig [CENDIS, s.p.](https://www.cendis.cz/kontakt/), PRAHA
+- CZ `24276855` : gültig [JM-Networks, s.r.o.](https://www.jmnet.cz/jak-se-pripojit-firma), PRAHA
 - CZ `46505334` : valide und gültig, Skip Events s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus sap.com
 - CZ `395601439` `640903926`: valide, aber ungültig. (9-stellig - gleiche Quelle)
 - CZ `25123891` : gültig K+K Hotel s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus https://old.formvalidation.io/validators/vat/
