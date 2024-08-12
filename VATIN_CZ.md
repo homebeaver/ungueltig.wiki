@@ -29,12 +29,13 @@ https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int
 #### Länge und Formate
 - acht, neun oder zehn, nur Ziffern 
 
+Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : `640903926`
+
 #### Prüfzeichensystem
-Das verwendete MOD 11,10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendeten MOD 11,10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674656.html)
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der tschechischen Umsatzsteuer Identifikationsnummern wurde nicht zugestimmt. 
-
 
 
