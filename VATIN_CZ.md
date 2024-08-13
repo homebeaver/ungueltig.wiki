@@ -9,7 +9,7 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 - 9-stellig mit Prüfziffer 
 - und 10-stellig mit Prüfziffer 
 
-[Check Individual DIC] (https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int_dp_prij.cgi?ZPRAC=FDPHI2&poc_dic=2&OK=Zobraz) in mfcr.cz/adis
+[Check Individual DIC](https://adisspr.mfcr.cz/adis/jepo/epo/dpr/apl_ramce.htm?R=/cgi-bin/adis/idph/int_dp_prij.cgi?ZPRAC=FDPHI2&poc_dic=2&OK=Zobraz) on mfcr.cz/adis
 
 #### Abkürzungen
 - DIČ
