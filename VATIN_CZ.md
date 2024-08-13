@@ -29,6 +29,7 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 - CZ `25123891` : gültig K+K Hotel s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus https://old.formvalidation.io/validators/vat/
 - CZ `7103192745` : gültig Josef Mazánek, CHABAŘOVICE (born 71)
 - CZ `991231123` `640903926 `: valide, aber ungültig. Gleiche Quelle
+- CZ `6852294449` `7952290292` `8160010610` `110101111` `1152291111` `6956220612` `7211240180` : Beispiele aus TIN_-_country_sheet_CZ_de.pdf
 
 #### Länge und Formate
 - acht, neun oder zehn, nur Ziffern 
