@@ -29,8 +29,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | U1234567n   | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678nn  | [[MOD 97-10]]
 [[VATIN_BG]] | TO-DO Dank dobawena stoinost (DDS)                 | 12345678(9)p  | ??
-[[VATIN_CY]] | TO-DO Arithmos Egrafis FPA                | 12345678P  | ??
-[[VATIN_CZ]] | TO-DO danove identifikacni cislo (DIC)                 | 1234567(89)p  | ??
+[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | 02345678P   | MOD 26
+[[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | 1234567(89)p| MOD 11
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
