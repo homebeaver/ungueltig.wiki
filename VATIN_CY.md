@@ -4,7 +4,7 @@
 CY ... text ...
 
 #### Abkürzungen
-- ? keine
+- ΦΠΑ 
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
@@ -12,7 +12,7 @@ CY ... text ...
 
 #### Beispiele
 - CY `30010823A` : [LIDL Cyprus](https://www.lidl.com.cy/c/en-CY/information/s10020625?hidebanner=true)
-- CY `10259033P` : valide aus [formvalidation.io](https://old.formvalidation.io/validators/vat/)
+- CY `10259033P` : valide, aber ungültig. Aus [formvalidation.io](https://old.formvalidation.io/validators/vat/)
 - AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
 - AT `U13585627` : valide, aber ungültig 
 
@@ -31,7 +31,3 @@ Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverf
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) Einer Veröffentlichung der Konstruktionsregeln der zypriotischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt.
-- https://finanzen.belgium.be/de/unternehmen/mwst
-
-
-
