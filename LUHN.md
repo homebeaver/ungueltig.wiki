@@ -5,5 +5,5 @@ Das **LUHN** Prüfzeichensystem ist ein MOD 10 System, siehe [de.wikipedia Luhn-
 - Kreditkarten-Nummer ([PAN](https://de.wikipedia.org/wiki/Primary_Account_Number))
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
-- [[Firmensteuernummer SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido (NIF-IVA)|VATIN_SE]] ([[VATIN]])
+- Firmensteuernummer [[SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido (NIF-IVA)|VATIN_SE]] ([[VATIN]])
 
