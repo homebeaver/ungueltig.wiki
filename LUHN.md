@@ -1,7 +1,7 @@
 <!--- ### LUHN --->
 
 ### LUHN Prüfzeichensystem
-Das **LUHN** Prüfzeichensystem ist ein MOD 10 System, siehe [de.wikipedia](https://de.wikipedia.org/wiki/Luhn-Algorithmus). Vor Ausgabe der ISO 7064 waren Prüfzeichensysteme für spezielle Anwendungen schon in verschiedenen anderen ISO-Normen enthalten: ISO 2894 (inzwischen zurückgezogen) für geprägte Kreditkartennummern [7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812). Der LUHN-Algorithmus wird verwendet in
+Das **LUHN** Prüfzeichensystem ist ein MOD 10 System, siehe [de.wikipedia Luhn-Algorithmus](https://de.wikipedia.org/wiki/Luhn-Algorithmus). Der Luhn-Algorithmus ist zwar kein offiziell genormter Standard im Sinne einer ISO-Norm, er hat sich jedoch als de-facto-Standard in vielen Bereichen etabliert. Er wird häufig in Verbindung mit Normen wie [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) (Identifikationskarten – Nummerierungssysteme) als Best Practice empfohlen. Der LUHN-Algorithmus wird verwendet in
+- Kreditkarten-Nummer ([PAN](https://de.wikipedia.org/wiki/Primary_Account_Number))
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
-- Kreditkarten-Nummer ([PAN](https://de.wikipedia.org/wiki/Primary_Account_Number))
