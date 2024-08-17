@@ -5,11 +5,13 @@ xxx
 
 #### Abkürzungen
 - P.IVA : Partita IVA (IVA = Imposta sul Valore Aggiunto) 
+- P.I. 
 
 #### Name und Adresse freigegeben 
 JA
+
 #### Beispiele
-- Confezioni Valentina Srl - All rights reserved - P.Iva 01680870670
+- P.I. 01680870670 Confezioni Valentina Srl - All rights reserved - P.Iva 01680870670
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php
