@@ -11,7 +11,11 @@ xxx
 JA
 
 #### Beispiele
-- P.I. 01680870670 Confezioni Valentina Srl - All rights reserved - P.Iva 01680870670
+<!---  
+style="font-family:monospace,monospace; color:brown;"| <b style="color:teal">EG</b><span style="color:olive">pp</span> <span style="color:red">bbbb</span><span style="color:orange"> ssss</span> kkkk kkkk kkkk kkkk k
+--->
+
+- P.I. 01680870670 Confezioni Valentina Srl - All rights reserved - P.Iva <b style="color:teal">IT <span style="color:red">01680870670</span>
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php
