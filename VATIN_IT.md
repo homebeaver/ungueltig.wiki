@@ -16,7 +16,7 @@ style="font-family:monospace,monospace; color:brown;"| <b style="color:teal">EG<
 
 $${\color{red}Red}$$
 --->
-
+- <code style="font-family:monospace,monospace; color:brown;"| <b style="color:teal">EG</b><span style="color:olive">pp</span> <span style="color:red">bbbb</span><span style="color:orange"> ssss</span> kkkk kkkk kkkk kkkk k>
 - P.I. 01680870670 Confezioni Valentina Srl - All rights reserved - P.Iva $${\color{blue}IT} \space {\color{red}01680870670}$$ 
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
