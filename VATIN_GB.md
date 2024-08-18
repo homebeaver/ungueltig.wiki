@@ -30,7 +30,8 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 - GB `613451470` : güitig, UNIVERSITY OF LEEDS. Aus https://www.adresslabor.de/en/products/vat-id-no-check.html
 - GB `107328000` : güitig, IBM UNITED KINGDOM LIMITED
 - GB `766800804` : güitig, IDOX SOFTWARE LTD
-- GB `980780684` : ungüitig. Aus https://old.formvalidation.io/validators/vat/
+- GB `980780684` : ungüitig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
+- GB `340804329` : güitig, SUNS LIFESTYLE LIMITED
 
 - XI/GB `434031494` : valide, aber nicht gültig (aus AT-Doku)
 
