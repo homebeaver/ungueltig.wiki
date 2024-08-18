@@ -1,7 +1,10 @@
 <!--- ### VATIN_GB --->
 
 ### NORDIRLAND value added tax registration number 
-Für den EU-Binnenmarkt spielt die GB-VATIN seit dem Brexit keine Rolle.
+Für den EU-Binnenmarkt spielen die GB-VATINs fast keine Rolle mehr. Aber die aus Nordirland. Denn seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet. Die nordirische **VAT Reg.No** ist genauso aufgebaut wie die GB-VATINs.
+
+Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine UK-nr ist.
+
 VAT (United Kingdom (and Isle of Man) VAT registration number). The VAT number can either be a 9-digit standard number, a 12-digit standard number followed by a 3-digit branch identifier, a 5-digit number for government departments (first two digits are GD) or a 5-digit number for health authorities (first two digits are HA). The 9-digit variants use a weighted checksum.
 
 #### Abkürzungen
@@ -12,12 +15,39 @@ VAT (United Kingdom (and Isle of Man) VAT registration number). The VAT number c
 - Name und Adresse : JA
 
 #### Beispiele
-- DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+Mitgliedstaat / Nordirland | XI
+---- | ----
+MwSt-Nummer | `110305878`
+Name | [BULLSEYE COUNTRY SPORT LTD](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
+Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
+
+- XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
+
+XI 366303068 : gültig https://www.donnellygroup.co.uk/ Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068
+
+XI 174918964 : ungültig https://www.respond.co.uk/ VAT Number GB 174918964 RESPOND HEALTHCARE LIMITED
+
+XI 434031494 : valide, aber nicht gültig (aus AT-Doku)
+
+VAT Mod 97 :  562235945
+
+VAT Mod 9755 : 562 2359 87
 
 #### Länge und Formate
-- neun oder zwölf, nur Ziffern; für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA;
+- neun oder zwölf, nur Ziffern 
+- für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA;
+ 
+Das ist doch widersprüchlich, was das bzst.de da schreibt! en-wiki: The current modulus-97 series ran out during 2010, so a parallel series of numbers was introduced from November 2009 for new registrations, restarting at 100 nnnn nn and following the same format but with the last two digits derived from an alternative algorithm known as "9755"
+
+In der AT-Doku steht noch das GB-Format. MOD97!
+
+Format 1 : This format applies to Government departments and Health authorities. Also GD123 oder HA567. Wo bleibt die PZ? Das klärt en-wiki:
+The GD and HA formats may also be formatted as GB888 8xxx yy for EU compatibility, where xxx is the 3-digit number from the short format and yy is the 2-digit modulus-97 check number.
+
+Format 2 : This format applies to all others 
+
+UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum 10 March 2009.ppt
+
 
 #### Prüfzeichensystem
 
@@ -30,7 +60,7 @@ Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverf
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
 - Das Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE) basiert auf dem "alten" neunstelligen Format, ist aber korrekt und der Algorithmus funktioniert auch mit dem zehnstelligen Format
-- https://finanzen.belgium.be/de/unternehmen/mwst
+- [gov.uk/hmrc-internal-manuals](https://www.gov.uk/hmrc-internal-manuals/vat-government-and-public-bodies/vatgpb9400)
 
 
 
