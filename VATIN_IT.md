@@ -21,7 +21,7 @@ ${\color{teal}IT} \space {\color{orange}0168087067} {\color{olive}0}$
 
 --->
 - IT ${\color{black}0168087} {\color{orange}067} {\color{olive}0}$ : gültig "Confezioni Valentina Srl" in [Provinz Teramo (TE)](https://de.wikipedia.org/wiki/Provinz_Teramo)
-- IT `04536640404` : gültig [spiagge.it](https://www.spiagge.it/), Rimini RI
+- IT `04536640404` : gültig [spiagge.it](https://www.spiagge.it/), Rimini ([RN](https://de.wikipedia.org/wiki/Provinz_Rimini))
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php [Provincia di Torino](https://it.wikipedia.org/wiki/Provincia_di_Torino)
