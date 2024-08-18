@@ -1,7 +1,7 @@
 <!--- ### VATIN_IT --->
 
 ### ITALIEN il numero di registrazione IVA 
-xxx
+In der **Partita IVA** ist die [Provinz](https://de.wikipedia.org/wiki/Italienische_Provinzen) kodiert
 
 #### Abkürzungen
 - P.IVA : Partita IVA (IVA = Imposta sul Valore Aggiunto) 
@@ -20,7 +20,7 @@ $${\color{red}Red}$$
 ${\color{teal}IT} \space {\color{orange}0168087067} {\color{olive}0}$
 
 --->
-- IT ${\color{black}0168087} {\color{orange}067} {\color{olive}0}$ : gültig "Confezioni Valentina Srl" 
+- IT ${\color{black}0168087} {\color{orange}067} {\color{olive}0}$ : gültig "Confezioni Valentina Srl" in [Provinz Teramo](https://de.wikipedia.org/wiki/Provinz_Teramo)
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php
