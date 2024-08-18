@@ -32,7 +32,10 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 - GB `766800804` : güitig, IDOX SOFTWARE LTD
 - GB `980780684` : ungüitig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
 - GB `340804329` : güitig, SUNS LIFESTYLE LIMITED
+
 - GB `888801276` : == `GD012` güitig, CENTRE FOR MANAGEMENT & POLICY STUDIES CIVIL SERVICE COLLEGE
+- GB `888851256` : == `HA512` güitig, HIGH SPEED TWO (HS2) LIMITED
+
 - XI/GB `434031494` : valide, aber nicht gültig (aus AT-Doku)
 
 VAT Mod 97   :  GB 562235945 nicht gültig
