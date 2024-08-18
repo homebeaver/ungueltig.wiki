@@ -21,17 +21,22 @@ MwSt-Nummer | `110305878`
 Name | [BULLSEYE COUNTRY SPORT LTD](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
 Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
-- XI 110305878 : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
+- XI `110305878` : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
+- XI `366303068` : gültig https://www.donnellygroup.co.uk/ Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068
 
-XI 366303068 : gültig https://www.donnellygroup.co.uk/ Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068
+- XI `174918964` : ungültig https://www.respond.co.uk/ VAT Number GB 174918964 
+- GB `174918964` : güitig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
 
-XI 174918964 : ungültig https://www.respond.co.uk/ VAT Number GB 174918964 RESPOND HEALTHCARE LIMITED
+- GB `613451470` : güitig, UNIVERSITY OF LEEDS. Aus https://www.adresslabor.de/en/products/vat-id-no-check.html
+- GB `107328000` : güitig, IBM UNITED KINGDOM LIMITED
+- GB `766800804` : güitig, IDOX SOFTWARE LTD
+- GB `980780684` : ungüitig. Aus https://old.formvalidation.io/validators/vat/
 
-XI 434031494 : valide, aber nicht gültig (aus AT-Doku)
+- XI/GB `434031494` : valide, aber nicht gültig (aus AT-Doku)
 
-VAT Mod 97 :  562235945
+VAT Mod 97   :  GB 562235945 nicht gültig
 
-VAT Mod 9755 : 562 2359 87
+VAT Mod 9755 :  GB 562 2359 87 nicht gültig
 
 #### Länge und Formate
 - neun oder zwölf, nur Ziffern 
