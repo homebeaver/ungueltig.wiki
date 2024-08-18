@@ -56,11 +56,6 @@ UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum
 
 
 #### Prüfzeichensystem
-
-Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
-
-bzw.
-
 Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
