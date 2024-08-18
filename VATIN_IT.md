@@ -7,17 +7,20 @@ xxx
 - P.IVA : Partita IVA (IVA = Imposta sul Valore Aggiunto) 
 - P.I. 
 
-#### Name und Adresse freigegeben 
-JA
+#### Freigabe
+
+- Konstruktionsregeln : JA
+- Name und Adresse : JA
 
 #### Beispiele
 <!---  
 style="font-family:monospace,monospace; color:brown;"| <b style="color:teal">EG</b><span style="color:olive">pp</span> <span style="color:red">bbbb</span><span style="color:orange"> ssss</span> kkkk kkkk kkkk kkkk k
 
 $${\color{red}Red}$$
+${\color{teal}IT} \space {\color{orange}0168087067} {\color{olive}0}$
+
 --->
-- $\textcolor{red}{\textsf{Color didint work .}}$ 
-- P.I. 01680870670 Confezioni Valentina Srl - All rights reserved - P.Iva ${\color{olive}IT} \space {\color{red}01680870670}$ 
+- IT ${\color{black}0168087} {\color{orange}067} {\color{olive}0}$ : gültig "Confezioni Valentina Srl" 
 - IT `00950501007` : gültig "BANCA D'ITALIA" aus https://github.com/digitalfondue/vatchecker
 - IT `02866820240` : gültig aus https://www.valbruna-stainless-steel.com/
 - IT `12345670017` : gültig geprüft mit VIES, id aus http://sima.cat/nif.php
@@ -27,7 +30,7 @@ $${\color{red}Red}$$
 
 #### Länge und Formate
 
-elf, nur Ziffern
+elf, nur Ziffern xxxxxxxyyyp
 
     x1-7 darf nicht 000000 sein
     y1-3 = 001-100, 120, 121
