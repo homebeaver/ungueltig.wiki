@@ -25,16 +25,17 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 - XI `366303068` : gültig [donnellygroup.co.uk](https://www.donnellygroup.co.uk/) Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068, GB366303013 ist HUITAIHK TECHNOLOGY LIMITED
 
 - XI `174918964` : ungültig https://www.respond.co.uk/ VAT Number GB 174918964 
-- GB `174918964` : güitig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
+- GB `174918964` : gültig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
 
-- GB `613451470` : güitig, UNIVERSITY OF LEEDS. Aus https://www.adresslabor.de/en/products/vat-id-no-check.html
-- GB `107328000` : güitig, IBM UNITED KINGDOM LIMITED
-- GB `766800804` : güitig, IDOX SOFTWARE LTD
-- GB `980780684` : ungüitig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
-- GB `340804329` : güitig, SUNS LIFESTYLE LIMITED
+- GB `613451470` : gültig, UNIVERSITY OF LEEDS. Aus https://www.adresslabor.de/en/products/vat-id-no-check.html
+- GB `107328000` : gültig, IBM UNITED KINGDOM LIMITED
+- GB `766800804` : gültig, IDOX SOFTWARE LTD
+- GB `980780684` : ungültig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
+- GB `340804329` : gültig, SUNS LIFESTYLE LIMITED
 
-- GB `888801276` : == `GD012` güitig, CENTRE FOR MANAGEMENT & POLICY STUDIES CIVIL SERVICE COLLEGE
-- GB `888851256` : == `HA512` güitig, HIGH SPEED TWO (HS2) LIMITED
+- GB `888801276` : == `GD012` gültig, CENTRE FOR MANAGEMENT & POLICY STUDIES CIVIL SERVICE COLLEGE
+- GB `888850259` : == `HA502` gültig, DEFENCE ELECTRONICS AND COMPONENTS AGENCY
+- GB `888851256` : == `HA512` gültig, HIGH SPEED TWO (HS2) LIMITED
 
 - XI/GB `434031494` : valide, aber nicht gültig (aus AT-Doku)
 
