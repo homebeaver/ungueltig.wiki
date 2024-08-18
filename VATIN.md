@@ -53,7 +53,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | 123456789p01  | [[LUHN]]
 [[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 1234567890  | MOD 11
 [[VATIN_SI]] | davčna številka (DDV)                                      | 1234567p  | [[MOD 11]]
-[[VATIN_XI]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
+[[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
@@ -68,7 +68,7 @@ keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein B
 ### [[LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs|VATIN_LV]]
 ### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
 
-### [[NORDIRLAND value added tax registration number|VATIN_XI]]
+### [[NORDIRLAND value added tax registration number|VATIN_GB]]
 
 ### [[ÖSTERREICH Umsatzsteueridentifikationsnummer|VATIN_AT]]
 
