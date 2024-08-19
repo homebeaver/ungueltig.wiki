@@ -15,7 +15,7 @@ Diese links liefern Informationen zur VATIN:
 - [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml) - mit Algorithmen 
 - http://sima.cat/nif.php - mit Algorithmen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
-- [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq)
+- [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq) [VIES-monitoring](https://ec.europa.eu/taxation_customs/vies/#/self-monitoring)
 - [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
 - [USt-IdNr in den EU-Mitgliedstaaten PDF von bzst.de](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 - [check-vat-number-links](https://lookuptax.com/docs/check-vat-number-free-links-to-official-national-database-search-VAT-number)
