@@ -43,8 +43,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_HU]] | közösségi adószám (ÁFA)                                    | 1234567p       | MOD 10
 [[VATIN_IE]] | value added tax identification number (VAT No)             | 1234567aX      | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | 1234567890n    | [[LUHN]]
-[[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | 123456nn       | MOD 89
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | 12345678(991)n | MOD 11
+[[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | 123456nn       | MOD 89
 [[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | 4234567890n    | MOD 11
 [[VATIN_MT]] | value added tax identification number (VAT No)             | 123456pp       | MOD 37
 [[VATIN_NL]] | BTW-identificatienummer (OB-Nummer)                        | 12345678pB12   | MOD 11
@@ -52,8 +52,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_PT]] | o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC) | 12345678p | [[MOD 11]]
 [[VATIN_RO]] | cod de înregistrare în scopuri de TVA (TVA)                | 123456789p    | MOD 11
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | 123456789p01  | [[LUHN]]
-[[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 1234567890  | MOD 11
 [[VATIN_SI]] | davčna številka (DDV)                                      | 1234567p  | [[MOD 11]]
+[[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 1234567890  | MOD 11
 [[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
