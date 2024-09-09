@@ -21,9 +21,9 @@ At the beginning of January 2022, the Bulgarian tax authorities changed the VAT 
 
 Mitgliedstaat | BG
 -- | --
-MwSt-Nummer | 831650349
-Name | НЕСТЛЕ БЪЛГАРИЯ - АД
-Adresse | жк ЛЮЛИН 1ЕВРОПА №128 обл.СОФИЯ, гр.СОФИЯ 1360
+MwSt-Nummer | 108511243
+Name | ПАНОРАМА-2000 - ООД
+Adresse | ул. ГЕОРГИЦА КАРАСТОЯНОВА №1 обл.КЪРДЖАЛИ, гр.АРДИНО 6750
 
 - BG `205153347` : gültig ВАЛЕРИЯ-64 - ООД, Adresse Първи май №74 обл.КЪРДЖАЛИ, гр.КЪРДЖАЛИ 6600
 - BG `204407312` : gültig ИВКОН СТРОЙ - ООД, Adresse ул. Богдан №20 вх.А ет.4 ап.12 обл.СОФИЯ, гр.СОФИЯ 1000
