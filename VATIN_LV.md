@@ -34,4 +34,4 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
+- [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674497.html)
