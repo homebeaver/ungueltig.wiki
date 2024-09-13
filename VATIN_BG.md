@@ -1,7 +1,7 @@
 <!--- ### VATIN_BG --->
 
 ### BULGARIEN Dank dobawena stoinost 
-Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige [[TIN]].
+Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН [[TIN]].
 
 koblas/stdnum-js : The Bulgarian VAT (Данък върху добавената стойност) number 
  * is either 9 (for legal entities)
@@ -12,6 +12,7 @@ At the beginning of January 2022, the Bulgarian tax authorities changed the VAT 
 
 #### Abkürzungen
 - DDS = ДДС : Данък върху добавената стойност 
+- EGN = ЕГН : Единният Граждански Номер (ЕГН) (einheitliche Zivilnummer)
 - PIK = ПИК : персонален идентификационен код (persönlicher Identifikationscode)
 - EIK = ЕИК : Единният идентификационен код (eindeutiger Identifikationscode) 
 
