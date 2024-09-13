@@ -52,8 +52,8 @@ Die erste Ziffer ist ein Bereich (диапазон), die Letzte `a9` die Prüfzi
 
 In der nsi.bg Doku steht auch ein 13-stelliges Format mit Filialnummern. Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der dreistelligen Filialnummer berechnet:
 
-  2*а9 + 7*а10 + 3*а11 +5*а12 ,
-  Rest wie die `a9`-Berechnung
+   2*а9 + 7*а10 + 3*а11 +5*а12 ,
+   Rest wie die `a9`-Berechnung
 
 ##### Steuernummer für Personen
 - zehnstellig
