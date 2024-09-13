@@ -11,10 +11,12 @@ koblas/stdnum-js : The Bulgarian VAT (Данък върху добавената
 At the beginning of January 2022, the Bulgarian tax authorities changed the VAT identification number (VAT ID) of a large number of natural persons. The Bulgarian VAT ID consisted of 12 digits (BG + 10 digits) for these individuals and is now replaced by an 11 digit VAT ID (BG + 9 digits). The VAT IDs to be replaced will have an end date of 03-01-2022. The new VAT IDs have a start date of 04-01-2022.
 
 #### Abkürzungen
-- DDS = ДДС : Данък върху добавената стойност
+- DDS = ДДС : Данък върху добавената стойност 
+- PIK = ПИК : персонален идентификационен код (persönlicher Identifikationscode)
+- EIK = ЕИК : Единният идентификационен код (eindeutiger Identifikationscode) 
 
 #### Freigabe 
-- Konstruktionsregeln : NEIN
+- Konstruktionsregeln : NEIN , eine Beschreibung auf Bulgarisch in [National Statistical Institute (nsi.bg)](https://www.nsi.bg/sites/default/files/konkursi/RGP_OPAK_2014_Annex_6.pdf)
 - Name und Adresse : JA
 
 #### Beispiele
