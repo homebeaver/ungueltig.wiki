@@ -2,14 +2,14 @@
 
 ### BULGARIEN Dank dobawena stoinost 
 Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН [[TIN]].
-
+<!---
 koblas/stdnum-js : The Bulgarian VAT (Данък върху добавената стойност) number 
  * is either 9 (for legal entities)
  * or 10 digits (for physical persons, foreigners and others) long. 
  * Each type of number has its own check digit algorithm.
 
 At the beginning of January 2022, the Bulgarian tax authorities changed the VAT identification number (VAT ID) of a large number of natural persons. The Bulgarian VAT ID consisted of 12 digits (BG + 10 digits) for these individuals and is now replaced by an 11 digit VAT ID (BG + 9 digits). The VAT IDs to be replaced will have an end date of 03-01-2022. The new VAT IDs have a start date of 04-01-2022.
-
+--->
 #### Abkürzungen
 - DDS = ДДС : Данък върху добавената стойност 
 - EGN = ЕГН : Единният Граждански Номер (ЕГН) (einheitliche Zivilnummer)
@@ -28,6 +28,7 @@ MwSt-Nummer | 108511243
 Name | ПАНОРАМА-2000 - ООД
 Adresse | ул. ГЕОРГИЦА КАРАСТОЯНОВА №1 обл.КЪРДЖАЛИ, гр.АРДИНО 6750
 
+- BG `831919536` : gültig [Unicredit Bulbank](https://www.unicreditbulbank.bg/bg/za-nas/za-unicredit/)
 - BG `206425654` : gültig https://nutrinitylabs.com/contacts
 - BG `131324923` : gültig МАКСИМА БЪЛГАРИЯ - ЕООД, Adresse БОТЕВГРАДСКО ШОСЕ №247 ет.2 обл.СОФИЯ, гр.СОФИЯ 1517
 - BG `121759222` : gültig ОМВ БЪЛГАРИЯ - ООД, Adresse Гжк Малинова долинаДонка Ушлинова №2 бл.сграда 4 ет.+1 ап.помещение 411 обл.СОФИЯ, гр.СОФИЯ 1766
