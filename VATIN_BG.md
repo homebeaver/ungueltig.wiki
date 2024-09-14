@@ -1,7 +1,7 @@
 <!--- ### VATIN_BG --->
 
 ### BULGARIEN Dank dobawena stoinost 
-Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН [[TIN]].
+Als [[VATIN]] wird die [[TIN]] mit Prefix `BG` verwendet. Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН. 
 <!---
 koblas/stdnum-js : The Bulgarian VAT (Данък върху добавената стойност) number 
  * is either 9 (for legal entities)
