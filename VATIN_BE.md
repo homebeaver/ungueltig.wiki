@@ -27,11 +27,11 @@ Besonderheiten:
 
 #### Länge und Formate
 
-zehn, nur Ziffern; (alte neunstellige USt-IdNrn. werden durch Voranstellen der Ziffer Ø ergänzt) 
+zehn, nur Ziffern; (alte neunstellige USt-IdNrn. werden durch Voranstellen der Ziffer `0` ergänzt) 
 
 #### Prüfzeichensystem
 
-Die verwendete Variante des [[MOD 97-10]] Verfahrens ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendete Variante des [[MOD 97-10]] Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
