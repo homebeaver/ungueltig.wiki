@@ -61,7 +61,7 @@ Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der 
    Rest wie die `a9`-Berechnung
 
 ##### Steuernummer für Personen
-- zehnstellig, siehe en.wikipedia
+- zehnstellig, siehe [unified civil number](https://en.wikipedia.org/wiki/Unique_citizenship_number)
 - beinhaltet Geburtstag und Geschlecht 
 
 #### Prüfzeichensystem
@@ -69,6 +69,6 @@ Die verwendeten MOD 11- und MOD 10 Verfahren sond **keine** [ISO 7064 Sicherheit
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der bulgarischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt. 
-- [en.wikipedia](https://en.wikipedia.org/wiki/Unique_citizenship_number)
+- [en.wikipedia](https://en.wikipedia.org/wiki/Unique_citizenship_number): unified civil number
 - [sap.com/crm](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675948.html)
 - [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/bg/vat.ts)
