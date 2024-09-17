@@ -30,9 +30,9 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | <b style="color:green">U</b>9999999<b style="color:red">p</b> | MOD 10
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | 02345678<b style="color:red">pp</b>  | [[MOD 97-10]] Variante
 [[VATIN_BG]] | Dank dobawena stoinost (DDS)                               | 12345678<b style="color:red">p</b> <br> yymmdd789<b style="color:red">p</b> | MOD 11 <br> MOD 10
-[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | 02345678P   | MOD 26
-[[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | 1234567(89)p| MOD 11
-[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678n   | [[MOD 11,10]]
+[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | 02345678<b style="color:red">P</b>   | MOD 26
+[[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | 1234567(89)<b style="color:red">p</b> | MOD 11
+[[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678<b style="color:red">p</b>   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | 12345678n   | MOD 10
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | 12345678n   | MOD 11
