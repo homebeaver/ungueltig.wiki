@@ -72,3 +72,4 @@ Die verwendeten MOD 11- und MOD 10 Verfahren sond **keine** [ISO 7064 Sicherheit
 - [en.wikipedia](https://en.wikipedia.org/wiki/Unique_citizenship_number): unified civil number
 - [sap.com/crm](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675948.html)
 - [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/bg/vat.ts)
+- [podkrepi-bg](https://github.com/podkrepi-bg/frontend/blob/master/src/components/common/validations/EIKValidator.tsx) Hinweis auf RGP_OPAK_2014_Annex_6.pdf
