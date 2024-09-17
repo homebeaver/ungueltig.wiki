@@ -21,6 +21,7 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 - Name und Adresse : JA
 
 #### Beispiele
+- CZ `45799504` : gültig Nestlé Česko s.r.o.
 - CZ `29042828` : gültig [SVĚT KÁVOVARŮ s.r.o.](https://www.svetkavovaru.cz/kontakty/), STRANČICE
 - CZ `00311391` : gültig [CENDIS, s.p.](https://www.cendis.cz/kontakt/), PRAHA
 - CZ `24276855` : gültig [JM-Networks, s.r.o.](https://www.jmnet.cz/jak-se-pripojit-firma), PRAHA
