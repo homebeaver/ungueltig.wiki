@@ -1,7 +1,7 @@
 <!--- ### VATIN_BG --->
 
 ### BULGARIEN Dank dobawena stoinost 
-Als [[VATIN]] wird die [[TIN]] mit Prefix `BG` verwendet. Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН. [nra.bg/report-cash-terminal](https://portal.nra.bg/details/report-cash-terminal)
+Als [[VATIN]] wird die [[TIN]] mit Prefix `BG` verwendet. Es gibt mehrere Formate, Firmensteuernummer sind neunstellig. Privatpersonen haben eine zehnstellige ЕГН. Nationale Prüfung auf [nra.bg/report-cash-terminal](https://portal.nra.bg/details/report-cash-terminal).
 <!---
 koblas/stdnum-js : The Bulgarian VAT (Данък върху добавената стойност) number 
  * is either 9 (for legal entities)
@@ -44,6 +44,7 @@ Adresse | ул. ГЕОРГИЦА КАРАСТОЯНОВА №1 обл.КЪРДЖ
 - BG `207839658` : gültig ЕКОНТ ЕКСПРЕС - АД
 - BG `175074752` : gültig ПРОФИ КРЕДИТ БЪЛГАРИЯ - ЕООД. Aus [old.formvalidation.io](https://old.formvalidation.io/validators/vat/)
 - BG `7523169263` `8032056031` `7542011030` `7111042925`: valide, aber ungültig (gleiche Quelle)
+- BG `8302230013` : gültig К. МЕШЕВА
 
 #### Länge und Formate
 - neun oder zehn, nur Ziffern
