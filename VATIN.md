@@ -27,10 +27,10 @@ Viele Länder (ES, FR, GR, ...) machen keine Angaben, wie deren VATIN aufgebaut 
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | $${\color{blue}U \color{green}9999999 \color{red}p}$$ | MOD 10
+[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | $${\color{black}U \color{green}9999999 \color{red}p}$$ | MOD 10
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | $${\color{green}02345678 \color{red}pp}$$ | [[MOD 97-10]] Variante
 [[VATIN_BG]] | Dank dobawena stoinost (DDS)                               | $${\color{green}12345678 \color{red}p}$$ <br> $${\color{green}yymmdd789 \color{red}p}$$ | MOD 11 <br> MOD 10
-[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | 02345678<b style="color:red">P</b>   | MOD 26
+[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | $${\color{blue}02 \color{green}345678 \color{red}P}$$    | MOD 26
 [[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | 1234567(89)<b style="color:red">p</b> | MOD 11
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | 12345678<b style="color:red">p</b>   | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | 12345678    | MOD 11 
