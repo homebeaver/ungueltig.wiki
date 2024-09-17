@@ -18,7 +18,7 @@ Diese links liefern Informationen zur VATIN:
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq) [VIES-monitoring](https://ec.europa.eu/taxation_customs/vies/#/self-monitoring)
 - [Nationale Websites zu Steuerfragen (ec.europa.eu)](https://taxation-customs.ec.europa.eu/national-tax-websites_de)
 - [USt-IdNr in den EU-Mitgliedstaaten PDF von bzst.de](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
-- [check-vat-number-links](https://lookuptax.com/docs/check-vat-number-free-links-to-official-national-database-search-VAT-number)
+- lookuptax.com [check-vat-number](https://lookuptax.com/docs/check-vat-number-free-links-to-official-national-database-search-VAT-number) und [github](https://github.com/lookuptax/lookup-guide/blob/main/docs/check-vat-number.md)
 <!---
 - Beispiele: https://old.formvalidation.io/validators/vat/
 --->
