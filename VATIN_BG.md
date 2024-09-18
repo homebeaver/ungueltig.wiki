@@ -48,12 +48,17 @@ Adresse | ул. ГЕОРГИЦА КАРАСТОЯНОВА №1 обл.КЪРДЖ
 
 #### Länge und Formate
 - neun oder zehn, nur Ziffern
+
 ##### Firmensteuernummer
+- $${\color{grey}12345678 \color{blue}p}$$ 
+
 Firmensteuernummer sind neunstellig.
 Die erste Ziffer ist ein Bereich (диапазон), die Letzte `a9` die Prüfziffer.
+
 [[image/RGP_OPAK_2014_Annex_6-0.png]]
 
 In der nsi.bg Doku steht auch ein 13-stelliges Format mit Filialnummern. 
+
 [[image/RGP_OPAK_2014_Annex_6-1.png]]
 
 Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der dreistelligen Filialnummer berechnet:
@@ -62,8 +67,9 @@ Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der 
    Rest wie die `a9`-Berechnung
 
 ##### Steuernummer für Personen
+- $${\color{orange}901231 \color{grey}01 \color{orange}2 \color{blue}p}$$
 - zehnstellig, siehe [unified civil number](https://en.wikipedia.org/wiki/Unique_citizenship_number)
-- beinhaltet Geburtstag und Geschlecht 
+- beinhaltet Geburtstag und Geschlecht (ja nachdem ob nuente Stelle gerade oder ungerade ist)
 
 #### Prüfzeichensystem
 Die verwendeten MOD 11- und MOD 10 Verfahren sond **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
