@@ -16,9 +16,10 @@ Algorithmus unter [stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/
 - CY `10259033P` : valide, aber ungültig. Aus stdnum-js
 
 #### Länge und Formate
-- neun, die letzte Stelle muss ein Buchstabe sein
-- C1 : 0, 1, 3, 4, 5 or 9.
-- C1 C2 Can not be 12 (e.g. 12000139V is invalid).
+- $${\color{red}02 \color{grey}345678 \color{blue}P}$$
+- neun, die letzte Stelle (Prüfzeichen) muss ein Buchstabe sein
+- `C1` : 0, 1, 3, 4, 5 or 9.
+- `C1 C2` Can not be 12 (e.g. 12000139V is invalid).
 
 #### Prüfzeichensystem
 Das verwendete MOD 26 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
