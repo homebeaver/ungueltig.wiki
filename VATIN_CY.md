@@ -12,8 +12,7 @@ Algorithmus unter [stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/
 
 #### Beispiele
 - CY `30010823A` : [LIDL Cyprus](https://www.lidl.com.cy/c/en-CY/information/s10020625?hidebanner=true)
-- CY `10259033P` : valide, aber ungültig. Aus [formvalidation.io](https://old.formvalidation.io/validators/vat/)
-- CY `10259033P` : valide, aber ungültig. Aus stdnum-js
+- CY `10259033P` : valide, aber ungültig. Aus [formvalidation.io](https://old.formvalidation.io/validators/vat/) und stdnum-js
 
 #### Länge und Formate
 - $${\color{red}02 \color{grey}345678 \color{blue}P}$$
