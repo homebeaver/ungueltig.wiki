@@ -26,8 +26,9 @@ Besonderheiten:
 - BE `0776091951` : valide, aber ungültig 
 
 #### Länge und Formate
-
-zehn, nur Ziffern; (alte neunstellige USt-IdNrn. werden durch Voranstellen der Ziffer `0` ergänzt) 
+- $${\color{grey}02345678 \color{blue}pp}$$
+- zehn, nur Ziffern; (alte neunstellige USt-IdNrn. werden durch Voranstellen der Ziffer `0` ergänzt) 
+- zweistellige Prüfziffer am Ende
 
 #### Prüfzeichensystem
 
