@@ -17,7 +17,8 @@ Bei den Österreichern bekommt man Infos über die Konstruktionsregeln der eigen
 - AT `U13585627` : valide, aber ungültig  
 
 #### Länge und Formate
-- neun, die erste Stelle muss der Buchstabe „U“ sein
+- $${\color{black}U \color{grey}9999999 \color{blue}p}$$
+- neun Ziffern, die erste Stelle muss der Buchstabe „U“ sein
 
 #### Prüfzeichensystem
 Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
