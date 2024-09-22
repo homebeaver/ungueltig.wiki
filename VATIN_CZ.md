@@ -43,13 +43,13 @@ Die erste Ziffer darf nicht `9` sein, die Letzte ist die Prüfziffer.
 ##### Steuernummer für Personen
 Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : $${\color{black}6 \color{grey}4090392 \color{blue}p}$$
 
-Das neunstellige Format ohne Prüfziffer wird nicht mehr verwendet : $${\color{orange}991231 \color{grey}012}$$ (für Person geboren am 31.12.1899)
+Das neunstellige RČ Format ohne Prüfziffer wird nicht mehr verwendet : $${\color{orange}991231 \color{grey}012}$$ (für Person geboren am 31.12.1899)
 
-Im zehnstelligen RČ Format ist Geburtsdatum und Geschlecht kodiert
-- $${\color{orange}901231 \color{grey}012 \color{blue}p}$$
-- siehe [unified civil number](https://en.wikipedia.org/wiki/Unique_citizenship_number)
-- beinhaltet Geburtstag und Geschlecht (im Monat)
-
+Im zehnstelligen RČ Format ist Geburtsdatum und Geschlecht kodiert : $${\color{orange}901231 \color{grey}012 \color{blue}p}$$
+- die ersten zwei Ziffern kodieren das Geburtsjahr `yy`, `yy>=54` : `19yy` , sonnst `20yy`
+- die nächsten zwei Ziffern kodieren Geburtsmonat und Geschlecht, bei Frauen wird zum Geburtsmonat `50` hinzuaddiert
+- die nächsten zwei Ziffern ist der Tag im Monat der Geburt, also `01` bis `31`
+- die drei Ziffern vor dem Prüfzeichen, ist eine fortlaufende Nummer für Personen gleichen Geschlechts, die am gleichen Tag geboren sind
 
 #### Prüfzeichensystem
 Die verwendeten MOD 11, MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
