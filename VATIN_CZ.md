@@ -43,7 +43,7 @@ Die erste Ziffer darf nicht `9` sein, die Letzte ist die Prüfziffer.
 ##### Steuernummer für Personen
 Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : $${\color{black}6 \color{grey}4090392 \color{blue}p}$$
 
-Das neunstellige Format ohne Prüfziffer wird nicht mehr verwendet : $${\color{orange}991231 \color{grey}012}$$ (für Person, die am 31.12.1899 geboren wurde)
+Das neunstellige Format ohne Prüfziffer wird nicht mehr verwendet : $${\color{orange}991231 \color{grey}012}$$ (für Person geboren am 31.12.1899)
 
 Im zehnstelligen RČ Format ist Geburtsdatum und Geschlecht kodiert
 - $${\color{orange}901231 \color{grey}012 \color{blue}p}$$
