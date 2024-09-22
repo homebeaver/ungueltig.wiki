@@ -35,7 +35,21 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 #### Länge und Formate
 - acht, neun oder zehn, nur Ziffern 
 
-Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : `640903926`
+##### Firmensteuernummer
+Firmensteuernummern sind achtstellig : $${\color{red}8 \color{grey}234567 \color{blue}p}$$ 
+
+Die erste Ziffer darf nicht `9` sein, die Letzte ist die Prüfziffer.
+
+##### Steuernummer für Personen
+Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : $${\color{black}6 \color{grey}4090392 \color{blue}p}$$
+
+Das neunstellige Format ohne Prüfziffer wird nicht mehr verwendet : $${\color{orange}991231 \color{grey}012}$$ (für Person, die am 31.12.1899 geboren wurde)
+
+Im zehnstelligen RČ Format ist Geburtsdatum und Geschlecht kodiert
+- $${\color{orange}901231 \color{grey}012 \color{blue}p}$$
+- siehe [unified civil number](https://en.wikipedia.org/wiki/Unique_citizenship_number)
+- beinhaltet Geburtstag und Geschlecht (im Monat)
+
 
 #### Prüfzeichensystem
 Die verwendeten MOD 11, MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
