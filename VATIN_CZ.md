@@ -52,7 +52,7 @@ Im zehnstelligen RČ Format ist Geburtsdatum und Geschlecht kodiert : $${\color{
 - die drei Ziffern vor dem Prüfzeichen, ist eine fortlaufende Nummer für Personen gleichen Geschlechts, die am gleichen Tag geboren sind
 
 #### Prüfzeichensystem
-Die verwendeten MOD 11, MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674656.html)
