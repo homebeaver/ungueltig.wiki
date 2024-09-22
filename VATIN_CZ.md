@@ -38,7 +38,7 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 Das neunstellige Format mit Prüfziffer beginnt mit einer '6' : `640903926`
 
 #### Prüfzeichensystem
-Die verwendeten MOD 11,10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendeten MOD 11, MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674656.html)
