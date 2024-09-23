@@ -65,5 +65,6 @@ Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 #### Quellen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674656.html)
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der tschechischen Umsatzsteuer Identifikationsnummern wurde nicht zugestimmt. 
+- [kurzy.cz rodne-cislo-validace](https://www.kurzy.cz/vypocet/rodne-cislo-validace/)
 
 
