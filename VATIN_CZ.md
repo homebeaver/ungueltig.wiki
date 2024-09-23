@@ -30,7 +30,15 @@ drei Formen für Privatpersonen (IČO), aus denen sich das Geburtsdatum und das 
 - CZ `25123891` : gültig K+K Hotel s.r.o. PRAHA 1 - STARÉ MĚSTO. Aus https://old.formvalidation.io/validators/vat/
 - CZ `7103192745` : gültig Josef Mazánek, CHABAŘOVICE (born 71)
 - CZ `991231123` `640903926 `: valide, aber ungültig. Gleiche Quelle
-- CZ `6852294449` `7952290292` `8160010610` `110101111` `1152291111` `6956220612` `7211240180` : Beispiele aus TIN_-_country_sheet_CZ_de.pdf
+
+Beispiele aus TIN_-_country_sheet_CZ_de.pdf
+- `6852294449` : valide 
+- `7952290292` : Invalid date 02/29/1979
+- `8160010610` : nicht valide CheckDigit falsch 
+- `110101111`  : valide, Format ohne Prüfziffer
+- `1152291111` : Invalid date 02/29/2011 
+- `6956220612` : valide
+- `7211240180` : valide
 
 #### Länge und Formate
 - acht, neun oder zehn, nur Ziffern 
