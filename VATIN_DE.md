@@ -15,9 +15,9 @@ Konstruktionsregeln veröffentlicht in bgbl1993s0726.pdf
 [[image/ZMDV1993Anlage3.PNG]]
 
 #### Beispiele
-- DE813113094 LIDL Connect
-- DE DE811128135 Robert Bosch GmbH
-- DE DE294776378 https://anydesk.com/de/impressum
+- DE `813113094` : LIDL Connect
+- DE `811128135` : Robert Bosch GmbH
+- DE `294776378` : [anydesk.com](https://anydesk.com/de/impressum)
 - DE `128514248` : gültig aus [geigergruppe.com/Impressum](https://www.geigergruppe.com/de-de/impressum/)
 - DE `205130669` : gültig aus [itdz-berlin.de/Impressum](https://www.itdz-berlin.de/allgemeines/impressum/)
 - DE `000000003` // theoretisches Minimum mit Prüfziffer 
