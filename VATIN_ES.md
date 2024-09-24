@@ -11,9 +11,10 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format.
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
-- Name und Adresse : NEIN
+- Name und Adresse : NEIN 
 
 #### Beispiele
+- ES `A60195278` : gültig, LIDL SUPERMERCADOS, S.A.U.
 - ES `A13585625` : valide, aber ungültig. Firmensteuernummer, aus pruefziffernberechnung.de
 - ES `54362315K` : valide, aber ungültig. Privatperson, gleiche Quelle.
 - ES `14567852X` : nicht valide. Privatperson, aus sap.com und
