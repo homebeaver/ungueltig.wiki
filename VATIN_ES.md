@@ -36,7 +36,7 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format.
 
 ##### Firmensteuernummer
 - bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:
-- $${\color{orange}W \color{grey}1234567 \color{blue}P}$$
+- $${\color{orange}A \color{grey}1234567 \color{blue}P}$$ : NIF-IVA
 
 Formato | Destinatario
 ------- | --
