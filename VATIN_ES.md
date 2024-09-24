@@ -1,21 +1,7 @@
 <!--- ### VATIN_ES --->
 
 ### SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido 
-Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format:
-- erste Stelle numerisch : Privatperson, die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet.
-- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird per MOD 23 berechnet.
-- erste Stelle einer der Buchstaben `KLM` : DNI für Personen unter 14 Jahren (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
-- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:
-
-Formato | Destinatario
-------- | --
-`P` + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
-`Q` + 7 dígitos + dígito control (alfabético) | Organismos públicos
-`R` + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
-`S` + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
-`N` + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
-`W` + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
-
+Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format.
 
 #### Abkürzungen
 - NIF-IVA
@@ -41,7 +27,29 @@ Formato | Destinatario
 - ES `J99216582` `B86670460` `Q2876031B` `N0112768G` sind valide, aber ungültig 
 
 #### Länge und Formate
-- neun, die erste oder die letzte Stelle kann ein Buchstabe sein 
+- neun, die erste oder die letzte Stelle kann ein Buchstabe sein und gibt einen Hinweis auf das Format.
+
+- erste Stelle numerisch : Privatperson, die VATIN ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero), das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `KLM` : DNI für Personen unter 14 Jahren (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
+
+##### Firmensteuernummer
+- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF-IVA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:
+- $${\color{orange}W \color{grey}1234567 \color{blue}P}$$
+
+Formato | Destinatario
+------- | --
+`P` + 7 dígitos + dígito control (alfabético) | Corporaciones Locales
+`Q` + 7 dígitos + dígito control (alfabético) | Organismos públicos
+`R` + 7 dígitos + dígito control (alfabético) | Congregaciones e instituciones religiosas
+`S` + 7 dígitos + dígito control (alfabético) | Órganos de la Administración del Estado y de las Comunidades Autónomas
+`N` + 7 dígitos + dígito control (alfabético) | Entidades extranjeras
+`W` + 7 dígitos + dígito control (alfabético) | Establecimientos permanentes de entidades no residentes en España
+
+##### Steuernummer für Personen
+- $${\color{orange}9 \color{grey}1234567 \color{blue}P}$$ : Personenkennzahl (DNI)
+- $${\color{orange}K \color{grey}1234567 \color{blue}P}$$ : andere DNI
+- $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ : NIE (Ausländer)
 
 #### Prüfzeichensystem
 [[MOD 23]] und [[LUHN]]
