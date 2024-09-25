@@ -14,9 +14,9 @@ xxx
 
 #### Beispiele
 
-- FI `13669598` : aus http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZFI
+- FI `13669598` : valide, aber ungültig, aus [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZFI)
 - FI `01745928` : valide, aber ungültig
-- FI `09853608` : aus BMF_UID_Konstruktionsregeln
+- FI `09853608` : valide: Huvipaja Oy, 45610 KORIA - aus BMF_UID_Konstruktionsregeln
 
 #### Länge und Formate
 
