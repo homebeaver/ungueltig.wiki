@@ -11,6 +11,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - http://www.pruefziffernberechnung.de/ - dort werden 56 Anwendungen aufgeführt
 - http://commons.apache.org/proper/commons-validator/
 - https://github.com/koblas/stdnum-js - codes by countries, from Albania (Vat Identifier) to ZA (South African Tax Identification Number)
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm - finnisch mit vielen Algorithmen
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 
