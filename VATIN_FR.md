@@ -8,12 +8,17 @@ Die zweistellige Prüfziffer steht am Anfang
 
 #### Freigabe
 - Konstruktionsregeln : NEIN
-- Name und Adresse : NEIN
+- Name und Adresse : JA
  
 #### Beispiele
+- FR `40303265045` : gültig : Name SA SODIMAS; Adresse 11 RUE AMPERE, 26600 PONT DE L ISERE / Quelle: [anghelvalentin](https://github.com/anghelvalentin/CountryValidator/blob/master/CountryValidator.Tests/CountriesValidators/FranceValidatorTests.cs)
+- FR `23334175221` : gültig : Name SAS UNITED PARCEL SERVICE FRANCE SAS / Quelle: dto 
+- FR `K7399859412` : gültig : Name SLRL ALTEA EXPERTISE COMPTABLE / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
 
-- AT `U54065602` : gültig TIC Technology & Innovation Center Steyr GmbH, Im Stadtgut A 1, AT-4407 Dietach
-- AT `U13585627` : valide, aber ungültig 
+ *   00300076965 aus old-style in https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html
+ *   83404833048 ungültig aber genutzt in https://en.wikipedia.org/wiki/VAT_identification_number
+ *   2H123456789 aus http://sima.cat/nif.php
+
 
 #### Länge und Formate
 - elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
@@ -25,7 +30,7 @@ Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 #### Quellen
 
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) Einer Veröffentlichung der Konstruktionsregeln der Umsatzsteuer Identifikationsnummern wurde nicht zugestimmt.
-- Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZAT) ist komplett falsch 
+- Algorithmus auf [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html)
 
 
 
