@@ -2,7 +2,7 @@
 
 ### Arvonlisâverorekisterointi-numero
  
-xxx
+einfache Implementierung 
 
 #### Abkürzungen
 
