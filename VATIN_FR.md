@@ -17,7 +17,7 @@ Die zweistellige Prüfziffer steht am Anfang
 - FR `23334175221` : gültig : Name SAS UNITED PARCEL SERVICE FRANCE SAS / Quelle: dto 
 - FR `K7399859412` : gültig : Name SLRL ALTEA EXPERTISE COMPTABLE / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
 - FR `00300076965` : valide aber ungültig aus old-style in [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html), nicht eindeutig, denn
-- FR `K0300076965` ist ebenfalls valide (new-style)
+- FR `K0300076965` ist ebenfalls valide (new-style) und ungültig
 
  *   83404833048 ungültig aber genutzt in https://en.wikipedia.org/wiki/VAT_identification_number
  *   2H123456789 aus http://sima.cat/nif.php
