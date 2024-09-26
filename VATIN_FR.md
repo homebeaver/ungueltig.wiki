@@ -13,6 +13,7 @@ Die zweistellige Prüfziffer steht am Anfang
 - Name und Adresse : JA
  
 #### Beispiele
+- FR `39423495704` : https://www.tibco.fr/mentions-legales/
 - FR 56 395 208 796 : https://www.dekra-norisko.fr/mentions-legales,id-39
 - FR `21431506443` : https://www.de-pinho.fr/mentions-legales/
 - FR 87791184211 : https://hoffert-architecture.com/fr/page/mentions-legales
