@@ -67,9 +67,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 
 ### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]]
 ### [[FINNLAND Arvonlisâverorekisterointi-numero|VATIN_FI]]
+### [[FRANKREICH le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_FR]] 
 
-### FRANKREICH le numéro d’identification à la taxe sur la valeur ajoutée 
-keine FR elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
 ### [[GRIECHENLAND Arithmos Forologikou Mitroou FPA|VATIN_EL]]
 ### [[ITALIEN il numero di registrazione IVA|VATIN_IT]] 
 ### [[LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs|VATIN_LV]]
