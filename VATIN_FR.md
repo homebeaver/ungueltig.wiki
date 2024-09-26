@@ -24,7 +24,11 @@ Die zweistellige Prüfziffer steht am Anfang
 
 
 #### Länge und Formate
-- elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein
+- elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein (Prüfziffer)
+- es können nicht beide Stellen Buchstaben sein
+- $${\color{blue}pp \color{grey}123456789}$$ : old-style
+- $${\color{blue}Pp \color{grey}123456789}$$ : new-style or
+- $${\color{blue}pP \color{grey}123456789}$$
 
 #### Prüfzeichensystem
 
