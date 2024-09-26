@@ -13,6 +13,7 @@ Die zweistellige Prüfziffer steht am Anfang
 - Name und Adresse : JA
  
 #### Beispiele
+- FR `50818467615` : https://www.123parebrise.fr/mentions-legales/
 - FR `42916220106` : https://www.sccu-colmar.fr/Mentions-legales.html
 - FR `85343262622` : [lidl.de](https://corporate.lidl.fr/imprint)
 - FR `88882736077` : [e.leclerc](https://www.e.leclerc/e/mentions-legales)
