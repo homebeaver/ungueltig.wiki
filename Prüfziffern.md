@@ -37,7 +37,8 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 ### SIRENE
 
-https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/sign-up.jag
+- alt: https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/sign-up.jag
+- https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=Sirene&version=V3.11&provider=insee
 
 URL d’accès au service avec recherche de la totalité des périodes historiques :
 https://api.insee.fr/entreprises/sirene/V3/siren/{siren}
