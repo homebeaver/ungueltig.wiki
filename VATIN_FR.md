@@ -13,6 +13,7 @@ Die zweistellige Prüfziffer steht am Anfang
 - Name und Adresse : JA
  
 #### Beispiele
+- SIRET : 91469113400011 N° d’assujettissement à la TVA : FR62914691134 https://www.renoloctp-44.fr/mentions-legales
 - FR `39423495704` : https://www.tibco.fr/mentions-legales/
 - FR 56 395 208 796 : https://www.dekra-norisko.fr/mentions-legales,id-39
 - FR `21431506443` : https://www.de-pinho.fr/mentions-legales/
