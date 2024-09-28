@@ -1,1 +1,21 @@
-TODO
+<!--- ## SIRENE --->
+## SIREN und SIRET
+**SIRENE** ist Unternehmens- und Niederlassungsverzeichnis in Frankreich, das von [INSEE](https://de.wikipedia.org/wiki/Institut_national_de_la_statistique_et_des_%C3%A9tudes_%C3%A9conomiques) unterhalten wird. In diesem Verzeichnis werden für Unternehmen die SIREN und SIRET Codes gespeichert. Man kann mit diesen Codes Daten zum Unternehmen abrufen: [avis-situation-sirene](https://avis-situation-sirene.insee.fr/)
+
+### SIREN
+
+### SIRET
+
+### TODO
+
+- alt: https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/sign-up.jag
+- https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=Sirene&version=V3.11&provider=insee
+
+URL d’accès au service avec recherche de la totalité des périodes historiques :
+https://api.insee.fr/entreprises/sirene/V3/siren/{siren}
+https://api.insee.fr/entreprises/sirene/V3/siren/123456782
+
+URL d’accès au service avec le paramètre date qui renvoie uniquement la période comprenant cette date :
+https://api.insee.fr/entreprises/sirene/V3/siren/{siren}?date={date}
+
+
