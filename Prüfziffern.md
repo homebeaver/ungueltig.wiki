@@ -35,19 +35,7 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 ## Algorithmus Kategorie: MOD 10 (Luhn)
 
-### SIRENE
-https://avis-situation-sirene.insee.fr/
-
-- alt: https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/sign-up.jag
-- https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=Sirene&version=V3.11&provider=insee
-
-URL d’accès au service avec recherche de la totalité des périodes historiques :
-https://api.insee.fr/entreprises/sirene/V3/siren/{siren}
-https://api.insee.fr/entreprises/sirene/V3/siren/123456782
-
-URL d’accès au service avec le paramètre date qui renvoie uniquement la période comprenant cette date :
-https://api.insee.fr/entreprises/sirene/V3/siren/{siren}?date={date}
-
+### [[SIRENE]]
 
 ## Algorithmus Kategorie: MOD 97-10
 
