@@ -23,7 +23,7 @@ Die Steueridentifikationsnummer ist eine elfstellige Ziffernfolge, die elfte Ste
 - `57549285017` : keine doppelte Ziffer, dreifache Ziffer : 5
 - `25768131411` : keine doppelte Ziffer, dreifache Ziffer : 1
 
-- `12720320213` : hat eine Ziffer doppelt (!) und wurde angeblich vergeben <!-- gschnaid -->
+- `12720320213` : hat zwei Ziffer doppelt 0 und 1 (!) und wurde angeblich vergeben <!-- gschnaid -->
 
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
