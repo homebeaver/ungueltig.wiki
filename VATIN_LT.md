@@ -2,7 +2,7 @@
 
 ### LITAUEN Pridetines vertes mokescio moketojo kodas 
 Es gibt zwei Formate
-- Format neunstellig: Legal persons
+- Format neunstellig: juristische Person / Legal persons
 - Format zwölfstellig: Temporarily Registered Taxpayers 
 
 #### Abkürzungen
