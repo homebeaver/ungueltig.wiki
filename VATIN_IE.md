@@ -27,6 +27,8 @@ Ab 01.01.2013 new Style 8 or 9 characters. Beim neunstelligen Format ist die Pr√
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
 oder 
 - neun Stellen (ab 01.01.2013) , 1. - 7. Stelle Ziffern , 8. Stelle Buchstaben von A bis W , optionale 9. Stelle Buchstaben von A bis I
+- $${\color{grey}1234567 \color{blue}P}$$
+- $${\color{grey}1234567 \color{blue}P \color{red}A}$$
 
 #### Pr√ºfzeichensystem
 Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
