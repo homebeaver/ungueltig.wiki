@@ -1,7 +1,7 @@
 <!--- ### VATIN_IE --->
 
 ### IRLAND value added tax identification number
-Ab 01.01.2013 new Style 8 or 9 characters. Beim neunstelligen Format ist die Prüfziffer an vorletzter Stelle.
+Ab 01.01.2013 8 oder 9 Zeichen. Beim neunstelligen Format ist die Prüfziffer an vorletzter Stelle.
 
 #### Abkürzungen
 
