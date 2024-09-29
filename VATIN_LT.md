@@ -14,6 +14,7 @@ Es gibt zwei Formate
 - Name und Adresse : JA
 
 #### Beispiele
+- LT `119511515` : gültig Klaipėdos universitetas
 - LT `582708716` : gültig UAB "ASIMA"
 - LT `237153113` : gültig UAB "RIMI"
 - LT `230335113` : gültig "Maxima"
@@ -21,6 +22,7 @@ Es gibt zwei Formate
 - LT `100014579016` : gültig UAB Senoji rotonda, Vilniaus
 - LT `100008668610` : gültig UAB Geltonas namas, Neringa
 - LT `100005076414` : gültig UAB "PAKRUOJO PARKAI"
+- LT `100001919017` : valide, aber ungültig aus [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/lt/pvm.spec.ts)
 
 Mitgliedstaat | LT
 -- | --
