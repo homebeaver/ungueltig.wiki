@@ -27,7 +27,7 @@ Die französische VATIN wird aus [[SIREN|SIRENE]] gebildet, die zweistellige Pr�
 - FR `88882736077` : [e.leclerc](https://www.e.leclerc/e/mentions-legales)
 - FR `40303265045` : gültig : Name SA SODIMAS; Adresse 11 RUE AMPERE, 26600 PONT DE L ISERE / Quelle: [anghelvalentin](https://github.com/anghelvalentin/CountryValidator/blob/master/CountryValidator.Tests/CountriesValidators/FranceValidatorTests.cs)
 - FR `23334175221` : gültig : Name SAS UNITED PARCEL SERVICE FRANCE SAS / Quelle: dto 
-- FR `K7399859412` : gültig : Name SLRL ALTEA EXPERTISE COMPTABLE / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
+- FR `K7399859412` : gültig : Name [ALTEA EXPERTISE COMPTABLE](https://www.altea-expertise-comptable.fr/mentionslegales) / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
 - FR `00300076965` : valide, aber ungültig aus [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html)
 
 Das Beispiel `2H123456789` aus [sima.cat](http://sima.cat/nif.php) ist ungültig, weil `123456789` keine valide SIRET ist.
