@@ -1,8 +1,8 @@
 <!--- ### VATIN_HU --->
 
 ### UNGARN közösségi adószám 
-HU 
-... text ...
+Simple Berechnung
+$${x_8 = (10 - (9x_1 + 7x_2 + 3x_3 + x_4 + 9x_5 + 7x_6 + 3x_7) \pmod{10}) \pmod{10}}$$
 
 #### Abkürzungen
 - ÁFA
@@ -16,7 +16,7 @@ HU
 - HU `12892312` : gültig CNCEDU KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG - Aus https://old.formvalidation.io/validators/vat/
 
 #### Länge und Formate
-- acht, nur Ziffern
+- acht, nur Ziffern, $${x_8}$$ ist Prüfziffer
 
 #### Prüfzeichensystem
 Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
