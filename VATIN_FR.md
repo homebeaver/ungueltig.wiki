@@ -1,7 +1,7 @@
 <!--- ### VATIN_FR --->
 
 ### le numéro d’identification à la taxe sur la valeur ajoutéetodo 
-Die zweistellige Prüfziffer steht am Anfang
+Die französische VATIN wird aus [[SIREN|SIRENE]] gebildet, die zweistellige Prüfziffer wird vorangestellt.
 
 [sima.cat](http://sima.cat/nif.php) : "There are more than one possible check digit C(1-2) for a given N(1-9), thus, it isn't possible to compute it."
 
@@ -13,7 +13,7 @@ Die zweistellige Prüfziffer steht am Anfang
 - Name und Adresse : JA
  
 #### Beispiele
-- http://www.flexitec.fr/contact/index.html
+- FR `55502090897` : aus [flexitec.fr](http://www.flexitec.fr/contact/index.html)
 - SIRET : 91469113400011 N° d’assujettissement à la TVA : FR62914691134 https://www.renoloctp-44.fr/mentions-legales
 - FR `39423495704` : https://www.tibco.fr/mentions-legales/
 - FR 56 395 208 796 : https://www.dekra-norisko.fr/mentions-legales,id-39
@@ -28,8 +28,8 @@ Die zweistellige Prüfziffer steht am Anfang
 - FR `40303265045` : gültig : Name SA SODIMAS; Adresse 11 RUE AMPERE, 26600 PONT DE L ISERE / Quelle: [anghelvalentin](https://github.com/anghelvalentin/CountryValidator/blob/master/CountryValidator.Tests/CountriesValidators/FranceValidatorTests.cs)
 - FR `23334175221` : gültig : Name SAS UNITED PARCEL SERVICE FRANCE SAS / Quelle: dto 
 - FR `K7399859412` : gültig : Name SLRL ALTEA EXPERTISE COMPTABLE / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
-- FR `00300076965` : valide aber ungültig aus old-style in [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html), nicht eindeutig, denn
-- FR `K0300076965` ist ebenfalls valide (new-style) und ungültig
+
+Das Beispiel `FR00300076965`aus [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html) ist ungültig, weil `300076965` keine valide SIRET ist.
 
  *   83404833048 ungültig aber genutzt in https://en.wikipedia.org/wiki/VAT_identification_number
  *   2H123456789 aus http://sima.cat/nif.php
