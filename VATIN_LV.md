@@ -28,14 +28,14 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 
 #### Länge und Formate
 
-- elf, nur Ziffern: $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
+- elf, nur Ziffern
 
 ##### Firmensteuernummer
-- beginnend mit $${\color{orange}x_1 > 3}$$: juristische Personen 
+beginnend mit $${\color{orange}x_1 > 3}$$: juristische Person $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
 
 ##### Steuernummer für Personen
-- beginnend mit $${\color{orange}x_1 <= 3}$$: Natural person, in VIES immer ungültig
-
+beginnend mit $${\color{orange}x_1 <= 3}$$: natürliche Person $${\color{orange}311299 \color{grey}7890 \color{blue}p}$$.
+In den ersten 6 Ziffern ist das Geburtsdatum DDMMYY codiert.
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
