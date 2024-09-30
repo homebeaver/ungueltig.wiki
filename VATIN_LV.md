@@ -26,6 +26,7 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 - LV `40103151608` : gültig "LEM MODA", Rīga
 - LV `40003022654` : gültig "LIDO", Rīga
 - LV `07091910933` : Natural person (inaktiv) PUMPURA REGĪNA 
+- LV `23028318902` : gültige TIN nach [eu check-tin](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
 
 #### Länge und Formate
 
