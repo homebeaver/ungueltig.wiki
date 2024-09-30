@@ -2,7 +2,7 @@
 
 ### LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs
 Es gibt zwei Formate
-- beginnend mit n>3: Legal persons
+- beginnend mit n>3: juristische Personen / Legal persons
 - beginnend mit n<4: Natural person, in VIES immer ungültig
 
 Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
@@ -28,7 +28,14 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 
 #### Länge und Formate
 
-- elf, nur Ziffern
+- elf, nur Ziffern: $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
+
+##### Firmensteuernummer
+- beginnend mit $${\color{orange}x_1 > 3}$$: juristische Personen 
+
+##### Steuernummer für Personen
+- beginnend mit $${\color{orange}x_1 <= 3}$$: Natural person, in VIES immer ungültig
+
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
