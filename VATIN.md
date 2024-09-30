@@ -51,7 +51,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | $${\color{grey}1234567890 \color{blue}p}$$             | [[LUHN]]
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | $${\color{grey}12345678 \color{blue}p}$$ <br> $${\color{grey}12345678901 \color{blue}p}$$ | MOD 11
 [[VATIN_LU]] | le numéro d’identification à la taxe sur la valeur ajoutée | $${\color{grey}123456 \color{blue}pp}$$                | MOD 89
-[[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | $${\color{orange}4 \color{grey}234567890 \color{blue}p}$$ <br> $${\color{red}31 \color{orange}1299 \color{brown}1 \color{grey}890 \color{blue}p}$$ <br> $${\color{orange}32 \color{grey}34567890 \color{blue}p}$$ | MOD 11
+[[VATIN_LV]] | pievienotāsvērtības nodokļa reģistrācijas numurs (PVN)     | $${\color{orange}4 \color{grey}234567890 \color{blue}p}$$ <br> $${\color{red}31 \color{orange}1299 \color{red}1 \color{grey}890 \color{blue}p}$$ <br> $${\color{orange}32 \color{grey}34567890 \color{blue}p}$$ | MOD 11
 [[VATIN_MT]] | value added tax identification number (VAT No)             | 123456pp       | MOD 37
 [[VATIN_NL]] | BTW-identificatienummer (OB-Nummer)                        | 12345678pB12   | MOD 11
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | 123456789n     | MOD 11
