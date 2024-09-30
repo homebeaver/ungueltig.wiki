@@ -3,13 +3,14 @@
 ### LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs
 Es gibt zwei Formate
 - beginnend mit n>3: juristische Personen / Legal persons
-- beginnend mit n<4: Natural person, in VIES immer ungültig
+- beginnend mit n<4: Natural person (NMIN), in VIES immer ungültig
 
 Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 
 #### Abkürzungen
 
 - PVN reģistrācijas numurs
+- NMIN nodokļu maksātāja identifikācijas numurs / Taxable Identification Number
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
