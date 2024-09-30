@@ -33,7 +33,7 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 - elf, nur Ziffern
 
 ##### Firmensteuernummer
-beginnend mit $${\color{orange}x_1 > 3}$$: juristische Person $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
+Beginnend mit $${\color{orange}x_1 > 3}$$: juristische Person $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
 
 ##### Steuernummer für Personen
 Beginnend mit $${\color{red}x_1 x_2 <= 31}$$: natürliche Person mit Geburtsdatum $${\color{red}31 \color{orange}1299 \color{red}1 \color{grey}890 \color{blue}p}$$. In den ersten 6 Ziffern ist das Datum DDMMYY codiert. $${\color{red}x_7 <= 2}$$ zeigt das Jahrhundert:
