@@ -36,7 +36,7 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 beginnend mit $${\color{orange}x_1 > 3}$$: juristische Person $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
 
 ##### Steuernummer für Personen
-beginnend mit $${\color{red}x_1 x_2 <= 31}$$: natürliche Person mit Geburtsdatum $${\color{red}31 \color{orange}1299 \color{brown}1 \color{grey}890 \color{blue}p}$$. In den ersten 6 Ziffern ist das Datum DDMMYY codiert. Die 7-te Stelle zeigt das Jahrhundert an:
+beginnend mit $${\color{red}x_1 x_2 <= 31}$$: natürliche Person mit Geburtsdatum $${\color{red}31 \color{orange}1299 \color{red}1 \color{grey}890 \color{blue}p}$$. In den ersten 6 Ziffern ist das Datum DDMMYY codiert. Die 7-te Stelle zeigt das Jahrhundert an:
 - `0` - 18YY
 - `1` - 19YY
 - `2` - 20YY
