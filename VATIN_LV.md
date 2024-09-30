@@ -36,14 +36,14 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 beginnend mit $${\color{orange}x_1 > 3}$$: juristische Person $${\color{orange}x_1 \color{grey}234567890 \color{blue}p}$$
 
 ##### Steuernummer für Personen
-beginnend mit $${\color{orange}x_1 <= 3}$$: natürliche Person $${\color{orange}311299 \color{red}1 \color{grey}890 \color{blue}p}$$.
-In den ersten 6 Ziffern ist das Geburtsdatum DDMMYY codiert. Die 7-te Stelle zeigt das Jahrhundert an:
+beginnend mit $${\color{red}x_1 x_2 <= 31}$$: natürliche Person mit Geburtsdatum $${\color{red}31 \color{orange}1299 \color{brown}1 \color{grey}890 \color{blue}p}$$. In den ersten 6 Ziffern ist das Datum DDMMYY codiert. Die 7-te Stelle zeigt das Jahrhundert an:
 - `0` - 18YY
 - `1` - 19YY
 - `2` - 20YY
 <!--
 The personal identity number shall be an eleven-digit number. The first six digits of the personal identity number indicate the date of birth of a person (ddmmyy - date, month, year), but the seventh digit indicates the century where the digit "0" is the 19th century, the digit "1" - the 20th century, the digit "2" - the 21st century. Quelle: https://likumi.lv/doc.php?id=187420
 -->
+beginnend mit $${\color{red}x_1 x_2 = 32}$$: natürliche Person ohne Geburtsdatum $${\color{red}32 \color{grey}34567890 \color{blue}p}$$. Die Ziffern haben keine Bedeutung.
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
