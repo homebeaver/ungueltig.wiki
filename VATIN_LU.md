@@ -1,7 +1,7 @@
 <!--- ### VATIN_LU --->
 
 ### LUXEMBURG le numéro d’identification à la taxe sur la valeur ajoutée
-Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Ich konnte bisher nicht herausfinden, ob `00`als Pfüfziffer erLaubt ist.
+Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Ich konnte bisher nicht herausfinden, ob `00`als Pfüfziffer erlaubt ist.
 
 #### Abkürzungen
 - No. TVA
