@@ -14,6 +14,7 @@ Die französische VATIN wird aus [[SIREN|SIRENE]] gebildet, die zweistellige Pr�
  
 #### Beispiele
 - FR `37000005990` : gültig [mathez-monaco.com](https://www.mathez-monaco.com/fr/legal/), aber `000005990` ist keine gültige SIREN
+- FR03000116300 https://ibcmonaco.com/en/legal-information/
 - FR `55502090897` : gültig, aus [flexitec.fr](http://www.flexitec.fr/contact/index.html)
 - SIRET : 91469113400011 N° d’assujettissement à la TVA : FR62914691134 https://www.renoloctp-44.fr/mentions-legales
 - FR `39423495704` : https://www.tibco.fr/mentions-legales/
