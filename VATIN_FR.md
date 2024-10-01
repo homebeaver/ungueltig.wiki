@@ -13,6 +13,7 @@ Die französische VATIN wird aus [[SIREN|SIRENE]] gebildet, die zweistellige Pr�
 - Name und Adresse : JA
  
 #### Beispiele
+- FR 64000059252 https://mc3r.mc/mentions-legales/
 - FR `37000005990` : gültig [mathez-monaco.com](https://www.mathez-monaco.com/fr/legal/), aber `000005990` ist keine gültige SIREN
 - FR03000116300 https://ibcmonaco.com/en/legal-information/
 - FR `55502090897` : gültig, aus [flexitec.fr](http://www.flexitec.fr/contact/index.html)
