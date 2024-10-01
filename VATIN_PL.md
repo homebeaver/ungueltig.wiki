@@ -7,6 +7,7 @@
 NIP :  
 
 #### Beispiele
+- NIP: 955 19 08 591 http://www.chlodniaszczecinska.pl/
 - PL 6911713825 : gültig http://jakbet.pl/kontakt/
 - `PL 1060000062` - gültig "CUMMINS LTD." aus https://pl.wikipedia.org/wiki/Numer_identyfikacji_podatkowej
 
