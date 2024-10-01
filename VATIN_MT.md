@@ -16,7 +16,7 @@ Man kann kaum gültige VATINs aus Malta finden.
 - MT `20200019` : gültig. BAJADA NEW ENERGY LIMITED, MRS3000 Marsa
 
 #### Länge und Formate
-- acht, nur Ziffern 
+- acht, nur Ziffern - die letzten zwei sind Prüfziffern
 
 #### Prüfzeichensystem
 Das verwendete MOD 37 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
