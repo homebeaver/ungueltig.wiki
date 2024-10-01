@@ -26,16 +26,7 @@ Besonderheiten:
 
 #### Länge und Formate
 
-zwölf Zeichen 
-
-Uw btw-id ziet er zo uit:
-
-- landcode NL
-- 9 cijfers
-- letter B
-- 2 cijfers, ook wel 'subnummer' genoemd
-
-Een voorbeeld van een btw-id: NL123456789B01
+zwölf Zeichen, neun Ziffern, die Neunte ist Prüfziffer, die letzen drei Zeichen `B` und eine Subnummer spielen für die Validierung keine Rolle.
 
 Uw ob-nummer ziet er zo uit:
 
