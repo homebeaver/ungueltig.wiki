@@ -5,7 +5,9 @@
 ### SIREN
 Reunion 910 167 758 , 893 560 474 : https://www.catamaran-maloya.fr/mentions-legales/
 
+
 ### SIRET
+Reunion SIRET 824 259 212 00028 : https://www.solygom.re/mentions-legales/
 
 ### TODO
 
