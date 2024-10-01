@@ -43,7 +43,7 @@ Beginnend mit $${\color{red}0 < x_1 x_2 <= 31}$$: natürliche Person mit Geburts
 <!--
 The personal identity number shall be an eleven-digit number. The first six digits of the personal identity number indicate the date of birth of a person (ddmmyy - date, month, year), but the seventh digit indicates the century where the digit "0" is the 19th century, the digit "1" - the 20th century, the digit "2" - the 21st century. Quelle: https://likumi.lv/doc.php?id=187420
 -->
-Beginnend mit $${\color{red}x_1 x_2 = 32}$$: natürliche Person ohne Geburtsdatum $${\color{red}32 \color{grey}34567890 \color{blue}p}$$. Die Ziffern haben keine Bedeutung.
+Beginnend mit $${\color{red}x_1 x_2 = 32}$$: natürliche Person ohne kodiertem Geburtsdatum $${\color{red}32 \color{grey}34567890 \color{blue}p}$$. Die Ziffern haben keine Bedeutung.
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
