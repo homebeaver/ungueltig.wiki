@@ -3,23 +3,21 @@
 ### RUMÄNIEN cod de înregistrare în scopuri de TVA 
 Rumänische Steuernummern sind oft 8-stellig. Sie können aber zwischen 2 und 10 Zeichen lang sein.
 
-(sap:) Romania VAT number is called Codul de identificare fiscală (CIF)
-
 Nationale Validierung: https://www.anaf.ro/RegistruTVA/
 
 #### Abkürzungen
 - TVA 
+- CIF (sap:) Romania VAT number is called Codul de identificare fiscală
 
 #### Freigabe 
 - Konstruktionsregeln : NEIN
 - Name und Adresse : JA
 
 #### Beispiele
-Aus sap.com : 
 
 Mitgliedstaat | RO
 -- | --
-MwSt-Nummer | `11198699`
+MwSt-Nummer | `11198699` Aus sap.com
 Name | MEGAOIL SRL
 Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 
@@ -30,7 +28,7 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 - RO `6255950` : gültig [P L NORIS SRL](https://www.pletl.ro/contact) - 7-stellig!
 
 #### Länge und Formate
-- maximal zehn, nur Ziffern. Ziffernfolge nicht mit Ø beginnend
+- maximal zehn, nur Ziffern. Ziffernfolge nicht mit `0` beginnend, evtl führende Nullen muß man weglassen. 
 
 #### Prüfzeichensystem
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
