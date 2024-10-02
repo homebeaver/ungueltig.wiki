@@ -15,10 +15,14 @@ NIP : Numer identyfikacji podatkowej
 - PL `6911713825` : gültig http://jakbet.pl/kontakt/
 - PL `1060000062` : gültig "CUMMINS LTD." aus https://pl.wikipedia.org/wiki/Numer_identyfikacji_podatkowej
 
-#### Länge, Format, Algorithmus 
-
+#### Länge und Formate
 zehn, nur Ziffern
 
     x1-3 kod urzędu skarbowego
      modulo 11 (Algorithmus in pl wikipedia)
 
+#### Prüfzeichensystem
+Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
