@@ -7,7 +7,7 @@ In Frankreich müssen sämtliche Gewerbetreibenden im [Handels- und Gesellschaft
 Im SIRENE-Verzeichnis findet man auch Unternehmen aus den Überseegebieten, nicht jedoch aus Monaco.
 
 ### SIREN
-Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. <!-- In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF/APE) kodiert. --> Die neunte Ziffer ist eine [[LUHN]]-Prüfziffer. Der SIREN-Code wird komplett, inklusive der Prüfziffer an neunter Stelle in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
+Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. <!-- In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF/APE) kodiert. --> Die neunte Ziffer ist eine [[LUHN]]-Prüfziffer. Der SIREN-Code wird komplett, inklusive der Prüfziffer in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
 
 #### Beispiele
 - siehe [[VATIN|VATIN_FR]] 
