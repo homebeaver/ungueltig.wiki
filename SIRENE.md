@@ -2,6 +2,8 @@
 ## SIREN und SIRET
 **SIRENE** ist ein offenes Unternehmens- und Niederlassungsverzeichnis in Frankreich, das von [INSEE](https://de.wikipedia.org/wiki/Institut_national_de_la_statistique_et_des_%C3%A9tudes_%C3%A9conomiques) unterhalten wird. In diesem Verzeichnis werden für Unternehmen die SIREN und SIRET Codes gespeichert. Man kann mit diesen Codes Daten zum Unternehmen abrufen: [avis-situation-sirene](https://avis-situation-sirene.insee.fr/)
 
+In Frankreich müssen sämtliche Gewerbetreibenden im [Handels- und Gesellschaftsregister (RCS)](https://de.wikipedia.org/wiki/Registre_du_commerce_et_des_soci%C3%A9t%C3%A9s) eingetragen werden. Der RCS-Eintrag entspricht dem SIREN Eintrag.
+
 ### SIREN
 Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF) kodiert. Am Ende befindet sich eine LUHN-Prüfziffer. Der SIREN-Code wird komplett, inklusive der Prüfziffer an neunter Stelle in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
 
