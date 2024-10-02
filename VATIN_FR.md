@@ -13,9 +13,6 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
 - Name und Adresse : JA
  
 #### Beispiele
-- FR 64000059252 https://mc3r.mc/mentions-legales/
-- FR `37000005990` : gültig [mathez-monaco.com](https://www.mathez-monaco.com/fr/legal/), aber `000005990` ist keine gültige SIREN
-- FR03000116300 https://ibcmonaco.com/en/legal-information/
 - FR `55502090897` : gültig, aus [flexitec.fr](http://www.flexitec.fr/contact/index.html)
 - SIRET : 91469113400011 N° d’assujettissement à la TVA : FR62914691134 https://www.renoloctp-44.fr/mentions-legales
 - FR `39423495704` : https://www.tibco.fr/mentions-legales/
@@ -35,6 +32,11 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
 - FR `83404833048` : valide, aber ungültig weil nicht mehr aktiv (Établissement fermé depuis le 31/12/2021 au répertoire Sirene), aus [en.wikipedia](https://en.wikipedia.org/wiki/VAT_identification_number)
 
 Das Beispiel `2H123456789` aus [sima.cat](http://sima.cat/nif.php) ist ungültig, weil `123456789` keine valide SIRET ist.
+
+#### Sonderfälle Monaco
+- FR `37000005990` : gültig [mathez-monaco.com](https://www.mathez-monaco.com/fr/legal/), aber `000005990` ist keine gültige SIREN
+- FR `64000059252` : [mc3r.mc](https://mc3r.mc/mentions-legales/)
+- FR `03000116300` : [ibcmonaco.com](https://ibcmonaco.com/en/legal-information/)
 
 #### Länge und Formate
 - elf, nur Ziffern bzw. die erste und / oder die zweite Stelle kann ein Buchstabe sein (Prüfziffer)
