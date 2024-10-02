@@ -1,7 +1,7 @@
 <!--- ### VATIN_FR --->
 
 ### le numéro d’identification à la taxe sur la valeur ajoutée
-Die französische VATIN wird aus [[SIREN|SIRENE]] gebildet, die zweistellige Prüfziffer wird vorangestellt.
+Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistellige Prüfziffer wird vorangestellt.
 
 [sima.cat](http://sima.cat/nif.php) : "There are more than one possible check digit C(1-2) for a given N(1-9), thus, it isn't possible to compute it."
 
