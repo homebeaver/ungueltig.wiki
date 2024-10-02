@@ -7,14 +7,19 @@ In Frankreich müssen sämtliche Gewerbetreibenden im [Handels- und Gesellschaft
 Im SIRENE-Verzeichnis findet man auch Unternehmen aus den Überseegebieten, nicht jedoch aus Monaco, das ein eigenes Register unterhält.
 
 ### SIREN
-Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. <!-- In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF/APE) kodiert. --> Die neunte Ziffer ist eine [[LUHN]]-Prüfziffer. Der SIREN-Code wird komplett, inklusive der Prüfziffer in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
+Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. <!-- In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF/APE) kodiert. --> Die neunte Ziffer ist eine [[LUHN]]-Prüfziffer. 
+
+Der SIREN-Code wird komplett, inklusive der Prüfziffer in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
 
 #### Beispiele
 - siehe [[VATIN|VATIN_FR]] 
 - aus Reunion `910167758`, `893560474` Quelle: https://www.catamaran-maloya.fr/mentions-legales/
 
-
 ### SIRET
+Im Niederlassungsverzeichnis wird der  
+SIREN-Code um vier Stellen plus Prüfziffer erweitert. Ein SIRET-Code hat also zwei Prüfziffern
+
+#### Beispiele
 Reunion SIRET 824 259 212 00028 : https://www.solygom.re/mentions-legales/
 - 82882805300029 : https://www.occamat.re/pages/mentions-legales/id-menu-114
 ### TODO
