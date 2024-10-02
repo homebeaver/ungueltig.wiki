@@ -20,8 +20,9 @@ Im Niederlassungsverzeichnis wird der
 SIREN-Code um vier Stellen plus Prüfziffer erweitert. Ein SIRET-Code hat also zwei Prüfziffern $${\color{grey}12345678 \color{blue}p \color{black}0001 \color{blue}p}$$.
 
 #### Beispiele
-Reunion SIRET 824 259 212 00028 : https://www.solygom.re/mentions-legales/
-- 82882805300029 : https://www.occamat.re/pages/mentions-legales/id-menu-114
+- $${\color{grey}82425921 \color{blue}2 \color{black}0002 \color{blue}8}$$ : [solygom.re](https://www.solygom.re/mentions-legales/) aus Reunion 
+- $${\color{grey}82882805 \color{blue}3 \color{black}0002 \color{blue}9}$$ : [occamat.re](https://www.occamat.re/pages/mentions-legales/id-menu-114)
+
 ### TODO
 
 - alt: https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/sign-up.jag
