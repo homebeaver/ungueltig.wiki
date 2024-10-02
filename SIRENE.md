@@ -17,7 +17,7 @@ Der SIREN-Code wird komplett, inklusive der Prüfziffer in die [[französische V
 
 ### SIRET
 Im Niederlassungsverzeichnis wird der  
-SIREN-Code um vier Stellen plus Prüfziffer erweitert. Ein SIRET-Code hat also zwei Prüfziffern
+SIREN-Code um vier Stellen plus Prüfziffer erweitert. Ein SIRET-Code hat also zwei Prüfziffern $${\color{grey}12345678 \color{blue}p \color{black}0001 \color{blue}p}$$.
 
 #### Beispiele
 Reunion SIRET 824 259 212 00028 : https://www.solygom.re/mentions-legales/
