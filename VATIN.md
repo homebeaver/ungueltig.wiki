@@ -56,7 +56,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_NL]] | BTW-identificatienummer (OB-Nummer)                        | $${\color{grey}12345678 \color{blue}p \color{black}B \color{lightgrey}12}$$  | MOD 11
 [[VATIN_PL]] | Numer identyfikacji podatkowej (NIP)                       | $${\color{orange}123 \color{grey}456789 \color{blue}p}$$ | MOD 11
 [[VATIN_PT]] | o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD 11]]
-[[VATIN_RO]] | cod de înregistrare în scopuri de TVA (TVA)                | $${\color{grey}123456789 \color{blue}p}$$              | MOD 11
+[[VATIN_RO]] | cod de înregistrare în scopuri de TVA (TVA)                | $${\color{red}1 \color{grey}2(3456789) \color{blue}p}$$              | MOD 11
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | 123456789p01  | [[LUHN]]
 [[VATIN_SI]] | davčna številka (DDV)                                      | 1234567p  | [[MOD 11]]
 [[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 1234567890  | MOD 11
