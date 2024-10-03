@@ -4,7 +4,7 @@
 ... text ...
 
 #### Abkürzungen
-- DDV 
+- DDV Davek na dodano vrednost
 
 #### Freigabe 
 - Konstruktionsregeln : JA
