@@ -58,7 +58,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_PT]] | o número de identificacao para efeitos do imposto sobre o valor acrescentado (NIPC) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD 11]]
 [[VATIN_RO]] | cod de înregistrare în scopuri de TVA (TVA)                | $${\color{red}1 \color{grey}(23456789) \color{blue}p}$$   | MOD 11
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | $${\color{grey}123456789 \color{blue}p \color{black}01}$$ | [[LUHN]]
-[[VATIN_SI]] | davčna številka (DDV)                                      | $${\color{red}1 \color{grey}234567 \color{blue}p}         | [[MOD 11]]
+[[VATIN_SI]] | davčna številka (DDV)                                      | $${\color{red}1 \color{grey}234567 \color{blue}p}$$       | [[MOD 11]]
 [[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)              | 1234567890  | MOD 11
 [[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
 
