@@ -1,7 +1,7 @@
 <!--- ### VATIN_GB --->
 
 ### GB und NORDIRLAND value added tax registration number 
-Für den EU-Binnenmarkt spielen die GB-VATINs keine Rolle mehr. Aber die aus Nordirland. Denn seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet. Die nordirische **VAT Reg.No** ist genauso aufgebaut wie die GB-VATINs.
+Für den EU-Binnenmarkt spielen die GB-VATINs keine Rolle mehr. Aber die aus Nordirland. Denn seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die VATIN-Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet. Die nordirische **VAT Reg.No** ist genauso aufgebaut wie die GB-VATINs.
 
 Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine UK-nr ist.
 
