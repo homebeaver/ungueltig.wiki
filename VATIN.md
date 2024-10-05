@@ -20,7 +20,7 @@ Diese links liefern Informationen zur VATIN:
 - [USt-IdNr in den EU-Mitgliedstaaten PDF von bzst.de](https://www.bzst.de/SharedDocs/Downloads/DE/Merkblaetter/ust_idnr_aufbau.pdf)
 - lookuptax.com [check-vat-number](https://lookuptax.com/docs/check-vat-number-free-links-to-official-national-database-search-VAT-number) und [github](https://github.com/lookuptax/lookup-guide/blob/main/docs/check-vat-number.md)
 <!---
-- Beispiele: https://old.formvalidation.io/validators/vat/
+- Beispiele: https://old.formvalidation.io/validators/vat/ hinter formvalidation steckt https://github.com/ongudidan/classicads
 - validatoren in Ruby: https://github.com/yolk/valvat/
 --->
 
