@@ -62,6 +62,14 @@ UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum
 #### Prüfzeichensystem
 Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
+##### The "9755" algorithm
+1. Extract first 8 digits: The first 8 digits of the VAT number are taken.
+
+2. Calculate modulus 97: These 8 digits are multiplied by their respective weights (2, 7, 6, 5, 4, 3, 2, and 1) and summed. The result is then divided by 97, and the remainder is obtained.
+
+3. Subtract 55: The remainder is subtracted from 55.
+4. Check against last 2 digits: If the result of the subtraction matches the last 2 digits of the VAT number, the number is considered valid. Otherwise, it's invalid.
+
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
