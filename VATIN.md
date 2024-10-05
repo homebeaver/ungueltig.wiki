@@ -21,6 +21,7 @@ Diese links liefern Informationen zur VATIN:
 - lookuptax.com [check-vat-number](https://lookuptax.com/docs/check-vat-number-free-links-to-official-national-database-search-VAT-number) und [github](https://github.com/lookuptax/lookup-guide/blob/main/docs/check-vat-number.md)
 <!---
 - Beispiele: https://old.formvalidation.io/validators/vat/
+- validatoren in Ruby: https://github.com/yolk/valvat/
 --->
 
 Viele Länder (ES, FR, GR, ...) machen keine Angaben, wie deren VATIN aufgebaut ist [„Sicherheit durch Unklarheit“](https://de.wikipedia.org/wiki/Security_through_obscurity). Die EU-Vorgabe war ja auch sehr vage: Länderprefix und bis 12 Zeichen mit einem [Prüfziffernverfahren](https://de.wikipedia.org/wiki/Pr%C3%BCfziffer) versehen. Die folgende Tabelle verschafft einen Überblick.
