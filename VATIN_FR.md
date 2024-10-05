@@ -18,11 +18,11 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
 - FR `39423495704` : gültig, aus [tibco.fr](https://www.tibco.fr/mentions-legales/)
 - FR `56395208796` : gültig, aus [dekra-norisko.fr](https://www.dekra-norisko.fr/mentions-legales,id-39)
 - FR `21431506443` : gültig, aus [de-pinho.fr](https://www.de-pinho.fr/mentions-legales/)
-- FR 87791184211 : https://hoffert-architecture.com/fr/page/mentions-legales
-- FR 82419238647 : https://www.kisscut-68.fr/mentions-legales/
-- FR58 349 403 683 : https://www.emtez.fr/mentions-l%C3%A9gales
-- FR `50818467615` : https://www.123parebrise.fr/mentions-legales/
-- FR `42916220106` : https://www.sccu-colmar.fr/Mentions-legales.html
+- FR `87791184211` : gültig, aus [hoffert-architecture.com](https://hoffert-architecture.com/fr/page/mentions-legales)
+- FR `82419238647` : gültig, aus [kisscut-68.fr](https://www.kisscut-68.fr/mentions-legales/)
+- FR `58349403683` : gültig, aus [emtez.fr](https://www.emtez.fr/mentions-l%C3%A9gales)
+- FR `50818467615` : gültig, aus [123parebrise.fr](https://www.123parebrise.fr/mentions-legales/)
+- FR `42916220106` : gültig, aus [sccu-colmar.fr](https://www.sccu-colmar.fr/Mentions-legales.html)
 - FR `85343262622` : [lidl.de](https://corporate.lidl.fr/imprint)
 - FR `88882736077` : [e.leclerc](https://www.e.leclerc/e/mentions-legales)
 - FR `40303265045` : gültig : Name SA SODIMAS; Adresse 11 RUE AMPERE, 26600 PONT DE L ISERE / Quelle: [anghelvalentin](https://github.com/anghelvalentin/CountryValidator/blob/master/CountryValidator.Tests/CountriesValidators/FranceValidatorTests.cs)
