@@ -14,10 +14,10 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
  
 #### Beispiele
 - FR `55502090897` : gültig, aus [flexitec.fr](http://www.flexitec.fr/contact/index.html)
-- SIRET : 91469113400011 N° d’assujettissement à la TVA : FR62914691134 https://www.renoloctp-44.fr/mentions-legales
-- FR `39423495704` : https://www.tibco.fr/mentions-legales/
-- FR 56 395 208 796 : https://www.dekra-norisko.fr/mentions-legales,id-39
-- FR `21431506443` : https://www.de-pinho.fr/mentions-legales/
+- FR `62914691134` : gültig, aus [renoloctp-44.fr](https://www.renoloctp-44.fr/mentions-legales)
+- FR `39423495704` : gültig, aus [tibco.fr](https://www.tibco.fr/mentions-legales/)
+- FR `56395208796` : gültig, aus [dekra-norisko.fr](https://www.dekra-norisko.fr/mentions-legales,id-39)
+- FR `21431506443` : gültig, aus [de-pinho.fr](https://www.de-pinho.fr/mentions-legales/)
 - FR 87791184211 : https://hoffert-architecture.com/fr/page/mentions-legales
 - FR 82419238647 : https://www.kisscut-68.fr/mentions-legales/
 - FR58 349 403 683 : https://www.emtez.fr/mentions-l%C3%A9gales
