@@ -63,6 +63,8 @@ UK VAT number consists of 7 digits plus 2 check digits (XX-XXXX-CD) Q.:VAT Forum
 Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 ##### The "9755" algorithm
+https://discover.hubpages.com/business/Check-VAT-Numbers-UK
+
 1. Extract first 8 digits: The first 8 digits of the VAT number are taken.
 
 2. Calculate modulus 97: These 8 digits are multiplied by their respective weights (2, 7, 6, 5, 4, 3, 2, and 1) and summed. The result is then divided by 97, and the remainder is obtained.
