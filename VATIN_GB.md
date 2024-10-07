@@ -67,11 +67,11 @@ Die verwendete Variante des MOD 97 Verfahrens ist kein [ISO 7064 Sicherheitsverf
 ##### The "9755" algorithm
 https://discover.hubpages.com/business/Check-VAT-Numbers-UK
 
-1. Extract first 8 digits: The first 8 digits of the VAT number are taken.
+1. Extract first digits: The first 7 digits of the VAT number are taken.
 
-2. Calculate modulus 97: These 8 digits are multiplied by their respective weights (2, 7, 6, 5, 4, 3, 2, and 1) and summed. The result is then divided by 97, and the remainder is obtained.
+2. Calculate modulus 97: These 7 digits are multiplied by their respective weights (8, 7, 6, 5, 4, 3, 2) and summed. The result is then divided by 97, and the remainder is obtained.
 
-3. Subtract 55: The remainder is subtracted from 55.
+3. Subtract: The remainder is subtracted from 55.
 4. Check against last 2 digits: If the result of the subtraction matches the last 2 digits of the VAT number, the number is considered valid. Otherwise, it's invalid.
 
 Additional Considerations:
