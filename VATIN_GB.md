@@ -45,6 +45,8 @@ VAT Mod 9755 :  GB 562 2359 87 nicht gültig
 
 #### Länge und Formate
 - neun oder zwölf, nur Ziffern 
+- $${\color{grey}1234567 \color{blue}pp \color{lightgrey}123}$$ : hinter den Prüfziffern steht eine dreistellige Nummer der Niederlassung, die für die Validierung nicht benötigt wird 
+
 - für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA;
  
 Das ist doch widersprüchlich, was das bzst.de da schreibt! en-wiki: The current modulus-97 series ran out during 2010, so a parallel series of numbers was introduced from November 2009 for new registrations, restarting at 100 nnnn nn and following the same format but with the last two digits derived from an alternative algorithm known as "9755"
