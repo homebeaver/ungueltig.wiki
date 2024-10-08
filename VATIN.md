@@ -73,9 +73,9 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 ### [[GRIECHENLAND Arithmos Forologikou Mitroou FPA|VATIN_EL]]
 ### [[ITALIEN il numero di registrazione IVA|VATIN_IT]] 
 ### [[LETTLAND pievienotāsvērtības nodokļa reģistrācijas numurs|VATIN_LV]]
-### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
 
 ### [[NORDIRLAND value added tax registration number|VATIN_GB]]
 
 ### [[ÖSTERREICH Umsatzsteueridentifikationsnummer|VATIN_AT]]
+### [[POLEN Numer identyfikacji podatkowej|VATIN_PL]] 
 
