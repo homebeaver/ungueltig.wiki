@@ -25,7 +25,7 @@ Name | [BULLSEYE COUNTRY SPORT LTD](https://www.bullseyecountrysport.co.uk/conta
 Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
 - XI `110305878` : gültig [bullseyecountrysport](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
-- XI `366303068` : gültig [donnellygroup.co.uk](https://www.donnellygroup.co.uk/) Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068, GB366303013 ist HUITAIHK TECHNOLOGY LIMITED, ABERDEEN
+- XI `366303068` : gültig [donnellygroup.co.uk](https://www.donnellygroup.co.uk/) Company Info Reg. Company Number: NI 643, GB366303013 ist HUITAIHK TECHNOLOGY LIMITED, ABERDEEN
 
 - XI `174918964` : valide, aber ungültig da nicht in Nordirland 
 - GB `174918964` : gültig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
