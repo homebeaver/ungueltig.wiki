@@ -26,10 +26,9 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
 - XI `110305878` : gültig [bullseyecountrysport](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
 - XI `366303068` : gültig [donnellygroup.co.uk](https://www.donnellygroup.co.uk/) Company Info Reg. Company Number: NI 643, GB366303013 ist HUITAIHK TECHNOLOGY LIMITED, ABERDEEN
+- XI `174918964` : valide, aber ungültig da nicht in Nordirland
 
-- XI `174918964` : valide, aber ungültig da nicht in Nordirland 
-- GB `174918964` : gültig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
-
+- GB `174918964` : gültig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF
 - GB `613451470` : gültig, UNIVERSITY OF LEEDS. Aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html)
 
 - GB `107328000` : gültig, IBM UNITED KINGDOM LIMITED
