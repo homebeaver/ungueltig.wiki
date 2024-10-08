@@ -3,7 +3,7 @@
 ### GB und NORDIRLAND value added tax registration number 
 Für den EU-Binnenmarkt spielen die GB-VATINs keine Rolle mehr. Aber die aus Nordirland. Denn seit dem Brexit gibt es keine wirtschaftliche EU-Grenze zwischen Nordirland und Irland. Nordirland wird als Teil der EU behandelt, dh. jedes Unternehmen benötigt eine Umsatzsteuer-Identifikationsnummer, um am freien Warenaustausch mit der EU teilzunehmen. Die VATIN-Nummer beginnt mit dem Ländercode. Nordirland hat aber Keinen, daher wird XI verwendet. Die nordirische **VAT Reg.No** ist genauso aufgebaut wie die GB-VATINs.
 
-Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine UK-nr ist.
+Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine GB-nr ist.
 
 VAT (United Kingdom (and Isle of Man) VAT registration number). The VAT number can either be a 9-digit standard number, a 12-digit standard number followed by a 3-digit branch identifier, a 5-digit number for government departments (first two digits are GD) or a 5-digit number for health authorities (first two digits are HA). The 9-digit variants use a weighted checksum.
 
@@ -21,7 +21,7 @@ MwSt-Nummer | `110305878`
 Name | [BULLSEYE COUNTRY SPORT LTD](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
 Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
-- XI `110305878` : gültig https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp
+- XI `110305878` : gültig [bullseyecountrysport](https://www.bullseyecountrysport.co.uk/contact-us-2-w.asp)
 - XI `366303068` : gültig [donnellygroup.co.uk](https://www.donnellygroup.co.uk/) Company Info Reg. Company Number: NI 643, VAT Reg. No. GB366303068, GB366303013 ist HUITAIHK TECHNOLOGY LIMITED
 
 - XI `174918964` : ungültig https://www.respond.co.uk/ VAT Number GB 174918964 
