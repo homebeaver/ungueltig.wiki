@@ -37,7 +37,7 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 - GB `107328000002` Nr mit Niederlassung : gültig, IBM UNITED KINGDOM HOLDINGS LTD
 
 - GB `766800804` : gültig, IDOX SOFTWARE LTD
-- GB `980780684` : ungültig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
+- GB `980780684` : ungültig. Aus [formvalidation.io](https://old.formvalidation.io/validators/vat/) und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts)
 - GB `340804329` : gültig, SUNS LIFESTYLE LIMITED
 
 - GB `888801276` : == `GD012` gültig, CENTRE FOR MANAGEMENT & POLICY STUDIES CIVIL SERVICE COLLEGE
@@ -48,13 +48,13 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 
 VAT Mod 97   :  GB 562235945 nicht gültig
 
-VAT Mod 9755 :  GB 562 2359 87 nicht gültig
+VAT Mod 9755 :  GB 562235987 nicht gültig
 
 #### Länge und Formate
 - neun oder zwölf, nur Ziffern 
-- $${\color{grey}1234567 \color{blue}pp \color{lightgrey}123}$$ : hinter den Prüfziffern steht eine dreistellige Nummer der Niederlassung, die für die Validierung nicht benötigt wird 
+- $${\color{grey}1234567 \color{blue}pp \color{lightgrey}001}$$ : hinter den Prüfziffern steht eine dreistellige Nummer der Niederlassung, die für die Validierung nicht benötigt wird 
 
-- für Verwaltungen und Gesundheitswesen: fünf, die ersten zwei Stellen GD oder HA;
+- $${\color{orange}8888 \color{grey}123 \color{blue}pp}$$ für Verwaltungen und Gesundheitswesen: statt fünfstellig mit ersten zwei Stellen `GD` oder `HA`;
  
 Das ist doch widersprüchlich, was das bzst.de da schreibt! en-wiki: The current modulus-97 series ran out during 2010, so a parallel series of numbers was introduced from November 2009 for new registrations, restarting at 100 nnnn nn and following the same format but with the last two digits derived from an alternative algorithm known as "9755"
 
