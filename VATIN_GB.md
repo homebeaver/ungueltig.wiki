@@ -30,9 +30,12 @@ Adresse | 20 DROMORE ROAD, CALEDON, BT68 4XS
 - XI `174918964` : valide, aber ungültig da nicht in Nordirland 
 - GB `174918964` : gültig, valid UK VAT number: RESPOND HEALTHCARE LIMITED, CARDIFF 
 
-- GB `613451470` : gültig, UNIVERSITY OF LEEDS. Aus https://www.adresslabor.de/en/products/vat-id-no-check.html
+- GB `613451470` : gültig, UNIVERSITY OF LEEDS. Aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html)
+
 - GB `107328000` : gültig, IBM UNITED KINGDOM LIMITED
 - GB `107328000001` Nr mit Niederlassung : gültig, IBM UK RENTALS LTD
+- GB `107328000002` Nr mit Niederlassung : gültig, IBM UNITED KINGDOM HOLDINGS LTD
+
 - GB `766800804` : gültig, IDOX SOFTWARE LTD
 - GB `980780684` : ungültig. Aus https://old.formvalidation.io/validators/vat/ und https://github.com/koblas/stdnum-js/blob/main/src/gb/vat.spec.ts
 - GB `340804329` : gültig, SUNS LIFESTYLE LIMITED
