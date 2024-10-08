@@ -5,7 +5,10 @@ Für den EU-Binnenmarkt spielen die GB-VATINs keine Rolle mehr. Aber die aus Nor
 
 Zum Validieren kann der [UK check-vat Service](https://www.tax.service.gov.uk/check-vat-number/enter-vat-details) verwendet werden, da jede XI-nr auch eine GB-nr ist.
 
+In den Jahren 2009, 2010 drohten den Briten die Nummern auszugehen. Man hat daher den Prüfziffer Algorithmus erweitert um die "9755"-Variante. Seit dem gibt es zu 7-stelligen zwei Prüfziffern, die eine valide VATIN ergeben.
+<!--
 VAT (United Kingdom (and Isle of Man) VAT registration number). The VAT number can either be a 9-digit standard number, a 12-digit standard number followed by a 3-digit branch identifier, a 5-digit number for government departments (first two digits are GD) or a 5-digit number for health authorities (first two digits are HA). The 9-digit variants use a weighted checksum.
+-->
 
 #### Abkürzungen
 - VAT Reg.No.
