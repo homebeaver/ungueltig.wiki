@@ -61,7 +61,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | $${\color{grey}123456789 \color{blue}p \color{black}01}$$ | [[LUHN]]
 [[VATIN_SI]] | davčna številka (DDV)                                      | $${\color{red}1 \color{grey}234567 \color{blue}p}$$       | [[MOD 11]]
 [[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)    | $${\color{grey}1234567890}$$                              | [[MOD 11]]
-[[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | 12345678nn     | MOD 97
+[[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | $${\color{grey}1234567 \color{blue}pp \color{lightgrey}001}$$ <br> $${\color{orange}8888 \color{grey}123 \color{blue}pp}$$     | MOD 97, 9755
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
 ### [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] 
