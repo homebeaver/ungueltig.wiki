@@ -34,20 +34,20 @@ $${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | $${\color{black}U \color{grey}9999999 \color{blue}p}$$ | MOD 10
+[[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | $${\color{black}U \color{grey}9999999 \color{blue}p}$$ | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | $${\color{grey}02345678 \color{blue}pp}$$              | [[MOD 97-10]] Variante
 [[VATIN_BG]] | Dank dobawena stoinost (DDS)                               | $${\color{grey}12345678 \color{blue}p}$$ <br> $${\color{orange}901231  \color{grey}01 \color{orange}2 \color{blue}p}$$  | MOD 11 <br> MOD 10
 [[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | $${\color{red}02 \color{grey}345678 \color{blue}P}$$   | MOD 26
 [[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | $${\color{red}8 \color{grey}234567 \color{blue}p}$$ <br> $${\color{black}6 \color{grey}4090392 \color{blue}p}$$ <br> $${\color{orange}901231 \color{grey}012 \color{blue}p}$$ | MOD 11
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | $${\color{grey}12345678}$$                             | MOD 11 
-[[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | MOD 10
+[[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | MOD 10 Variante
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | $${\color{grey}12345678 \color{blue}p}$$               | MOD 11
 [[VATIN_ES]] | el número de identificación a efectos del Impuesto sobre el Valor Anadido (N.IVA) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
 [[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | $${\color{grey}1234567 \color{blue}p}$$                | MOD 11
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | $${\color{blue}pp \color{grey}123456789}$$ <br> $${\color{blue}Pp \color{grey}123456789}$$ <br> $${\color{blue}pP \color{grey}123456789}$$ | MOD 97
 [[VATIN_HR]] | Porez na dodanu vrijednost hrvatskog identifikacijski broj (PDV ID) | $${\color{grey}1234567890 \color{blue}p}$$    | [[MOD 11,10]]
-[[VATIN_HU]] | közösségi adószám (ÁFA)                                    | $${\color{grey}1234567 \color{blue}p}$$                | MOD 10
+[[VATIN_HU]] | közösségi adószám (ÁFA)                                    | $${\color{grey}1234567 \color{blue}p}$$                | MOD 10 Variante
 [[VATIN_IE]] | value added tax identification number (VAT No)             | $${\color{grey}1234567 \color{blue}P}$$ <br> $${\color{grey}1234567 \color{blue}P \color{red}A}$$ | MOD 23
 [[VATIN_IT]] | il numero di registrazione IVA (P.IVA)                     | $${\color{grey}1234567890 \color{blue}p}$$             | [[LUHN]]
 [[VATIN_LT]] | Pridetines vertes mokescio moketojo kodas (PVM MK)         | $${\color{grey}12345678 \color{blue}p}$$ <br> $${\color{grey}12345678901 \color{blue}p}$$ | MOD 11
