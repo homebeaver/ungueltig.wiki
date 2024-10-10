@@ -4,7 +4,7 @@
 ## IBAN
 ## [[VAT-Identifikationsnummer|VATIN]]
 # standardisierte Prüfzeichensysteme
-## [[LUHN]]
+## [[MOD 10/LUHN|LUHN]]
 ## [[MOD 11-2]]
 ## [[MOD 37-2]]
 ## [[MOD 97-10]]
