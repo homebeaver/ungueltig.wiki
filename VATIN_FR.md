@@ -34,7 +34,7 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
 Das Beispiel `2H123456789` aus [sima.cat](http://sima.cat/nif.php) ist ungültig, weil `123456789` keine valide SIREN ist.
 
 #### Sonderfall Monaco
-Monaco ist kein EU-Mitglied: der Zwergstaat unterhält enge Beziehungen zu Frankreich. Monaco hat ein eigenes Firmenregister und ein eigenes Steuersystem, das sich von dem Frankreichs unterscheidet. Dies schließt auch die Umsatzsteuer ein. Es gibt Sonderregelungen, die es Unternehmen in Monaco ermöglichen, eine französische VATIN-Nummer zu erhalten. Solche VATINs beinhalten keine gültige aber valide [[SIREN|SIRENE]]. Sie beginnt mit einer `0`.
+Monaco ist kein EU-Mitglied: der Zwergstaat unterhält enge Beziehungen zu Frankreich. Monaco hat ein eigenes Firmenregister und ein eigenes Steuersystem, das sich von dem Frankreichs unterscheidet. Dies schließt auch die Umsatzsteuer ein. Es gibt Sonderregelungen, die es Unternehmen in Monaco ermöglichen, eine französische VATIN-Nummer zu erhalten. Solche VATINs beinhalten keine valide [[SIREN|SIRENE]]. Sie beginnt mit einer `0`.
 - FR `37000005990` : gültig [mathez-monaco.com](https://www.mathez-monaco.com/fr/legal/), `000005990` ist keine valide SIREN! (`000005991` wäre es)
 - FR `64000059252` : [mc3r.mc](https://mc3r.mc/mentions-legales/), dto
 - FR `03000116300` : [ibcmonaco.com](https://ibcmonaco.com/en/legal-information/), dto
