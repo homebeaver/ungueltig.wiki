@@ -9,7 +9,7 @@ Im SIRENE-Verzeichnis findet man auch Unternehmen aus den Überseegebieten, nich
 ### SIREN
 Der [SIREN-Code](https://de.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99identification_du_r%C3%A9pertoire_des_entreprises) entspricht der deutschen [Handelsregister](https://de.wikipedia.org/wiki/Handelsregister)nummer. Es ist eine neunstellige Kennung, die jeder rechtlichen Einheit zugewiesen wird. Die ersten acht Ziffern haben keine Bedeutung, außer für öffentliche Organisationen (Kommunen etc.), deren Sirenennummer mit `1` oder `2` beginnen muss. Mit Präfix `0` gibt es keine Einträge im SIREN Verzeichnis. Die neunte Ziffer ist eine [[LUHN]]-Prüfziffer. <!-- In dem neunstelligen Code ist die Haupttätigkeit des Unternehmens (NAF/APE) kodiert. --> Quelle [insee.fr](https://www.insee.fr/fr/information/2016815)
 
-Suche nach Branchen: [infogreffe.fr](https://www.infogreffe.fr/entreprise/)
+Suche nach Branchen: [infogreffe.fr](https://www.infogreffe.fr/recherche-entreprise-dirigeant/recherche-avancee)
 
 Der SIREN-Code wird komplett, inklusive der Prüfziffer in die [[französische VATIN|VATIN_FR]] integriert, wobei dann eine weitere, zweistellige Prüfziffer vorangestellt wird.
 
