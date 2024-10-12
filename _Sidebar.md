@@ -5,7 +5,7 @@
 ## [[VAT-Identifikationsnummer|VATIN]]
 # Prüfzeichensysteme
 ## [[MOD 10]]
-# standardisierte Prüfzeichensysteme
+# standardisierte Systeme
 ## [[MOD 10/LUHN|LUHN]]
 ## [[MOD 11-2]]
 ## [[MOD 37-2]]
