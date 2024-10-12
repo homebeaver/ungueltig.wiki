@@ -21,6 +21,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 
 ## Prüfzeichensysteme
 ### [[MOD 10]]
+### [[MOD 10/LUHN|LUHN]]
 
 siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 
