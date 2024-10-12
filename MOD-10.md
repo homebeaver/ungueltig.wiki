@@ -15,3 +15,6 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right)\bmod{10} = \color{blue}p }$$
 
 Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
+#### Quersumme 
+
+ist $${ G_i }$$
