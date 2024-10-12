@@ -5,7 +5,7 @@ Der bekannteste Vertreter dieses Systems ist der [[LUHN]]-Algorithmus.
 
 Allgemeine kann man die Algorithmen dieses Systems so beschreiben.
 
-Eine Nummer ist eine Ziffernfolge aus n Dezimalziffern in der allgemeinen Form:
+Eine Nummer ist eine Ziffernfolge aus n Dezimalziffern in der allgemeinen Form: $${Z_n ... Z_4}$$: juristische Person $${\color{red}x_1 \color{grey}234567890 \color{blue}p}$$
 
 Z
 n
