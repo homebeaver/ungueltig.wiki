@@ -5,22 +5,8 @@ Der bekannteste Vertreter dieses Systems ist der [[LUHN]]-Algorithmus.
 
 Allgemeine kann man die Algorithmen dieses Systems so beschreiben.
 
-Eine Nummer ist eine Ziffernfolge aus n Dezimalziffern in der allgemeinen Form: $${Z_n ... Z_4}$$: juristische Person $${\color{red}x_1 \color{grey}234567890 \color{blue}p}$$
+Eine Nummer mit Prüfzahl ist eine Folge von n Ziffern und der Prüfziffer $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
-Z
-n
-…
-Z
-4
-Z
-3
-−
-Z
-2
-Z
-1
-−
-R
 {\displaystyle Z_{n}\,\ldots \,Z_{4}\,Z_{3}\,-\,Z_{2}\,Z_{1}\,-\,R}
 wobei 
 R
