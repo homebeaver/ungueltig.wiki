@@ -38,6 +38,6 @@ Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 3 , G
 
 Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] verwendet.
 
-#### 1379 Gewichtung
+#### 9731 Gewichtung
 
-Dieses Verfahren wird für [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_HU]] verwendet.
+Dieses Verfahren wird für [[UNGARN közösségi adószám|VATIN_HU]] verwendet.
