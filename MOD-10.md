@@ -17,8 +17,12 @@ Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### einfacher Fall
 
-Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$
+Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$.
 
 #### Quersumme 
 
-Im einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$.
+Im anderen einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$ und die Summe ist die Quersumme der Nummer.
+
+#### LUHN 
+
+Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung.
