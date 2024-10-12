@@ -23,6 +23,10 @@ Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge und $${ {Z
 
 Im anderen einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$ und die Summe ist die [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
+#### $${ G_i = i }$$
+
+Dieser einfache Variante wird für cas ...
+
 #### LUHN 
 
 Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $${ i }$$ ist $${ G_i = 1}$$, bei Geraden ist $${ G_i = 2}$$.
