@@ -25,8 +25,10 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 
 ### [[MOD 10/LUHN|LUHN]]
+- [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
+- [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
-siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
+Normierung siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 
 <!--- reine Systeme : nur ein Divisor --->
 ### MOD 11-2
