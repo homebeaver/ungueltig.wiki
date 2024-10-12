@@ -23,8 +23,8 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 - Beispiel: https://commonchemistry.cas.org/detail?cas_rn=58-08-2
 - https://commonchemistry.cas.org/api/search?q=water
 
-### ABA RTN
-### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]]
+### [[ABA RTN]] US Bankleitzahl 
+### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] [[VATIN]]
 
 ## Algorithmus Kategorie: MOD 11
 
