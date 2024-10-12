@@ -13,5 +13,5 @@ Die Nummer ist korrekt, wenn
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right)\bmod{10} = \color{blue}p }$$
 
-$${ G_i }$$ ist die Gewichtung von $${ Z_i }$$
+Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
