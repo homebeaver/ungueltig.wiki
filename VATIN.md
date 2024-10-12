@@ -41,7 +41,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | $${\color{red}8 \color{grey}234567 \color{blue}p}$$ <br> $${\color{black}6 \color{grey}4090392 \color{blue}p}$$ <br> $${\color{orange}901231 \color{grey}012 \color{blue}p}$$ | MOD 11
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | $${\color{grey}12345678}$$                             | MOD 11 
-[[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | MOD 10 Variante
+[[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 10]] Variante
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | $${\color{grey}12345678 \color{blue}p}$$               | MOD 11
 [[VATIN_ES]] | el número de identificación a efectos del Impuesto sobre el Valor Anadido (N.IVA) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
 [[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | $${\color{grey}1234567 \color{blue}p}$$                | MOD 11
