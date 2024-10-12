@@ -11,13 +11,13 @@ $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
 Die Nummer ist korrekt, wenn
 
-$${ \left( \sum_{i=1}^n G_i \cdot Z_i \right)\bmod{10} = \color{blue}p }$$
+$${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 10 = \color{blue}p }$$
 
 Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### einfacher Fall
 
-Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge.
+Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$
 
 #### Quersumme 
 
