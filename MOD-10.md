@@ -17,4 +17,4 @@ Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### Quersumme 
 
-ist $${ G_i }$$
+Im einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$.
