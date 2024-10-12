@@ -25,7 +25,7 @@ Im anderen einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$ und die Sum
 
 #### $${ G_i = i }$$
 
-Dieser einfache Variante wird für [[CAS-Nummer]]n verwendet.
+Dieser einfache Variante wird für [[CAS-Nummer]]n (für chemische Stoffe) verwendet.
 
 #### LUHN 
 
