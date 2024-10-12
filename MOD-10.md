@@ -17,7 +17,8 @@ Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### einfacher Fall
 
-Ist $${ G_i = 10^(i-1)}$$ so ..
+Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge.
+
 #### Quersumme 
 
 Im einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$.
