@@ -20,6 +20,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 ## Prüfsummen und Prüfziffer
 
 ## Prüfzeichensysteme
+### [[MOD 10]]
+
 siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 
 <!--- reine Systeme : nur ein Divisor --->
