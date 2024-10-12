@@ -24,7 +24,7 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 - https://commonchemistry.cas.org/api/search?q=water
 
 ### [[ABA RTN]] - US Bankleitzahl 
-### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] -[[VATIN]]
+### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] - [[VATIN]]
 
 ## Algorithmus Kategorie: MOD 11
 
