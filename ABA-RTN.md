@@ -1,0 +1,1 @@
+siehe https://en.m.wikipedia.org/wiki/ABA_routing_transit_number ist die US-Bankleitzahl
