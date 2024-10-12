@@ -25,7 +25,7 @@ Bei den Esten kann man die "Personal identification code/registry code" / [VAT i
 
 #### Prüfzeichensystem
 
-Das verwendete [[MOD 10]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD 10|MOD-10#371-gewichtung]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
