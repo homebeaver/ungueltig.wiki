@@ -41,3 +41,11 @@ Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase 
 #### 9731 Gewichtung
 
 Dieses Verfahren wird für [[UNGARN közösségi adószám|VATIN_HU]] verwendet.
+
+#### Erweiterung auf Buchstaben 
+Neben Ziffern kann man auch Buchstaben zulassen.
+Ein **Code mit Prüfziffer** ist dann eine Folge von n Ziffern oder Buchstaben und einer Prüfziffer 
+
+$${C_n \ldots C_4 C_3 C_2 C_1 \color{blue}p}$$
+
+Ist $${C_i}$$ ein Buchstabe, so wird bei der Summenbildung `10` für `A`, `11` für `B`, usw. eingesetzt.
