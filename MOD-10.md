@@ -32,8 +32,8 @@ Ist $${ G_i = 10^{i-1}}$$, so ist die Nummer der Wert der Ziffernfolge und $${ {
 
 Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $${ i }$$ ist $${ G_i = 1}$$, bei Geraden ist $${ G_i = 2}$$.
 
-#### Gewichtung 371
+#### 371 Gewichtung
 
 Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
 
-Dieses Verfahren wird für [[ABA RTN]] und für ee verwendet.
+Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] verwendet.
