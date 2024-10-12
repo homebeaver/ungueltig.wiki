@@ -5,9 +5,13 @@ Der bekannteste Vertreter dieses Systems ist der [[LUHN]]-Algorithmus.
 
 Allgemein kann man die Algorithmen dieses Systems so beschreiben.
 
-Eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziffer $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
+Eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziffer 
+
+$${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
 Die Nummer ist korrekt, wenn
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right)\bmod{10} = \color{blue}p }$$
+
+$${ G_i }$$ ist die Gewichtung von $${ Z_i }$$
 
