@@ -21,6 +21,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 
 ## Prüfzeichensysteme
 ### [[MOD 10]]
+- [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] ([[VATIN]])
+
 ### [[MOD 10/LUHN|LUHN]]
 
 siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
@@ -32,7 +34,7 @@ siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 - [[IBAN]]
 - [[LEI]]
 - [[Leitweg-ID]]
-- [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_DE]] ([[VATIN]])
+- [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]] ([[VATIN]])
 ### MOD 661-26
 ### MOD 1271-36
 
