@@ -3,6 +3,8 @@
 ## Kreditkarten
 ## IBAN
 ## [[VAT-Identifikationsnummer|VATIN]]
+# Prüfzeichensysteme
+## [[MOD 10]]
 # standardisierte Prüfzeichensysteme
 ## [[MOD 10/LUHN|LUHN]]
 ## [[MOD 11-2]]
