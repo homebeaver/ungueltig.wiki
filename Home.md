@@ -22,6 +22,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 ## Prüfzeichensysteme
 ### [[MOD 10]]
 - [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] ([[VATIN]])
+- [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 
 ### [[MOD 10/LUHN|LUHN]]
 
