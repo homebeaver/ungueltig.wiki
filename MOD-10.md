@@ -16,17 +16,18 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 10 = \color{bl
 
 Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
-#### einfacher Fall
-
-Ist $${ G_i = 10^{i-1}}$$ so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$.
-
 #### Quersumme 
 
-Im anderen einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$ und die Summe ist die [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
+Im diesem einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$ und die Summe ist die [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
-#### $${ G_i = i }$$
+#### einfacher Fall
 
-Dieser einfache Variante wird für [[CAS-Nummer]]n (für chemische Stoffe) verwendet.
+Eine andere einfache Variante mit $${ G_i = i }$$ wird für [[CAS-Nummer]]n (für chemische Stoffe) verwendet.
+
+#### trivialer Fall
+
+Ist $${ G_i = 10^{i-1}}$$, so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$. Für numerische Zeichenfilgen ist $${ \color{blue}p = Z_1 }$$
+
 
 #### LUHN 
 
