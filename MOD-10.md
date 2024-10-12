@@ -15,6 +15,9 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right)\bmod{10} = \color{blue}p }$$
 
 Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
+#### einfacher Fall
+
+Ist $${ G_i = 10^(i-1)}$$ so ..
 #### Quersumme 
 
 Im einfachen Fall ist die Gewichtung konstant $${ G_i = 1}$$.
