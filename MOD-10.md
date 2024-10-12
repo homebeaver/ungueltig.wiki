@@ -18,7 +18,7 @@ Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### Quersumme 
 
-Ist $${ G_i = 1}$$ konstant so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
+Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
 #### einfacher Fall
 
@@ -27,7 +27,6 @@ Eine andere einfache Variante mit $${ G_i = i }$$ wird für [[CAS-Nummer]]n (fü
 #### trivialer Fall
 
 Ist $${ G_i = 10^{i-1}}$$, so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$. Für numerische Zeichenfolgen ist der Fall uninteressant, denn $${ \color{blue}p \color{black} = Z_1 }$$.
-
 
 #### LUHN 
 
