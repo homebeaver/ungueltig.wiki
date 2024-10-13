@@ -16,13 +16,7 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 ## [[MOD 10]] Beispiele
 
-### CAS-Nummer
-
-- [CAS(Chemical Abstracts Service)-Registernummer (de.wikipedia)](https://de.wikipedia.org/wiki/CAS-Nummer)
-- https://commonchemistry.cas.org/api-overview
-- Beispiel: https://commonchemistry.cas.org/detail?cas_rn=58-08-2
-- https://commonchemistry.cas.org/api/search?q=water
-
+### [[CAS-Nummer]] für chemische Stoffe
 ### [[ABA RTN]] - US Bankleitzahl 
 ### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] - [[VATIN]]
 
