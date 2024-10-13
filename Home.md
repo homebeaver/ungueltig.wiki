@@ -30,6 +30,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
 Normierung siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
+- https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064
 
 <!--- reine Systeme : nur ein Divisor --->
 ### MOD 11-2
