@@ -21,7 +21,7 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 ### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] - [[VATIN]]
 
 ## [[MOD 10/LUHN|LUHN]] Beispiele
-### [[SIRENE]]
+### [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
 
 ## Algorithmus Kategorie: MOD 11
 
