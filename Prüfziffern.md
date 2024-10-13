@@ -22,6 +22,9 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 ## [[MOD 10/LUHN|LUHN]] Beispiele
 ### [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
+### [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
+### [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
+##€ Firmensteuernummer [[SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido (NIF-IVA)|VATIN_ES]] ([[VATIN]])
 
 ## Algorithmus Kategorie: MOD 11
 
