@@ -20,6 +20,9 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 ### [[ABA RTN]] - US Bankleitzahl 
 ### [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] - [[VATIN]]
 
+## [[MOD 10/LUHN|LUHN]] Beispiele
+### [[SIRENE]]
+
 ## Algorithmus Kategorie: MOD 11
 
 ### EG-Nummer (EC number)
@@ -29,10 +32,6 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 ### EG-Index-Nummer
 
 - [EG-Index-Nummer für Gefahrstoffe](https://de.wikipedia.org/wiki/EG-Index-Nummer)
-
-## Algorithmus Kategorie: MOD 10 (Luhn)
-
-### [[SIRENE]]
 
 ## Algorithmus Kategorie: MOD 97-10
 
