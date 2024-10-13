@@ -25,6 +25,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 
 ### [[MOD 10/LUHN|LUHN]]
+- [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
