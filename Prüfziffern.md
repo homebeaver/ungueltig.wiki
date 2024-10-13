@@ -36,11 +36,13 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 - [EG-Index-Nummer für Gefahrstoffe](https://de.wikipedia.org/wiki/EG-Index-Nummer)
 
-## Algorithmus Kategorie: MOD 97-10
+## [[MOD 97-10]] Beispiele
 
 ### IBAN
 
 [Bankendaten](https://github.com/homebeaver/bankdata/blob/main/README-de.md)
+
+### [[BELGIEN BTW-nr. (belasting toegevoegde waarde) Umsatzsteuer-Nr|VATIN_BE]] ([[VATIN]])
 
 ### LEI
 
