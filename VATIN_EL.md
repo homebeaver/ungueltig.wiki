@@ -26,7 +26,7 @@ https://publicity.businessportal.gr/
 - neun, nur Ziffern
 
 #### Prüfzeichensystem
-Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet.
 
 #### Quellen
 - Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZGR)
