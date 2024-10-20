@@ -1,14 +1,13 @@
 <!--- ### MOD 11 --->
 
 ### MOD 11 Prüfzeichensystem
-Der Algorithmus mit der gewichteten Quersumme wird häufig verwendet, obwohl er nicht zu den standardisierten Verfahren zählt.
+Der Algorithmus mit der gewichteten Quersumme wird häufig verwendet, obwohl er wie das [[MOD 10]] Verfahren **nicht** zu den standardisierten Verfahren zählt.
 
 Eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziffer 
 
 $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
 Die Nummer ist korrekt, wenn der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) 11 Wert gleich der gewichteten Quersumme $${\color{blue}p}$$
-
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
@@ -19,8 +18,9 @@ Für $${\color{blue}p}$$ wird `X` geschrieben, wenn das Modulo Ergebnis `10` ist
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
 #### einfacher Fall
+Oft wird mit Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
 
-Eine andere einfache Variante mit $${ G_i = i }$$ wird für XXX verwendet.
+Verwendet in NL, PT, ... .
 
 #### trivialer Fall
 
