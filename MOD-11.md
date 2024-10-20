@@ -20,11 +20,7 @@ Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersum
 #### einfacher Fall
 Oft wird mit Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
 
-Verwendet in NL, PT, ... .
-
-#### trivialer Fall
-
-Ist $${ G_i = 10^{i-1}}$$, so ist die Nummer der Wert der Ziffernfolge und $${ {Z} \space {mod} \space 10 = \color{blue}p }$$. Für numerische Zeichenfolgen ist der Fall uninteressant, denn $${ \color{blue}p \color{black} = Z_1 }$$.
+Verwendet in NL, PT, SI, ... .
 
 #### andere Gewichtungen 
 #### 371
