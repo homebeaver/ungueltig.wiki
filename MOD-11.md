@@ -29,14 +29,8 @@ Die Ziffern der Gewichte werden von links nach rechts nach angegeben: $${ G_8 = 
 
 Dieses Verfahren wird in [[DÄNEMARKs momsregistreringsnummer|VATIN_DK]] verwendet.
 
-#### 9731
+#### 657234567
 
-Dieses Verfahren wird für [[xxx közösségi adószám|VATIN_HU]] verwendet.
+Dieses Verfahren wird für [[xxxPL |VATIN_PL]] verwendet.
 
-#### Erweiterung auf Buchstaben 
-Neben Ziffern kann man auch Buchstaben zulassen.
-Ein **Code mit Prüfziffer** ist dann eine Folge von n Ziffern oder Buchstaben und einer Prüfziffer 
 
-$${C_n \ldots C_4 C_3 C_2 C_1 \color{blue}p}$$
-
-Ist $${C_i}$$ ein Buchstabe, so wird bei der Summenbildung `10` für `A`, `11` für `B`, usw. eingesetzt.
