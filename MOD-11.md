@@ -27,7 +27,7 @@ Verwendet in NL, PT, SI, ... .
 
 Die Ziffern der Gewichte werden von links nach rechts nach angegeben: $${ G_8 = 2 , G_7 = 7 , \dots , G_1 = 1}$$. 
 
-Dieses Verfahren wird in [[xxx Käibemaksukohustuslase registreeri-misnumber|VATIN_DK]] verwendet.
+Dieses Verfahren wird in [[DÄNEMARKs momsregistreringsnummer|VATIN_DK]] verwendet.
 
 #### 9731
 
