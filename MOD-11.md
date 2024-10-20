@@ -23,11 +23,11 @@ Oft wird mit Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$
 Verwendet in NL, PT, SI, ... .
 
 #### andere Gewichtungen 
-#### 371
+#### 27654321
 
-Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
+Die Ziffern der Gewichte werden von links nach rechts nach angegeben: $${ G_8 = 2 , G_7 = 7 , \dots , G_1 = 1}$$. 
 
-Dieses Verfahren wird in [[xxx Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] verwendet.
+Dieses Verfahren wird in [[xxx Käibemaksukohustuslase registreeri-misnumber|VATIN_DK]] verwendet.
 
 #### 9731
 
