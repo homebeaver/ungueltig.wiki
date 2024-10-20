@@ -7,7 +7,7 @@ Eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziff
 
 $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
-Die Nummer ist korrekt, wenn der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) 11 Wert gleich der gewichteten Quersumme $${\color{blue}p}$$
+Die Nummer ist korrekt, wenn $${\color{blue}p}$$ der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) 11 Wert der gewichteten Quersumme gleicht 
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
