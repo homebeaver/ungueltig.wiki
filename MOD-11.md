@@ -31,6 +31,6 @@ Dieses Verfahren wird in [[DÄNEMARKs momsregistreringsnummer|VATIN_DK]] verwend
 
 #### 657234567
 
-Dieses Verfahren wird für [[POLEN Numer identyfikacji podatkowej |VATIN_PL]] verwendet.
+Dieses Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
 
 
