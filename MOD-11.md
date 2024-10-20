@@ -18,7 +18,7 @@ Für $${\color{blue}p}$$ wird `X` geschrieben, wenn das Modulo Ergebnis `10` ist
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
 #### einfacher Fall
-Oft wird mit Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
+Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
 
 Verwendet für [[VATIN]] in NL, PT, SI, ... .
 
