@@ -20,7 +20,8 @@ Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersum
 #### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
 
-Verwendet für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]], ... .
+Verwendet für [[VATIN]] in [[PT|VATIN_PT]], [[SI|VATIN_SI]], ... .
+In [[VATIN_NL]] ist $${ G_i = i + 1 }$$ 
 
 #### andere Gewichtungen 
 #### 27654321
