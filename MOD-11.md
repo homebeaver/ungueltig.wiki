@@ -26,12 +26,12 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
-Verwendet auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]], ... .
+Verwendet auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]].
 
 #### andere Gewichtungen 
 #### 27654321
 
-Die Ziffern der Gewichte werden von links nach rechts nach angegeben: $${ G_8 = 2 , G_7 = 7 , \dots , G_1 = 1}$$. 
+Die Ziffern der Gewichte werden von links nach rechts angegeben: $${ G_8 = 2 , G_7 = 7 , \dots , G_1 = 1}$$. 
 
 Dieses Verfahren wird in [[DÄNEMARKs momsregistreringsnummer|VATIN_DK]] verwendet.
 
