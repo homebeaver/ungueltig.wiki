@@ -11,7 +11,8 @@ Die Nummer ist korrekt, wenn $${\color{blue}p}$$ der [Modulo](https://de.wikiped
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
-Für $${\color{blue}p}$$ wird `X` geschrieben, wenn das Modulo Ergebnis `10` ist. $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
+$${ G_i }$$ die Gewichtung von $${ Z_i }$$. Für $${\color{blue}p}$$ wird `X` geschrieben, wenn das Modulo Ergebnis `10` ist, zum 
+Beispiel 3-548-36480-X bei einer ISBN Nummer.
 
 #### Quersumme 
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
