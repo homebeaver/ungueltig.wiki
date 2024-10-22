@@ -27,7 +27,7 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
-Verwendet auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]].
+$${ G_i = i }$$ wird auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]] verwendet.
 
 #### andere Gewichtungen 
 #### 27654321
