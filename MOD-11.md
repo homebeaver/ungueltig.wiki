@@ -14,8 +14,10 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 11 = \color{bl
 Für $${\color{blue}p}$$ wird `X` geschrieben, wenn das Modulo Ergebnis `10` ist. $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 #### Quersumme 
-
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
+
+#### Wert
+Ist die Gewichtung $${ G_i = 10 ^ \left( i-1 \right) }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[SK Arvonlisâverorekisterointi-numero|VATIN_SK]] verwendet. 
 
 #### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
