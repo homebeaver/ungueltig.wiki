@@ -20,9 +20,11 @@ Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersum
 Ist die Gewichtung $${ G_i = 10 ^ \left( i-1 \right) }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] verwendet. 
 
 #### i
-Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$ 
+Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
 
-Verwendet für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]], ... .
+Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
+
+Verwendet auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]], ... .
 
 #### andere Gewichtungen 
 #### 27654321
