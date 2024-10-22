@@ -38,5 +38,5 @@ Dieses Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL
 
 #### 75321
 
-Dieses Gewichtungen werden für [[RO Numer identyfikacji podatkowej|VATIN_RO]] verwendet.
+Dieses Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
 
