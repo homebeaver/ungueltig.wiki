@@ -30,10 +30,13 @@ Die Ziffern der Gewichte werden von links nach rechts nach angegeben: $${ G_8 = 
 Dieses Verfahren wird in [[DÄNEMARKs momsregistreringsnummer|VATIN_DK]] verwendet.
 
 #### 7,9,10,5,8,4,2
-Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|VATIN_FI]] verwendet. Nummern mit $${\color{blue}p}$$ = `X` werden nicht vergeben.
+Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|VATIN_FI]] verwendet. Nummern mit $${\color{blue}p}$$ = `X` = `10` werden nicht vergeben.
 
 #### 657234567
 
 Dieses Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
 
+#### 75321
+
+Dieses Gewichtungen werden für [[RO Numer identyfikacji podatkowej|VATIN_RO]] verwendet.
 
