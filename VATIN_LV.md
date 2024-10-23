@@ -46,7 +46,7 @@ The personal identity number shall be an eleven-digit number. The first six digi
 Beginnend mit $${\color{red}x_1 x_2 = 32}$$: natürliche Person ohne kodiertem Geburtsdatum $${\color{red}32 \color{grey}34567890 \color{blue}p}$$. Die Ziffern haben keine Bedeutung.
 
 #### Prüfzeichensystem
-Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD 11 Verfahren|MOD 11#Varianten]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674497.html)
