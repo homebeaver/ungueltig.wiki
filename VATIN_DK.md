@@ -17,10 +17,10 @@ Die däniche VATIN hat keine Prüfziffer. Denn sie ist immer 0 und kann daher we
 - DK `13748136` : valide aus erhvervsstyrelsen.dk
 
 #### Länge und Formate
-acht, nur Ziffern
+acht, nur Ziffern, keine Prüfziffer 
 
 #### Prüfzeichensystem
-Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfziffer ist immer 0 und wird weggelassen.
+Das verwendete [[MOD 11 Verfahren|MOD 11#27654321]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Eine gültige Prüfziffer ist immer 0 und wird weggelassen.
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
