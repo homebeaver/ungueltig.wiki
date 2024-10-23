@@ -72,7 +72,7 @@ Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der 
 - beinhaltet Geburtstag und Geschlecht (ja nachdem ob nuente Stelle gerade oder ungerade ist)
 
 #### Prüfzeichensystem
-Die verwendeten MOD 11- und MOD 10 Verfahren sond **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendeten MOD 11- und MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der Umsatzsteuer Identifikationsnummern wurde nicht zugestimmt. 
