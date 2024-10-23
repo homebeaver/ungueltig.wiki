@@ -47,3 +47,6 @@ Dieses Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL
 
 Dieses Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
 
+#### Varianten 
+
+[[VATIN_BG]] [[VATIN_CZ]] [[VATIN_LT]] [[VATIN_LV]]
