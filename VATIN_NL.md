@@ -36,7 +36,7 @@ Uw ob-nummer ziet er zo uit:
 
 #### Prüfzeichensystem
 
-Die verwendete Variante des MOD 11 Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendete Variante des [[MOD 11 Verfahrens|MOD 11#i]] mit $${ G_i = i }$$ ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 
