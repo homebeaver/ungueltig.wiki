@@ -38,19 +38,19 @@ Beizeichnung: The first number following “MOD” in the designation is the mod
 <!--- reine Systeme : nur ein Divisor --->
 ### reines [[MOD 11-2]] System
 ### reines [[MOD 37-2]] System
-### [[MOD 97-10]]
+### reines [[MOD 97-10]] System
 - [[IBAN]]
 - [[LEI]]
 - [[Leitweg-ID]]
 - [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]] ([[VATIN]])
-### MOD 661-26
-### MOD 1271-36
+### reines [[MOD 661-26]] System
+### reines [[MOD 1271-36]] System
 
 <!--- hybride Systeme : zwei verschiedene Divisoren. --->
-### [[MOD 11,10]]
+### hybrides [[MOD 11,10]] System
 - [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] ([[VATIN]])
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer (TIN)|TIN_DE]]
 - [[KROATIEN Porez na dodanu vrijednost hrvatskog identifikacijski broj|VATIN_HR]] ([[VATIN]])
 
-### MOD 27,26
-### MOD 37,36 
+### hybrides [[MOD 27,26]] System
+### hybrides [[MOD 37,36]] System
