@@ -29,6 +29,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
+### ISO/IEC_7064
 Normierung siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064
 - https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064
 
