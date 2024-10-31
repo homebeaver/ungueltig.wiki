@@ -18,7 +18,7 @@ Beispiel `3-548-36480-X` bei einer ISBN Nummer.
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
 #### Wert
-Ist die Gewichtung $${ G_i = 10 ^ \left( i-1 \right) }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] verwendet. 
+Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] verwendet. 
 
 #### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
