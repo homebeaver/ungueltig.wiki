@@ -7,12 +7,15 @@ Die ISO/IEC_7064 Normierung ist kostenpfichtig. Beschreibung siehe [Wikipedia](h
 <!--- reine Systeme : nur ein Divisor --->
 Beizeichnung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
 
-Es wird unterstellt, dass die Prüfziffer $${ a_1 }$$ ist. Eine Zeichenkette $${ a_n , \dots , a_1 }$$ ist gültig, wenn
+Es wird unterstellt, dass das Prüfzeichen $${ a_1 }$$ das rechte Zeichen einer Zeichenkette ist. Eine Zeichenkette $${ a_n , \dots , a_1 }$$ ist gültig, wenn
 
 $${ \sum_{i=1}^n a_i \cdot r^{i-1} \space \equiv 1 \space {mod} \space M }$$
 
-
 #### Prüfzeichen berechnen
 - https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
+
+Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt 
+- Pure system recursive method
+- Pure system polynomial method
 
 ### Hybrid Systems
