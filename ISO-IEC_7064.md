@@ -19,3 +19,4 @@ Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt
 - Pure system polynomial method
 
 ### Hybrid Systems
+The hybrid systems each use two moduli in the calculation. One modulus is equal to, and the other is one greater than, the number of characters in the character set of the string to be protected. These hybrid systems always provide a check character within the character set of the string to be protected.
