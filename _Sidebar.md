@@ -8,14 +8,14 @@
 ## [[MOD 11]]
 # standardisierte Systeme
 ## [[MOD 10/LUHN|LUHN]]
-## [[MOD 11-2]]
-## [[MOD 37-2]]
-## [[MOD 97-10]]
+## reines [[MOD 11-2]] System
+## reines [[MOD 37-2]] System
+## reines [[MOD 97-10]] System
 <!--
 ## [[MOD 661-26]]
 ## [[MOD 1271-36]]
 -->
-## [[MOD 11,10]]
+## hybrides [[MOD 11,10]] System 
 <!--
 ## [[MOD 27,26]]
 ## [[MOD 37,36]]
