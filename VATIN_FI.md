@@ -2,7 +2,7 @@
 
 ### FINNLAND Arvonlisâverorekisterointi-numero
  
-einfache Implementierung 
+einfache Implementierung TODO - Mod11_2
 
 #### Abkürzungen
 
