@@ -37,3 +37,5 @@ Daher die Bezeichnungen:
 - MOD 11,10 für numerische Zeichenketten 
 - MOD 27,26 für alphabetische Zeichenketten 
 - MOD 37,36 für alphanumerische Zeichenketten 
+
+Es wird nur eine rekursive Berechnungsmethode.
