@@ -2,13 +2,12 @@
 ### ISO/IEC_7064 Prüfzeichen System
  
 Die ISO/IEC_7064 Normierung ist kostenpfichtig. Beschreibung siehe [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
-- https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064
 
 ### Pure Systems 
 <!--- reine Systeme : nur ein Divisor --->
 Beizeichnung: The first number following “MOD” in the designation is the modulus (Teilungsrest/Divisor) and the second number is the radix (Basiszahl).
 
 #### Prüfzeichen berechnen
- 
+- https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
 
 ### Hybride Systeme
