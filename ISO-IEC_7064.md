@@ -1,11 +1,11 @@
 <!--- ### ISO/IEC_7064 --->
-### ISO/IEC_7064 Norm für Prüfzeichen System
+### ISO/IEC_7064 Normierung
  
-Die ISO/IEC_7064 Normierung ist kostenpfichtig. Beschreibung siehe [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
+Der Text der ISO/IEC_7064 Normung ist kostenpfichtig. Beschreibung aus [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
 
 ### Pure Systems 
 <!--- reine Systeme : nur ein Divisor --->
-Beizeichnung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
+Bezeichnung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
 
 Es wird unterstellt, dass das Prüfzeichen $${ a_1 }$$ das rechte Zeichen einer Zeichenkette ist. Eine Zeichenkette $${ a_n , \dots , a_1 }$$ ist gültig, wenn
 
@@ -17,6 +17,12 @@ $${ \sum_{i=1}^n a_i \cdot r^{i-1} \space \equiv 1 \space {mod} \space M }$$
 Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt 
 - Pure system recursive method
 - Pure system polynomial method
+Für
+
+#### recursive method
+Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
+
+#### polynomial method
 
 ### Hybrid Systems
 The hybrid systems each use two moduli in the calculation. One modulus is equal to, and the other is one greater than, the number of characters in the character set of the string to be protected. These hybrid systems always provide a check character within the character set of the string to be protected.
