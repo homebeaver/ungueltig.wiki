@@ -1,7 +1,7 @@
 <!--- ### VATIN_LU --->
 
 ### LUXEMBURG le numéro d’identification à la taxe sur la valeur ajoutée
-Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Ich konnte bisher nicht herausfinden, ob `00` als Prüfziffer erlaubt ist.
+Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Prüfziffer `00` ist erlaubt.
 
 #### Abkürzungen
 - No. TVA
@@ -17,9 +17,9 @@ Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Z
 - LU `15894580` : L'ALLIANCE REVISION SARL
 - LU `13669580` : valide, aber ungültig. Aus sap-docu und [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU)
 - LU `10000356` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.
+- LU `14729500 `: ATA, SA
 
 #### Länge und Formate
-
 - acht, nur Ziffern; die zwei letzten sind Prüfzeichen
 
 #### Prüfzeichensystem
