@@ -17,12 +17,15 @@ $${ \sum_{i=1}^n a_i \cdot r^{i-1} \space \equiv 1 \space {mod} \space M }$$
 Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt 
 - Pure system recursive method
 - Pure system polynomial method
-Für
+Für MOD 97-10 wir außerdem ein vereinfachtes Verfahren vorgestellt.
 
 #### recursive method
 Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
 
 #### polynomial method
+The polynomial method for the pure systems is computed by multiplying the value for each character in the string by ri−1 or by ri−1 (mod M), which is denoted by the weight wi. A list of the first fifteen values of ri−1 (mod M) for all the pure systems is given in Table 6.
+
+Multiply the character values by their weights, and then add the products. Strings including the check character are valid if the sum of these products is congruent to 1 (mod M).
 
 ### Hybrid Systems
 The hybrid systems each use two moduli in the calculation. One modulus is equal to, and the other is one greater than, the number of characters in the character set of the string to be protected. These hybrid systems always provide a check character within the character set of the string to be protected.
