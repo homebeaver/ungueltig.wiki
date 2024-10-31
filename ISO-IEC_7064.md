@@ -26,7 +26,7 @@ Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
 
 $${ \sum_{i=1}^n a_i \cdot w_i \space \equiv 1 \space {mod} \space M }$$
 
-The polynomial method for the pure systems is computed by multiplying the value for each character in the string by ri−1 or by ri−1 (mod M), which is denoted by the weight wi. A list of the first fifteen values of ri−1 (mod M) for all the pure systems is given in Table 6.
+The polynomial method for the pure systems is computed by multiplying the value for each character in the string by $${ r^{i-1} }$$ or by ri−1 (mod M), which is denoted by the weight $${ w_i }$$. A list of the first fifteen values of ri−1 (mod M) for all the pure systems is given in Table 6.
 
 Multiply the character values by their weights, and then add the products. Strings including the check character are valid if the sum of these products is congruent to 1 (mod M).
 
