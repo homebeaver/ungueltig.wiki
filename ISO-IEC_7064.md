@@ -5,9 +5,9 @@ Die ISO/IEC_7064 Normierung ist kostenpfichtig. Beschreibung siehe [Wikipedia](h
 
 ### Pure Systems 
 <!--- reine Systeme : nur ein Divisor --->
-Beizeichnung: The first number following “MOD” in the designation is the modulus (Teilungsrest/Divisor) and the second number is the radix (Basiszahl).
+Beizeichnung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
 
 #### Prüfzeichen berechnen
 - https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
 
-### Hybride Systeme
+### Hybrid Systems
