@@ -11,7 +11,6 @@ $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
 Die Nummer ist korrekt, wenn der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) 10 Wert der gewichteten Quersumme $${\color{blue}p}$$
 
-
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space 10 = \color{blue}p }$$
 
 Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
