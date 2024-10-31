@@ -1,5 +1,5 @@
 <!--- ### ISO/IEC_7064 --->
-### ISO/IEC_7064 Prüfzeichen System
+### ISO/IEC_7064 Norm für Prüfzeichen System
  
 Die ISO/IEC_7064 Normierung ist kostenpfichtig. Beschreibung siehe [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
 
