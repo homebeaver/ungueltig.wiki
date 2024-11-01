@@ -29,11 +29,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
-### [[ISO/IEC_7064]]
-Normierung siehe - https://de.wikipedia.org/wiki/ISO/IEC_7064 : es gibt **reine** Systeme mit einen Divisor und **hybride** Systeme.
-- https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064
-
-Beizeichnung: The first number following “MOD” in the designation is the modulus (Teilungsrest/Divisor) and the second number is the radix (Basiszahl).
+### [[ISO/IEC_7064]] Norm
+In der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
 
 <!--- reine Systeme : nur ein Divisor --->
 ### reines [[MOD 11-2]] System
