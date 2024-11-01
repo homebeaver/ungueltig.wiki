@@ -24,8 +24,7 @@ einfache Implementierung TODO - Mod11_2
 - acht, nur Ziffern
 
 #### Prüfzeichensystem
-
-Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet.
 
 #### Quellen
 
