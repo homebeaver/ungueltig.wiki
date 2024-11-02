@@ -52,4 +52,4 @@ Das gilt auch für **Zero** Zeichenketten:
 - die Prüfziffer für "0000" ist `5` und 
 - die Prüfziffer für leeren String "" ist `1`.
 
-Die Prüfziffer für Zero Zeichenkette ist gleich $${ 2^{Anzahl Nullen} \left( \space Mod \space M \space \right)}$$
+Die Prüfziffer für Zero Zeichenkette ist gleich $${ 2^{Anzahl Nullen} \left( \space Mod \space 11 \space \right)}$$
