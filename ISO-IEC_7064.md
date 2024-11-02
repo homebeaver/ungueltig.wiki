@@ -45,5 +45,9 @@ Führende Nullen resultieren in verschiedene Prüfzeichen.
 - Die Prüfziffer für "1" ist `9`, 
 - aber die Prüfziffer für "00000001" ist `1`.
 
-Das gilt auch für Zero Zeichenketten:
+Das gilt auch für **Zero** Zeichenketten:
 - Die Prüfziffer für "0" ist `2`, 
+- die Prüfziffer für "00" ist `4`, 
+- die Prüfziffer für "000" ist `8`, 
+- die Prüfziffer für "0000" ist `5` und 
+- die Prüfziffer für leeren STring "" ist `1`.
