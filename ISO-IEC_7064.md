@@ -40,5 +40,10 @@ Daher die Bezeichnungen:
 
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
-#### führende Nullen in Zeichenketten 
-Führende Nullen resultiernen in verschiedene Prüfzeichen.
+#### Führende Nullen in Zeichenketten und Zero Check
+Führende Nullen resultieren in verschiedene Prüfzeichen. 
+- Die Prüfziffer für "1" ist `9`, 
+- aber die Prüfziffer für "00000001" ist `1`.
+
+Das gilt auch für Zero Zeichenketten:
+- Die Prüfziffer für "0" ist `2`, 
