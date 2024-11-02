@@ -26,12 +26,12 @@ Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
 
 $${ \sum_{i=1}^n a_i \cdot w_i \space \equiv 1 \space {mod} \space M }$$
 
-The polynomial method for the pure systems is computed by multiplying the value for each character in the string by $${ r^{i-1} }$$ or by $${ r^{i-1} \left( \space Mod \space M \right) }$$, which is denoted by the weight $${ w_i }$$.
+The polynomial method for the pure systems is computed by multiplying the value for each character in the string by $${ r^{i-1} }$$ or by $${ r^{i-1} \left( \space Mod \space M \space \right) }$$, which is denoted by the weight $${ w_i }$$.
 
 Multiply the character values by their weights, and then add the products. Strings including the check character are valid if the sum of these products is congruent to 1 (mod M).
 
 ### Hybrid Systems
-The hybrid systems each use two moduli in the calculation. One modulus is equal to, and the other is one greater than, the number of characters in the character set of the string to be protected. These hybrid systems always provide a check character within the character set of the string to be protected.
+Hybride Systeme haben zwei Divisoren, die in der Beizeichnung des Verfahrens stehen. In der Norm werden sie $${ M+1 }$$ und $${ M }$$ genannt. $${ M }$$ entspricht der Anzahl der Zeichen, aus denen das Prüfzeichen bestehen kann.
 
 Daher die Bezeichnungen:
 - [[MOD 11,10]] für numerische Zeichenketten 
@@ -39,3 +39,6 @@ Daher die Bezeichnungen:
 - [[MOD 37,36]] für alphanumerische Zeichenketten 
 
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
+
+#### führende Nullen in Zeichenketten 
+Führende Nullen resultiernen in verschiedene Prüfzeichen.
