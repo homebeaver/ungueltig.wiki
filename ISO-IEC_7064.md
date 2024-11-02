@@ -31,7 +31,7 @@ The polynomial method for the pure systems is computed by multiplying the value 
 Multiply the character values by their weights, and then add the products. Strings including the check character are valid if the sum of these products is congruent to 1 (mod M).
 
 ### Hybrid Systems
-Hybride Systeme haben zwei Divisoren, die in der Beizeichnung des Verfahrens stehen. In der Norm werden sie $${ M+1 }$$ und $${ M }$$ genannt. $${ M }$$ entspricht der Anzahl der Zeichen, aus denen das Prüfzeichen bestehen kann.
+Hybride Systeme haben zwei Divisoren, die in der Bezeichnung des Verfahrens stehen. In der Norm werden sie $${ M+1 }$$ und $${ M }$$ genannt. $${ M }$$ entspricht der Anzahl der Zeichen, aus denen das Prüfzeichen bestehen kann.
 
 Daher die Bezeichnungen:
 - [[MOD 11,10]] für numerische Zeichenketten 
