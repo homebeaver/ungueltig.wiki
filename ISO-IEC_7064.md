@@ -34,8 +34,8 @@ Multiply the character values by their weights, and then add the products. Strin
 The hybrid systems each use two moduli in the calculation. One modulus is equal to, and the other is one greater than, the number of characters in the character set of the string to be protected. These hybrid systems always provide a check character within the character set of the string to be protected.
 
 Daher die Bezeichnungen:
-- MOD 11,10 für numerische Zeichenketten 
-- MOD 27,26 für alphabetische Zeichenketten 
-- MOD 37,36 für alphanumerische Zeichenketten 
+- [[MOD 11,10]] für numerische Zeichenketten 
+- [[MOD 27,26]] für alphabetische Zeichenketten 
+- [[MOD 37,36]] für alphanumerische Zeichenketten 
 
-Es wird nur eine rekursive Berechnungsmethode.
+Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
