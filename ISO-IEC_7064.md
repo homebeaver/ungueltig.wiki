@@ -41,7 +41,7 @@ Daher die Bezeichnungen:
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
 #### Führende Nullen in Zeichenketten und Zero Check
-Führende Nullen resultieren in verschiedene Prüfzeichen. 
+Führende Nullen resultieren in verschiedene Prüfzeichen. Beispiel MOD 11,10:
 - Die Prüfziffer für "1" ist `9`, 
 - aber die Prüfziffer für "00000001" ist `1`.
 
@@ -51,3 +51,5 @@ Das gilt auch für **Zero** Zeichenketten:
 - die Prüfziffer für "000" ist `8`, 
 - die Prüfziffer für "0000" ist `5` und 
 - die Prüfziffer für leeren String "" ist `1`.
+
+Die Prüfziffer für Zero Zeichenkette ist gleich $${ 2^{Anzahl Nullen} \left( \space Mod \space M \space \right)}$$
