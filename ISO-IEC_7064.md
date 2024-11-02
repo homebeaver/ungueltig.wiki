@@ -50,4 +50,4 @@ Das gilt auch für **Zero** Zeichenketten:
 - die Prüfziffer für "00" ist `4`, 
 - die Prüfziffer für "000" ist `8`, 
 - die Prüfziffer für "0000" ist `5` und 
-- die Prüfziffer für leeren STring "" ist `1`.
+- die Prüfziffer für leeren String "" ist `1`.
