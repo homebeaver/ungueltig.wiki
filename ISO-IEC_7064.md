@@ -44,7 +44,7 @@ With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in t
 
 $${ S_j = P_j \mid _ \left( M+1 \right) + a_ \left( n-j+1 \right) }$$
 
-$${ P_{j + 1} \parallel n }$$
+$${ P_{j + 1} \parallel _M \times 2 }$$
 
 #### Führende Nullen in Zeichenketten und Zero Check
 Führende Nullen resultieren in verschiedene Prüfzeichen. Beispiel MOD 11,10:
