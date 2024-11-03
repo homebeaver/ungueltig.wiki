@@ -53,7 +53,7 @@ where
 
 For checking purposes the string ist taken as correct if $${ S_n \equiv 1 \space ( {mod} \space M ) }$$.
 
-When generating a check character, $${ a_1 }$$ ist chosen so that $${ P_n + a_1 \equiv _M \times 2 }$$
+When generating a check character, $${ a_1 }$$ ist chosen so that $${ P_n + a_1 \equiv 1 \space ( {mod} \space M ) }$$
 
 #### Führende Nullen in Zeichenketten und Zero Check
 Aus führende Nullen resultieren verschiedene Prüfzeichen. Beispiel MOD 11,10:
