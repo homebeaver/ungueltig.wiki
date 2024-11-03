@@ -51,7 +51,9 @@ where
 - $${ \mid _ \left( M+1 \right) }$$ is the remainder after dividing by $${ M+1 }$$; the reminder is never zero after this Operation;
 - $${ a_ \left( n-j+1 \right) }$$ is the character value.
 
-For checking purposes the String ist tanken as correct if $${ S_n \equiv 1 \space ( {mod} \space M ) }$$.
+For checking purposes the string ist taken as correct if $${ S_n \equiv 1 \space ( {mod} \space M ) }$$.
+
+When generating a check character, $${ a_1 }$$ ist chosen so that $${ P_n + a_1 \equiv _M \times 2 }$$
 
 #### Führende Nullen in Zeichenketten und Zero Check
 Aus führende Nullen resultieren verschiedene Prüfzeichen. Beispiel MOD 11,10:
