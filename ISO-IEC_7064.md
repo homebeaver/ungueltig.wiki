@@ -42,7 +42,7 @@ Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
 With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in the string including the Check Charakter and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
 
-$${ S_j = P_j \mid _M+1 }$$
+$${ S_j = P_j \mid _ \left( M+1 \right) + a_n-j }$$
 
 $${ P_{j + 1} \parallel n }$$
 
