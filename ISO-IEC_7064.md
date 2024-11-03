@@ -42,6 +42,7 @@ Daher die Bezeichnungen:
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
 ```java
+// iterativ in Java:
 int product = getOtherModulus(); // M : 10, 26 oder 36
 int sum = 0;
 for (int i = 0; i < code.length(); i++) {
