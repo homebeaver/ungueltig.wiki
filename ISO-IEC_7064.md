@@ -38,6 +38,7 @@ Daher die Bezeichnungen:
 - [[MOD 27,26]] für alphabetische Zeichenketten 
 - [[MOD 37,36]] für alphanumerische Zeichenketten 
 
+#### Berechnungsmethode
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
 With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in the string including the Check Charakter and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
