@@ -52,7 +52,7 @@ where
 - $${ a_ \left( n-j+1 \right) }$$ is the character value.
 
 #### Führende Nullen in Zeichenketten und Zero Check
-Führende Nullen resultieren in verschiedene Prüfzeichen. Beispiel MOD 11,10:
+Aus führende Nullen resultieren verschiedene Prüfzeichen. Beispiel MOD 11,10:
 - Die Prüfziffer für "1" ist `9`, 
 - aber die Prüfziffer für "00000001" ist `1`.
 
