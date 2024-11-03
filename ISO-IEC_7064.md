@@ -41,6 +41,18 @@ Daher die Bezeichnungen:
 #### Berechnungsmethode
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
+```java
+int product = getOtherModulus(); // M : 10, 26 oder 36
+int sum = 0;
+for (int i = 0; i < code.length(); i++) {
+    sum = toInt(code.charAt(i)) + product;
+    sum = sum % getOtherModulus();
+    product = 2 * (sum == 0 ? getOtherModulus() : sum) % getModulus();
+}
+int pz = getModulus() - product;
+return pz == getOtherModulus() ? 0 : pz;
+```
+
 With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in the string including the Check Charakter and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
 
 $${ S_j = P_j \mid _ \left( M+1 \right) + a_ \left( n-j+1 \right) }$$
