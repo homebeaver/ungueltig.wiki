@@ -46,6 +46,10 @@ $${ S_j = P_j \mid _ \left( M+1 \right) + a_ \left( n-j+1 \right) }$$
 
 $${ P_{j + 1} = S_j \parallel _M \times 2 }$$
 
+where
+- $${ \parallel _M }$$ is the integer remainder after dividing by _M_; if this ist Zero then the value _M_ shall bei substituted;
+- $${ \mid _ \left( M+1 \right) }$$ is the remainder after dividing by _(M+1)_; the reminder ist never Zero after this Operation;
+
 #### Führende Nullen in Zeichenketten und Zero Check
 Führende Nullen resultieren in verschiedene Prüfzeichen. Beispiel MOD 11,10:
 - Die Prüfziffer für "1" ist `9`, 
