@@ -44,7 +44,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | [[ MOD-10#371]]
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11-2]]
 [[VATIN_ES]] | el número de identificación a efectos del Impuesto sobre el Valor Anadido (N.IVA) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
-[[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | $${\color{grey}1234567 \color{blue}p}$$                | [[MOD 11-2]]
+[[VATIN_FI]] | Arvonlisâverorekisterointi-numero (ALV-NRO)                | $${\color{grey}1234567 \color{blue}p}$$                | [[MOD 11-2]] Variante
 [[VATIN_FR]] | le numéro d’identification à la taxe sur la valeur ajoutée | $${\color{blue}pp \color{grey}123456789}$$ <br> $${\color{blue}Pp \color{grey}123456789}$$ <br> $${\color{blue}pP \color{grey}123456789}$$ | MOD 97
 [[VATIN_HR]] | Porez na dodanu vrijednost hrvatskog identifikacijski broj (PDV ID) | $${\color{grey}1234567890 \color{blue}p}$$    | [[MOD 11,10]]
 [[VATIN_HU]] | közösségi adószám (ÁFA)                                    | $${\color{grey}1234567 \color{blue}p}$$                | [[MOD-10#9731]]
