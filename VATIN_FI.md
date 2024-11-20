@@ -2,7 +2,7 @@
 
 ### FINNLAND Arvonlisâverorekisterointi-numero
  
-einfache Implementierung TODO - Mod11_2
+Das [[MOD 11-2]]-Verfahen muss so abgewandelt werden, dass in der Prüfziffer kein `X` vorkommt.
 
 #### Abkürzungen
 
