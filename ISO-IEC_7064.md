@@ -32,7 +32,7 @@ Multiply the character values by their weights, and then add the products. Strin
 ### Hybrid Systems
 Hybride Systeme haben zwei Divisoren, die in der Bezeichnung des Verfahrens stehen. In der Norm werden sie $${ M+1 }$$ und $${ M }$$ genannt. $${ M }$$ entspricht der Anzahl der Zeichen, aus denen das Prüfzeichen bestehen kann.
 
-Daher die Bezeichnungen:
+Daher die Benennungen:
 - [[MOD 11,10]] für numerische Zeichenketten 
 - [[MOD 27,26]] für alphabetische Zeichenketten 
 - [[MOD 37,36]] für alphanumerische Zeichenketten 
