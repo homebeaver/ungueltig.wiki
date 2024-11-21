@@ -40,7 +40,7 @@ Daher die Bezeichnungen:
 #### Berechnungsmethode
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
-With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in the string including the Check Charakter and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
+With the index $${ j = 1 \dots n }$$ where _n_ is the number of Characters in the string including the Check Character and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
 
 $${ S_j = P_j \mid _ \left( M+1 \right) + a_ \left( n-j+1 \right) }$$
 
