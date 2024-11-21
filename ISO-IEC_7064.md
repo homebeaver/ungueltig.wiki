@@ -52,7 +52,6 @@ where
 - $${ a_ \left( n-j+1 \right) }$$ is the character value.
 
 For checking purposes the string ist taken as correct if $${ S_n \equiv 1 \space ( {mod} \space M ) }$$.
-
 When generating a check character, $${ a_1 }$$ ist chosen so that $${ P_n + a_1 \equiv 1 \space ( {mod} \space M ) }$$
 
 ```java
