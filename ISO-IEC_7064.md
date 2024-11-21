@@ -12,8 +12,6 @@ Es wird unterstellt, dass das Prüfzeichen $${ a_1 }$$ das rechte Zeichen einer 
 $${ \sum_{i=1}^n a_i \cdot r^{i-1} \space \equiv 1 \space {mod} \space M }$$
 
 #### Prüfzeichen berechnen
-- https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
-
 Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt 
 - Pure system recursive method
 - Pure system polynomial method
@@ -21,6 +19,7 @@ Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt
 
 #### recursive method
 Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
+Oder hier https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
 
 #### polynomial method
 
@@ -41,19 +40,6 @@ Daher die Bezeichnungen:
 #### Berechnungsmethode
 Es gibt nur eine Berechnungsmethode, die rekursiv definiert ist.
 
-```java
-// iterativ in Java:
-int product = getOtherModulus(); // M : 10, 26 oder 36
-int sum = 0;
-for (int i = 0; i < code.length(); i++) {
-    sum = toInt(code.charAt(i)) + product;
-    sum = sum % getOtherModulus();
-    product = 2 * (sum == 0 ? getOtherModulus() : sum) % getModulus();
-}
-int pz = getModulus() - product;
-return pz == getOtherModulus() ? 0 : pz;
-```
-
 With the index $${ j = 1 \dots n }$$ where _n_ ist the number of Charakters in the string including the Check Charakter and defining $${ P_j = M }$$ for $${ j = 1 }$$, calculate
 
 $${ S_j = P_j \mid _ \left( M+1 \right) + a_ \left( n-j+1 \right) }$$
@@ -68,6 +54,19 @@ where
 For checking purposes the string ist taken as correct if $${ S_n \equiv 1 \space ( {mod} \space M ) }$$.
 
 When generating a check character, $${ a_1 }$$ ist chosen so that $${ P_n + a_1 \equiv 1 \space ( {mod} \space M ) }$$
+
+```java
+// iterativ in Java:
+int product = getOtherModulus(); // M : 10, 26 oder 36
+int sum = 0;
+for (int i = 0; i < code.length(); i++) {
+    sum = toInt(code.charAt(i)) + product;
+    sum = sum % getOtherModulus();
+    product = 2 * (sum == 0 ? getOtherModulus() : sum) % getModulus();
+}
+int pz = getModulus() - product;
+return pz == getOtherModulus() ? 0 : pz;
+```
 
 #### Führende Nullen in Zeichenketten und Zero Check
 Aus führende Nullen resultieren verschiedene Prüfzeichen. Beispiel MOD 11,10:
