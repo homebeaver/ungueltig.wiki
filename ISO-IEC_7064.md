@@ -30,9 +30,9 @@ The polynomial method for the pure systems is computed by multiplying the value 
 Multiply the character values by their weights, and then add the products. Strings including the check character are valid if the sum of these products is congruent to 1 (mod M).
 
 #### Weights
-Precalculated weights are defined in subclasses for the first fifteen positions only. Do not use `Math.pow` for high results
+Precalculated weights are defined in subclasses for the first fifteen positions only. Do not use `Math.pow` for calculation of high results, f.i. $${ 10^{23} }$$ 
 ```java
-Math.pow(getRadix(), i) % getModulus();
+Math.pow(getRadix(), i) % getModulus(); // do not use!
 ```
 
 ### Hybrid Systems
