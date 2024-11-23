@@ -32,7 +32,16 @@ Multiply the character values by their weights, and then add the products. Strin
 #### Weights
 Precalculated weights are defined in subclasses for the first fifteen positions only. Do not use `Math.pow` for calculation of high results, f.i. $${ 10^{23} }$$ 
 ```java
-Math.pow(getRadix(), i) % getModulus(); // do not use!
+Math.pow(getRadix(), n) % getModulus(); // do not use for high pow results!
+// calculate instead:
+long p = getRadix(); // r^1
+for (int i = 1; i < n; i++) {
+    p = p * getRadix();
+    if (p > Integer.MAX_VALUE) {
+        p = p % getModulus();
+    }
+}
+p = p % getModulus();
 ```
 
 ### Hybrid Systems
