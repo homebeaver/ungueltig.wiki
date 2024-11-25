@@ -15,7 +15,7 @@ $${ \sum_{i=1}^n a_i \cdot r^{i-1} \space \equiv 1 \space {mod} \space M }$$
 Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt 
 - Pure system recursive method
 - Pure system polynomial method
-- Für **MOD 97-10** wir außerdem ein vereinfachtes Verfahren vorgestellt.
+- Für **MOD 97-10** wir außerdem ein [[vereinfachtes Verfahren|MOD-97-10#simplified-procedure]] vorgestellt.
 
 #### recursive method
 Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
