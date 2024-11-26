@@ -19,6 +19,7 @@ Besonderheiten:
 
 #### Beispiele
 
+- BE `0400037797` : gültig BV I.M.P.F. Knokke-Heist
 - BE `0441826783` : gültig AG ROM, Industriestrasse 38, 4700 Eupen
 - BE `441826783`  : dto neunstellig, nicht gültig
 - BE `0888888895` : gültig 
