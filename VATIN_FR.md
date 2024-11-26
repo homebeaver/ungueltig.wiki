@@ -28,6 +28,7 @@ Die französische VATIN wird aus [[SIREN|SIRENE#siren]] gebildet, die zweistelli
 - FR `40303265045` : gültig : Name SA SODIMAS; Adresse 11 RUE AMPERE, 26600 PONT DE L ISERE / Quelle: [anghelvalentin](https://github.com/anghelvalentin/CountryValidator/blob/master/CountryValidator.Tests/CountriesValidators/FranceValidatorTests.cs)
 - FR `23334175221` : gültig : Name SAS UNITED PARCEL SERVICE FRANCE SAS / Quelle: dto 
 - FR `K7399859412` : gültig : Name [ALTEA EXPERTISE COMPTABLE](https://www.altea-expertise-comptable.fr/mentionslegales) / Quelle: dto und [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/fr/tva.spec.ts)
+- FR `0D399862135` : gültig : M MOCA JOHNNY
 - FR `00300076965` : valide, aber ungültig aus [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354674613.html)
 - FR `83404833048` : valide, aber ungültig weil nicht mehr aktiv (Établissement fermé depuis le 31/12/2021 au répertoire Sirene), aus [en.wikipedia](https://en.wikipedia.org/wiki/VAT_identification_number)
 
