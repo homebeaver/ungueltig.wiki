@@ -19,7 +19,7 @@ Zwei Berechnungsmethoden für das Prüfzeichen werden vorgestellt
 
 #### recursive method
 Eine iterative Implementierung kann in Wikipedia nachgeschlagen werden.
-Oder hier https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064 
+Oder [hier](https://github.com/DIN-DKE/ISO_7064__danieltwagner_iso7064).
 
 #### polynomial method
 
