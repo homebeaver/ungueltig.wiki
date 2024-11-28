@@ -6,7 +6,7 @@ Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig. Beschreibung aus [Wiki
 ### Pure Systems 
 <!--- reine Systeme : nur ein Divisor Benennung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
 --->
-Benennung: die erste Zahl hinter  “MOD” in der **modulus** (Teilungsrest/Divisor), die zweite ist die Basiszahl $${r}$$ **radix**.
+Benennung: die erste Zahl hinter  “MOD” in der **modulus** $${M}$$ (Teilungsrest/Divisor), die zweite ist die Basiszahl $${r}$$ **radix**.
 
 Es wird unterstellt, dass das Prüfzeichen $${ a_1 }$$ das rechte Zeichen einer Zeichenkette ist. Eine Zeichenkette $${ a_n , \dots , a_1 }$$ ist gültig, wenn
 
