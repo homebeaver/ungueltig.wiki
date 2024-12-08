@@ -1,7 +1,7 @@
 <!--- ### ISO/IEC_7064 --->
 ### ISO/IEC 7064 Normierung
  
-Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig. Beschreibung aus [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben. Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
+Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig ([[1983|image/ISO-7064-1983.pdf]]). Beschreibung aus [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben. Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
 
 [[image/ISO-IEC-7064-2003_11.PNG]]
 
