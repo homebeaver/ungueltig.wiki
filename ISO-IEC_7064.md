@@ -8,6 +8,7 @@ Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig ([[1983 7/13|image/ISO-
 Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
 
 ### Pure Systems 
+- [[MOD 10-2]] und [[MOD 97-10]] für numerische Zeichenketten 
 <!--- reine Systeme : nur ein Divisor Benennung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
 --->
 Benennung: die erste Zahl hinter  “MOD” in der (**modulus** $${M}$$) Teilungsrest/Divisor, die zweite ist die Basiszahl ($${r}$$ **radix**).
