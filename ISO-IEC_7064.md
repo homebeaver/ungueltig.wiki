@@ -1,9 +1,11 @@
 <!--- ### ISO/IEC_7064 --->
 ### ISO/IEC 7064 Normierung
  
-Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig ([[1983 7/13|image/ISO-7064-1983.pdf]] + [[2003 5/13|image/ISO-IEC-7064-2003.pdf]]). Beschreibung aus [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben. Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
+Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig ([[1983 7/13|image/ISO-7064-1983.pdf]] + [[2003 5/13|image/ISO-IEC-7064-2003.pdf]]). Beschreibung aus [Wikipedia](https://de.wikipedia.org/wiki/ISO/IEC_7064) : in der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben. 
 
 [[image/ISO-IEC-7064-2003_11.PNG]]
+
+Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
 
 ### Pure Systems 
 <!--- reine Systeme : nur ein Divisor Benennung: The first number following “MOD” in the designation is the **modulus** (Teilungsrest/Divisor) and the second number is the **radix** (Basiszahl).
