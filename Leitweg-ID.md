@@ -8,4 +8,4 @@ Die Koordinierungsstelle für IT-Standards (KoSIT) veröffentlicht die [Leitweg-
 #### Aufbau der Leitweg-ID
 Die Leitweg-ID besteht aus der Grobadressierung (numerisch), der optionalen Feinadressierung (alphanumerisch) und zwei  Prüfziffern. Die drei Bestandteile werden durch einen Bindestrich getrennt.
 
-
+Beispiel: <code>992-90009-96</code> für Deutsche Bahn AG.
