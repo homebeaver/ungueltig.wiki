@@ -30,3 +30,8 @@ Die ersten zwei Ziffern der Grobadressierung bezeichnen das Bundesland, hier mit
 * 15 DE-ST Sachsen-Anhalt 
 * 16 DE-TH Thüringen 
 * 99 DE Bund
+
+#### Validierung
+1. Der Aufbau wird überprüft
+2. Die Bindestriche werden entfernt 
+3. Die Prüfziffern werden überprüft 
