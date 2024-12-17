@@ -8,7 +8,8 @@ Die Koordinierungsstelle für IT-Standards (KoSIT) veröffentlicht die [Leitweg-
 #### Aufbau der Leitweg-ID
 Die Leitweg-ID besteht aus der Grobadressierung (numerisch), der optionalen Feinadressierung (alphanumerisch) und zwei  Prüfziffern. Die drei Bestandteile werden durch einen Bindestrich getrennt.
 
-Beispiel: 
+Beispiele: 
+<br><code>04011000-900X999-08</code> Test-Leitweg-ID für [e-rechnung](https://www.e-rechnung.bremen.de/testen-11767),
 <br><code>992-90009-96</code> für die Deutsche Bahn AG,
 <br><code>09564000-NUE0001-49</code> für Flughafen Nürnberg GmbH
 
