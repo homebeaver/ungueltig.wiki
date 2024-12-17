@@ -13,16 +13,23 @@ Beispiele:
 <br><code>992-90009-96</code> für die Deutsche Bahn AG,
 <br><code>09564000-NUE0001-49</code> für Flughafen Nürnberg GmbH
 
-Die ersten zwei Ziffern der Grobadressierung bezeichnen das Bundesland, hier mit ISO 3166-2 (country subdivision code):
+##### Grobadressierung 
+Die Grobadressierung kann Merkmale des [Regionalschlüssels](https://de.wikipedia.org/wiki/Amtlicher_Gemeindeschl%C3%BCssel#Regionalschl%C3%BCssel) beinhalten. Dies ist ein bis zu 12-stelliger Schlüssel zur eindeutigen Identifizierung einer Gemeinde: 
+1. Bundesland / Bund (2 Stellen, siehe unten)
+2. Regierungsbezirk (1 Stelle) 
+3. Landkreis (2 Stellen)
+4. Gemeindeverband/Gemeindekennzahl (3, 4 oder 7 Stellen)
+
+Die ersten zwei Ziffern bezeichnen das Bundesland, hier mit ISO 3166-2 (country subdivision code):
 * 01 DE-SH Schleswig-Holstein 
 * 02 DE-HH Hamburg 
 * 03 DE-NI Niedersachsen 
-* 04 DE-HB Bremen 
+* `04` DE-HB Bremen 
 * 05 DE-NW Nordrhein-Westfalen 
 * 06 DE-HE Hessen 
 * 07 DE-RP Rheinland-Pfalz 
 * 08 DE-BW Baden-Württemberg 
-* 09 DE-BY Bayern 
+* `09` DE-BY Bayern 
 * 10 DE-SL Saarland 
 * 11 DE-BE Berlin 
 * 12 DE-BB Brandenburg 
@@ -30,7 +37,7 @@ Die ersten zwei Ziffern der Grobadressierung bezeichnen das Bundesland, hier mit
 * 14 DE-SN Sachsen 
 * 15 DE-ST Sachsen-Anhalt 
 * 16 DE-TH Thüringen 
-* 99 DE Bund
+* `99` DE Bund
 
 #### Validierung
 1. Der Aufbau wird überprüft
