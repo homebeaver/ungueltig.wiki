@@ -27,7 +27,7 @@ Besonderheiten:
 
 #### Länge und Formate
 
-zwölf Zeichen, neun Ziffern, die Neunte ist Prüfziffer beim [[MOD 11 Verfahrens|MOD 11#i]], die letzen drei Zeichen `B` und eine Subnummer spielen für die MOD 11 Validierung keine Rolle.
+zwölf Zeichen, neun Ziffern, die Neunte ist Prüfziffer beim [[MOD 11 Verfahren|MOD 11#i]], die letzen drei Zeichen `B` und eine Subnummer spielen für die MOD 11 Validierung keine Rolle.
 
 Uw ob-nummer ziet er zo uit:
 
@@ -39,7 +39,7 @@ Uw ob-nummer ziet er zo uit:
 Ab 01.01.2020 gibt es zwei Validierungsverfahren
 
 1. Die Variante des [[MOD 11 Verfahrens|MOD 11#i]] mit $${ G_i = i }$$ ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfziffer steht an der neunten Position (vor dem `B`), `X` wird nicht vergeben.
-2. Seit 2020 wird zusätzlich das [[MOD 97 Verfahren|MOD-97-10]] verwendet. Die Prüfziffer ist zweistellig und steht hinter dem `B`. Für die Berechnung/Validierung wird die gesamte Nummer verwendet, einschliesslich des vorangestellten `NL`.
+2. Seit 2020 wird zusätzlich das [[MOD 97 Verfahren|MOD-97-10]] verwendet. Die Prüfziffer ist zweistellig und steht rechts vom `B`. Für die Berechnung/Validierung wird die gesamte Nummer verwendet, einschliesslich des vorangestellten `NL`.
 
 #### Quellen
 
