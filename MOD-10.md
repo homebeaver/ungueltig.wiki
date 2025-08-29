@@ -19,9 +19,9 @@ Dabei ist $${ G_i }$$ die Gewichtung von $${ Z_i }$$.
 
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
-#### einfacher Fall
+#### einfacher Fälle
 
-Eine andere einfache Variante mit $${ G_i = i }$$ wird für [[CAS-Nummer]]n (für chemische Stoffe) verwendet.
+Eine andere einfache Variante mit $${ G_i = i }$$ wird für [[CAS-Nummer]]n (für chemische Stoffe) verwendet. Ähnlich ist die Berechnung der Prüfziffer für [[IMO-Schiffsnummer]]n mit $${ G_i = i + 1 }$$.
 
 #### trivialer Fall
 
