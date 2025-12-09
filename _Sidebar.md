@@ -18,5 +18,5 @@
 ## hybrides [[MOD 11,10]] System 
 <!--
 ## [[MOD 27,26]]
-## [[MOD 37,36]]
 -->
+## hybrides [[MOD 37,36]] System
