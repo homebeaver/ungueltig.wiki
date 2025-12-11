@@ -2,7 +2,7 @@
 
 Die Norm beinhaltet zwei- und dreistellige Alphacodes, sowie numerische Codes für Länder und Gebiete.
 
-- [Alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) mit Matrix
+- [Alpha-2 code matrix](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Decoding_table)
 - [Alpha-3 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
 - [Numeric code](https://en.wikipedia.org/wiki/ISO_3166-1_numeric)
 
