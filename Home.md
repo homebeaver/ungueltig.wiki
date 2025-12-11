@@ -14,6 +14,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [teppovuori.fi](https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm) - finnisch mit vielen Algorithmen
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
+## [[Ländercode]]s 
+## [[Sprachcode]]s
 
 # [[Codes mit Prüfziffern|Prüfziffern]]
 
