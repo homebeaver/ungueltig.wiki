@@ -6,10 +6,12 @@ Die Norm beinhaltet zwei- und dreistellige Alphacodes, sowie numerische Codes f�
 - [Alpha-3 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
 - [Numeric code](https://en.wikipedia.org/wiki/ISO_3166-1_numeric)
 
+### alpha-2
 `DE`, `CH` sind zweistellige normierte Ländercodes nach ISO 3166-1. Die zugehörigen alpha-3 und numerische Kodierungen sind `DEU`, `CHE`, 276 und 756.
 
+Welche alpha-2 codes sind gültig? Sind sie für ein Land eindeutig? Hat jedes Land einen alpha-2 code?
 
-sind uns geläufig DE, CH, usw. Welche ISO 3166-1 alpha-2 codes sind gültig? Sind sie eindeutig? Hat jedes Land einen alpha-2 code?
+### Verwendung
 
 -Duser.language=fr -Duser.country=FR
 
