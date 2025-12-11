@@ -1,7 +1,7 @@
 <!--- # Prüfziffern --->
 
 # Codes mit Prüfziffern
-
+Codes mit Prüfziffern werden auch [fehlererkennunende Codes](https://de.wikipedia.org/wiki/Code#Fehlererkennende_Codes) genannt.
 Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr gezielter Fälschungen geeignet.
 
 ## Bankleitzahlen und IBAN
