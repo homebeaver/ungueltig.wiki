@@ -17,6 +17,3 @@ Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit,
 - alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
 - mit alpha-2 beginnen [IBANs](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer)
 - als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen, Beispiel: -Duser.language=fr -Duser.country=FR
-
-To-Do:
-Für [Währungen](https://de.wikipedia.org/wiki/W%C3%A4hrung) gibt es die [ISO-4217](https://de.wikipedia.org/wiki/ISO_4217)-Codes als Abkürzungen.
