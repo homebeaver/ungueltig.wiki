@@ -1,0 +1,1 @@
+Für [Währungen](https://de.wikipedia.org/wiki/W%C3%A4hrung) gibt es die [ISO-4217](https://de.wikipedia.org/wiki/ISO_4217)-Codes als Abkürzungen.
