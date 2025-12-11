@@ -16,6 +16,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 ## [[Ländercode]]s 
 ## [[Sprachcode]]s
+## [[Währungen]]
 
 # [[Codes mit Prüfziffern|Prüfziffern]]
 
