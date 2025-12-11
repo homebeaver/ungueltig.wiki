@@ -15,7 +15,7 @@ Die Norm beinhaltet zwei- und dreistellige Alphacodes, sowie numerische Codes f�
 
 Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit, wie `DD` für die DDR. In einigen Ländern werden mehrere Codes benutzt, siehe [Großbritannien](https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich), wo es neben `GB` und `UK` auch noch `GG`, `JE`, `IM` und `XI` gibt. Andererseits gibt es Länder ohne gültigen ISO-Code, zum Beispiel das Kosovo - man benutzt übergangsweise [XK](https://en.wikipedia.org/wiki/XK_%28user_assigned_code%29).
 
-`EU` und `EZ` sind alpha-2 codes für das Gebiet der [Europäischen Union](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union)
+`EU` und `EZ` sind alpha-2 codes für das Gebiet der [Europäischen Union](https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union) bzw. der [Eurozone](https://de.wikipedia.org/wiki/Eurozone).
 
 ### Verwendung
 - alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
