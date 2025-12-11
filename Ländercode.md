@@ -9,9 +9,13 @@ Die Norm beinhaltet zwei- und dreistellige Alphacodes, sowie numerische Codes f�
 ### alpha-2
 `DE`, `CH` sind zweistellige normierte Ländercodes nach ISO 3166-1. Die zugehörigen alpha-3 und numerische Kodierungen sind `DEU`, `CHE`, 276 und 756.
 
-Welche alpha-2 codes sind gültig? Sind sie für ein Land eindeutig? Hat jedes Land einen alpha-2 code?
+- Welche alpha-2 codes sind gültig? 
+- Sind sie für ein Land eindeutig? 
+- Hat jedes Land einen alpha-2 code?
 
 Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit, wie `DD` für die DDR. In einigen Ländern werden mehrere Codes benutzt, siehe [Großbritannien](https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich), wo es neben `GB` und `UK` auch noch `GG`, `JE`, `IM` und `XI` gibt. Andererseits gibt es Länder ohne gültigen ISO-Code, zum Beispiel das Kosovo - man benutzt übergangsweise [XK](https://en.wikipedia.org/wiki/XK_%28user_assigned_code%29).
+
+`EU` und `EZ` sind alpha-2 codes für das Gebiet der
 
 ### Verwendung
 - alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
