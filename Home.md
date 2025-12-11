@@ -3,7 +3,7 @@ Welcome to the ungueltig wiki!
 Es geht um Kodierungen, Validierung, Prüfziffern usw.
 
 Zunehmend werden wir mit Codes konfrontiert. Ausweis-, Steuer- Kreditkartennummern, IBAN. Welche sind gültig? Was bedeuten einige Codierungen?
-Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre verschwand die 4-stellige Postleitzahl. Sie wurde durch eine 5-stellige ersetzt. Ländercodes sind uns geläufig DE, CH, usw. Welche ISO 3166-1 alpha-2 codes sind gültig? Sind sie eindeutig? Hat jedes Land einen alpha-2 code?
+Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre verschwand die 4-stellige Postleitzahl. Sie wurde durch eine 5-stellige ersetzt. [[Ländercodes]] sind uns geläufig DE, CH, usw. Welche ISO 3166-1 alpha-2 codes sind gültig? Sind sie eindeutig? Hat jedes Land einen alpha-2 code?
 
 - [wikipedia Identifikatoren](https://de.wikipedia.org/wiki/Identifikator#Beispiele)
 - [wikipedia ISO/IEC_7064 Norm](https://de.wikipedia.org/wiki/ISO/IEC_7064#Normierte_Systeme)
