@@ -11,9 +11,12 @@ Die Norm beinhaltet zwei- und dreistellige Alphacodes, sowie numerische Codes f�
 
 Welche alpha-2 codes sind gültig? Sind sie für ein Land eindeutig? Hat jedes Land einen alpha-2 code?
 
-### Verwendung
+Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit, wie `DD` für die DDR. Andererseits gibt es Länder ohne gültigen ISO-Code, zum Beispiel das Kosovo (man benutzt übergangsweise `XK`)
 
--Duser.language=fr -Duser.country=FR
+### Verwendung
+- alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
+- mit alpha-2 beginnen [IBANs](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer)
+- als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen, Beispiel: -Duser.language=fr -Duser.country=FR
 
 To-Do:
 Für [Währungen](https://de.wikipedia.org/wiki/W%C3%A4hrung) gibt es die [ISO-4217](https://de.wikipedia.org/wiki/ISO_4217)-Codes als Abkürzungen.
