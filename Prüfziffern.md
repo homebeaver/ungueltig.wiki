@@ -8,7 +8,7 @@ Alle Verfahren sind weder für die automatische Fehlerkorrektur noch zur Abwehr 
 
 Im Zahlungsverkehr ist eine Validierung unerlässlich. Mit der Globalisierung wurde die IBAN eingeführt, die inzwischen ein europäischer Exportschlager geworden ist. In fast 80 Ländern gibt es sie:
 
-- [[IBAN]]] [wikipedia.de](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer#Pr%C3%BCfsumme)
+- [[IBAN]] : [wikipedia.de](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer#Pr%C3%BCfsumme)
 
 ### Umsatzsteuer-Identifikationsnummer
 
