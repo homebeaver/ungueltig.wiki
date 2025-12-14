@@ -1,7 +1,7 @@
 # [[einfache Codes]]
 # [[Codes mit Prüfziffern|Prüfziffern]]
 ## Kreditkarten
-## IBAN
+## [[IBAN]]
 ## [[VAT-Identifikationsnummer|VATIN]]
 # Prüfzeichensysteme
 ## [[MOD 10]]
