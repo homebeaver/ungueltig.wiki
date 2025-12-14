@@ -38,7 +38,7 @@ Die [USt-IdNr](https://de.wikipedia.org/wiki/Umsatzsteuer-Identifikationsnummer)
 
 ## [[MOD 97-10]] Beispiele
 
-### IBAN
+### [[IBAN]]
 
 [Bankendaten](https://github.com/homebeaver/bankdata/blob/main/README-de.md)
 
