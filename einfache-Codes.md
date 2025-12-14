@@ -12,6 +12,10 @@ Siehe hierzu: [omg.org: Languages, Countries, and Codes (LCC)](https://www.omg.o
 
 Bei Sprachen wird es komplexer, es gibt [mehrere Normen](https://en.wikipedia.org/wiki/Language_code). Die ISO Norm 693 verwendet auch alpha-2 codes, aber kleingeschrieben. Beim Einrichten vom PC oder Telefon geben wir als Sprache *de_DE* ein. In Österreich *de_AT*, in der Schweiz *de_CH* oder *fr_CH* oder *it_CH*. Was ist eigentlich mit rhätoromanisch? *rm_CH*! Es gibt viel mehr Sprachen als Länder. Daher gibt es [ISO 693-2 und 693-3](https://de.wikipedia.org/wiki/ISO_639) als 3-stelligen Code. Mit der Eindeutigkeit wird es auch schwieriger, denn es gibt *ger* und *deu*, das je nach Kontext korrekt ist.
 
+## Währungen
+
+Für [Währungen](https://de.wikipedia.org/wiki/W%C3%A4hrung) gibt es die [ISO-4217](https://de.wikipedia.org/wiki/ISO_4217)-Codes als Abkürzungen. EUR und USD sind uns geläufig.
+
 ## Postleitzahlen und Telefonnummern
 
 Das Validieren von Postleitzahlen und Telefonnummern ist anspruchsvoll, weil es keine Prüfziffern gibt. Bei den deutschen PLZ gibt es die *Leitregion* und man kann grob auf den Ort schliessen. Durch die Mobiltelefone ist eine Lokalisierung anhand der Nummer nicht möglich.
