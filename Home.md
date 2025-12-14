@@ -39,7 +39,7 @@ In der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **h
 ### reines [[MOD 11-2]] System
 ### reines [[MOD 37-2]] System
 ### reines [[MOD 97-10]] System
-verwendet in [[Leitweg ID]], LEI und IBAN
+verwendet in [[Leitweg ID]], LEI und [[IBAN]]
 ### reines [[MOD 661-26]] System
 ### reines [[MOD 1271-36]] System
 
