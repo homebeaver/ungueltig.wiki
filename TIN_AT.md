@@ -32,5 +32,9 @@ Gebräuchlich sind die folgenden Schreibweisen:
 - `54-267/9451` : Finanzamt gültig
 - `35-353/5354` : gültig seit 2021 : 35 ist kein AT Finanzamt
 
+#### Prüfzeichensystem
+Das verwendete [[Luhn]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
