@@ -21,14 +21,16 @@ Gebräuchlich sind die folgenden Schreibweisen:
 - FANNNNNNP … bevorzugt für die elektronische Datenverarbeitung (Beispiel: 901234567)
 
 #### Beispiele
-- `02476291358` : TestID da führende 0, doppelte Ziffer : 2
-- `86095742719` : doppelte Ziffer : 7
-- `47036892816` : doppelte Ziffer : 8
-- `65929970489` : keine doppelte Ziffer, dreifache Ziffer : 9
-- `57549285017` : keine doppelte Ziffer, dreifache Ziffer : 5
-- `25768131411` : keine doppelte Ziffer, dreifache Ziffer : 1
 
-- `12720320213` : hat zwei Ziffer doppelt 0 und 1 (!) und wurde angeblich vergeben <!-- gschnaid -->
+- `98-123/4560` : leichte Lesbarkeit 
+- `98 123/4560` : leichte Lesbarkeit 
+- `98 1234560` : mäßige Lesbarkeit
+- `981234560` : bevorzugte Schreibweise für die elektronische Datenverarbeitung
+- `90-123/4567` : Finanzamt gültig 
+- `46-376/5321` : Finanzamt gültig 
+- `03-826/1574` : Finanzamt gültig
+- `54-267/9451` : Finanzamt gültig
+- `35-353/5354` : gültig seit 2021 : 35 ist kein AT Finanzamt
 
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
