@@ -4,7 +4,7 @@
 siehe https://de.wikipedia.org/wiki/Steuerliche_Identifikationsnummer
 
 #### Abkürzungen
-- IdNr
+- IdNr oder Steuer-IdNr
 
 #### Aufbau
 
