@@ -24,7 +24,7 @@ Bei den Österreichern bekommt man Infos über die Konstruktionsregeln der eigen
 Das verwendete MOD 10 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [[Quelle#at_bmf-2020]]
+- [[Quelle#at_bmf-2020|AT BMF 2020]]
 
 
 
