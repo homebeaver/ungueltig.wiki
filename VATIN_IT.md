@@ -42,5 +42,5 @@ elf, nur Ziffern xxxxxxxyyyp
 - [Luhn's Algorithm](https://en.wikipedia.org/wiki/Luhn_algorithm) nach [(en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number)
 
 #### Quellen
-- [[AT BMF 2020|Quelle#at_bmf-2020]](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZIT) 
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
 - http://www.icosaedro.it/cf-pi/ by Umberto Salsi
