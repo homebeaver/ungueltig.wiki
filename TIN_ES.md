@@ -16,6 +16,7 @@ weitgehend wie [[VATIN_ES]]
 - erste Stelle einer der Buchstaben `KLM` : für Personen unter 14 Jahren ohne DNI (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero) (==TIN), das Prüfzeichen wird per MOD 23 berechnet.
 
+NIF de Personas jurídicas y entidades en general
 
 #### Beispiele
 - HR `33392005961` : gültig NASTAVNI ZAVOD ZA JAVNO ZDRAVSTVO DR. ANDRIJA ŠTA, Zagreb
