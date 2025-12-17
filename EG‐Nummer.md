@@ -4,7 +4,7 @@
 Die [EG-Nummer (de.wikipedia)](https://de.wikipedia.org/wiki/EG-Nummer) ist eine Ordnungskategorie des Europäischen Chemikalienrechts.
 
 #### Beispiele
-- `200-001-8` : ([Formaldehyd](https://de.wikipedia.org/wiki/Formaldehyd))
+- `200-001-8` : steht für [Formaldehyd](https://de.wikipedia.org/wiki/Formaldehyd)
 
 #### Aufbau
 `NNN-NNN-R`
