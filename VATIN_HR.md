@@ -1,7 +1,7 @@
 <!--- ### VATIN_HR --->
 
 ### KROATIEN Porez na dodanu vrijednost hrvatskog identifikacijski broj 
-Identisch zu der nationalen Identifikationsnummer ([OIB](https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)) aka TIN) des Unternehmens 
+Identisch zu der nationalen Identifikationsnummer ([OIB](https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)) aka [[TIN|TIN_HR]]) des Unternehmens 
 
 #### Abkürzungen
 
