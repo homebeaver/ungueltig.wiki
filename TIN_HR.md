@@ -1,12 +1,12 @@
 <!--- ### TIN_HT --->
 
-### KROATIEN persönliche Steuer-Identifikationsnummer (OIB)
+### KROATIEN Osobni identifikacijski broj (OIB)
 siehe [[VATIN_HR]]
 
-https://de.wikipedia.org/wiki/Steuerliche_Identifikationsnummer
+https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)
 
 #### Abkürzungen
-- IdNr oder Steuer-IdNr
+- OIB 
 
 #### Aufbau
 
