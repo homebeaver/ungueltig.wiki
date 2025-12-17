@@ -49,6 +49,7 @@ verwendet in [[Leitweg ID]], LEI und [[IBAN]]
 - [[DEUTSCHLAND Umsatzsteuer-Identifikationsnummer|VATIN_DE]] ([[VATIN]])
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer (TIN)|TIN_DE]]
 - [[KROATIEN Porez na dodanu vrijednost hrvatskog identifikacijski broj|VATIN_HR]] ([[VATIN]])
+- [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
 
 ### hybrides [[MOD 27,26]] System
 ### hybrides [[MOD 37,36]] System
