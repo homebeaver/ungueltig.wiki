@@ -3,3 +3,4 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
+- [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
