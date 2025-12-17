@@ -28,8 +28,4 @@ Die letzten zwei Stellen werden für die [[LUHN]]-Validierung weggelassen.
 Das verwendete [[LUHN]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
-- Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZSE) 
-
-
-
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
