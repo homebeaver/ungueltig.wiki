@@ -15,7 +15,7 @@ weitgehend wie [[VATIN_ES]]
 - erste Stelle numerisch : Privatperson, die TIN ist mit der Personenkennzahl des Personalausweises DNI identisch, das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `KLM` : für Personen unter 14 Jahren ohne DNI (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero) (==TIN), das Prüfzeichen wird per MOD 23 berechnet.
-- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF de Personas jurídicas y entidades en generalA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:  $${\color{orange}A \color{grey}1234567 \color{blue}P}$$  (Firmensteuernummer)
+- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF de Personas jurídicas y entidades en general). Das Prüfzeichen wird per [[LUHN]] berechnet und kann ein Buchstabe sein:  $${\color{orange}A \color{grey}1234567 \color{blue}P}$$  (Firmensteuernummer)
 
 #### Beispiele
 
