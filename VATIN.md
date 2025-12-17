@@ -11,8 +11,7 @@ Für einige Länder werden bei gültigen Einträgen der Name und die Adresse des
 <!--- siehe FAQ Q17 --->
 
 Diese links liefern Informationen zur VATIN:
-- [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number) mit Hinweisen zur Algorithmen (auch nicht EU-Länder)
-- [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml) - mit Algorithmen 
+- [VATIN (en wikipedia)](https://en.wikipedia.org/wiki/VAT_identification_number) mit Hinweisen zur Algorithmen (auch nicht EU-Länder) 
 - http://sima.cat/nif.php - mit Algorithmen
 - [sap.com](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354676284.html)
 - [VIES-faq (ec.europa.eu)](https://ec.europa.eu/taxation_customs/vies/#/faq) [VIES-monitoring](https://ec.europa.eu/taxation_customs/vies/#/self-monitoring)
