@@ -11,5 +11,5 @@
 
 #### Prüfzeichensystem
 
-[[MOD 11]] mit Gewichen der Position von links nach rechts (1, 2, 3, 4. 5, 6).
+[[MOD 11]] mit Gewichen der Position von links nach rechts $${ G_i = (1, 2, 3, 4, 5, 6) }$$.
 
