@@ -6,7 +6,7 @@ siehe [[VATIN_HR]]
 https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)
 
 #### Abkürzungen
-- OIB 
+- OIB : Osobni identifikacijski broj 
 
 #### Aufbau
 
