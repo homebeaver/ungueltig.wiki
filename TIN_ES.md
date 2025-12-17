@@ -1,6 +1,6 @@
 <!--- ### TIN_ES --->
 
-### KROATIEN Osobni identifikacijski broj (OIB)
+### ??? KROATIEN Osobni identifikacijski broj (OIB)
 siehe [[VATIN_ES]]
 
 https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)
@@ -9,8 +9,11 @@ https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)
 - OIB : Osobni identifikacijski broj 
 
 #### Aufbau
+- neun Stellen, die erste oder die letzte Stelle kann ein Buchstabe sein und gibt einen Hinweis auf das Format.
 
-Die OIB ist eine elfstellige Ziffernfolge, die elfte Stelle ist eine Prüfziffer.
+- erste Stelle numerisch : Privatperson, die TIN ist mit der Personenkennzahl des Personalausweises DNI identisch, das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero) (==TIN), das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle einer der Buchstaben `KLM` : für Personen unter 14 Jahren ohne DNI (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 
 #### Beispiele
 - HR `33392005961` : gültig NASTAVNI ZAVOD ZA JAVNO ZDRAVSTVO DR. ANDRIJA ŠTA, Zagreb
