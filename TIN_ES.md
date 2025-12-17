@@ -15,19 +15,11 @@ weitgehend wie [[VATIN_ES]]
 - erste Stelle numerisch : Privatperson, die TIN ist mit der Personenkennzahl des Personalausweises DNI identisch, das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `KLM` : für Personen unter 14 Jahren ohne DNI (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero) (==TIN), das Prüfzeichen wird per MOD 23 berechnet.
-
-NIF de Personas jurídicas y entidades en general
+- bei anderen Buchstaben handelt sich um eine Firmensteuernummer (NIF de Personas jurídicas y entidades en generalA), das Prüfzeichen wird per LUHN berechnet und kann ein Buchstabe sein:  $${\color{orange}A \color{grey}1234567 \color{blue}P}$$  (Firmensteuernummer)
 
 #### Beispiele
-- HR `33392005961` : gültig NASTAVNI ZAVOD ZA JAVNO ZDRAVSTVO DR. ANDRIJA ŠTA, Zagreb
-- HR `00000000010` : valide, aber ungültig (theoretisches Minimum)
-- HR `99999999994` : valide, aber ungültig (theoretisches Maximum)
 
-#### Länge und Formate
--  elf, nur Ziffern
-
-#### Prüfzeichensystem
-Das verwendete [[MOD-11,10]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+siehe  [[VATIN_ES]]
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
