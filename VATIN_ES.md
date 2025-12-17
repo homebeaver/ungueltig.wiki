@@ -6,7 +6,7 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format.
 #### Abkürzungen
 - NIF-IVA
 - N.IVA
-- DNI : Documento nacional de identidad
+- DNI : Documento nacional de identidad (Personalausweis)
 - NIE : Número de Identificación de Extranjero (Ausländer-Identifikationsnummer)
 
 #### Freigabe 
