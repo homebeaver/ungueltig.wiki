@@ -3,7 +3,7 @@
 ## Kreditkarten
 ## [[IBAN]]
 ## [[VAT-Identifikationsnummer|VATIN]]
-## [[TIN Steuernummer|TIN]]
+## [[TIN SteuerIDnummer|TIN]]
 # Prüfzeichensysteme
 ## [[MOD 10]]
 ## [[MOD 11]]
