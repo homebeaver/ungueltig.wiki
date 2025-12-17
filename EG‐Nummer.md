@@ -8,3 +8,8 @@
 
 #### Aufbau
 `NNN-NNN-R`
+
+#### Prüfzeichensystem
+
+[[MOD 11]] mit Gewichen der Position von links nach rechts (1, 2, 3, 4. 5, 6).
+
