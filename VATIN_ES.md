@@ -58,8 +58,7 @@ Formato | Destinatario
 Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
-- Der Algorithmus auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZES) ohne Hinweis auf LUHN
+- [[AT BMF 2020|Quelle#at_bmf-2020]]  : Einer Veröffentlichung der Konstruktionsregeln der spanischen Umsatzsteuer-Identifikationsnummer wurde nicht zugestimmt. 
 - [Formatos válidos para el NIF juntadeandalucia.es](http://www.juntadeandalucia.es/servicios/madeja/contenido/recurso/677)
 
 
