@@ -30,7 +30,7 @@ Es gibt mehrere Formate. Die erste Stelle gibt einen Hinweis auf das Format.
 #### Länge und Formate
 - neun, die erste oder die letzte Stelle kann ein Buchstabe sein und gibt einen Hinweis auf das Format.
 
-- erste Stelle numerisch : Privatperson, die VATIN (==TIN) ist mit der Personenkennzahl des Personalausweises ([DNI](http://www.pruefziffernberechnung.de/D/DNI.shtml)) identisch, das Prüfzeichen wird per MOD 23 berechnet.
+- erste Stelle numerisch : Privatperson, die VATIN (==TIN) ist mit der Personenkennzahl des Personalausweises DNI identisch, das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `XYZ` : [NIE](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero) (==TIN), das Prüfzeichen wird per MOD 23 berechnet.
 - erste Stelle einer der Buchstaben `KLM` :  (==TIN) für Personen unter 14 Jahren ohne DNI (K), im Ausland lebende Spanier (L), Ausländer ohne NIE (M). Prüfzeichen wird ebenfalls per MOD 23 berechnet.
 
