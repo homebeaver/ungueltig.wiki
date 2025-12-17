@@ -1,12 +1,14 @@
 <!--- ### TIN_ES --->
 
-### ??? KROATIEN Osobni identifikacijski broj (OIB)
-siehe [[VATIN_ES]]
+### SPANIEN Número de identificación fiscal (NIF)
 
-https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)
+weitgehend wie [[VATIN_ES]]
+
+https://es.wikipedia.org/wiki/N%C3%BAmero_de_identificaci%C3%B3n_fiscal
 
 #### Abkürzungen
-- OIB : Osobni identifikacijski broj 
+- NIF : Número de identificación fiscal
+- DNI : 
 
 #### Aufbau
 - neun Stellen, die erste oder die letzte Stelle kann ein Buchstabe sein und gibt einen Hinweis auf das Format.
