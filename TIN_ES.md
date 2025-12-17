@@ -6,7 +6,7 @@ weitgehend wie [[VATIN_ES]]
 
 #### Abkürzungen
 - NIF : [Número de identificación fiscal](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identificaci%C3%B3n_fiscal)
-- DNI : Documento nacional de identidad (Personalausweis)
+- DNI : [Documento nacional de identidad (Personalausweis)](https://es.wikipedia.org/wiki/Documento_de_identidad#Espa%C3%B1a)
 - NIE : [Número de identidad de extranjero](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identidad_de_extranjero)
 
 #### Aufbau
