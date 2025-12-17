@@ -4,11 +4,9 @@
 
 weitgehend wie [[VATIN_ES]]
 
-https://es.wikipedia.org/wiki/N%C3%BAmero_de_identificaci%C3%B3n_fiscal
-
 #### Abkürzungen
-- NIF : Número de identificación fiscal
-- DNI : 
+- NIF : [Número de identificación fiscal](https://es.wikipedia.org/wiki/N%C3%BAmero_de_identificaci%C3%B3n_fiscal)
+- DNI : Documento nacional de identidad (Personalausweis)
 
 #### Aufbau
 - neun Stellen, die erste oder die letzte Stelle kann ein Buchstabe sein und gibt einen Hinweis auf das Format.
