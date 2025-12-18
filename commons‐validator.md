@@ -21,3 +21,5 @@ und Codes ohne Prüfziffern
 - IP Address
 - [Numeric Validators](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#numeric)
 - URL
+
+[[standard-validator]] erweitert commons-validator weitgehend.
