@@ -8,5 +8,5 @@ Das **LUHN** Prüfzeichensystem ist ein [[MOD 10]] System, siehe [de.wikipedia L
 - [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
-- Firmensteuernummer [[SPANIEN el número de identificación a efectos del Impuesto sobre el Valor Anadido (NIF-IVA)|VATIN_ES]] ([[VATIN]])
+- Firmensteuernummer in [[SPANIEN NIF-IVA|VATIN_ES]] und [[TIN|TIN_ES]] ([[VATIN]])
 
