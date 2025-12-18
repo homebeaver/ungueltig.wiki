@@ -11,5 +11,5 @@ Der standard-validator erweitert den commons-validator um die Implementierung de
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
 - [[IMO Schiffsnummer]]n
 - [[Leitweg-ID]] für elektronische Rechnungen 
-- die Rechtsträger-Kennung [LEI (Legal Entity Identifier)](https://de.wikipedia.org/wiki/Legal_Entity_Identifier), normiert in ISO-17442 ([[Auszug 3/6|image/ISO-17442-2019.pdf]])
+- die Rechtsträger-Kennung [LEI (Legal Entity Identifier)](https://de.wikipedia.org/wiki/Legal_Entity_Identifier),  ISO-17442
 - [RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649
