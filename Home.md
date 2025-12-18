@@ -9,8 +9,6 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [wikipedia ISO/IEC_7064 Norm](https://de.wikipedia.org/wiki/ISO/IEC_7064#Normierte_Systeme)
 - [wikipedia Luhn ISO/IEC 7812-1](https://de.wikipedia.org/wiki/Luhn-Algorithmus)
 <!-- [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/) - mit 56 Anwendungen -->
-- [apache commons-validator](http://commons.apache.org/proper/commons-validator/)
-
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 ## [[Ländercode]]s 
