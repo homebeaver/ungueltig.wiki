@@ -36,7 +36,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 
 ### [[MOD 11]]
 - [[EC index number|ECIndexNumber]] für Gefahrenstoffe 
-- [[EG-Nummer / EC number|EG-Nummer]]
+- [[EG-Nummer / EC number|EG-Nummer]] im Chemikalienrecht
 
 ### [[ISO/IEC_7064]] Norm
 In der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
