@@ -10,7 +10,3 @@ Der standard-validator erweitert den commons-validator um die Implementierung de
 - Steuernummern [[TIN]]s aus ...
 - chemische Nummern: [[CAS|CAS Nummer]],
 - IMO 
-
-
-
-[[standard-validator]] erweitert commons-validator weitgehend.
