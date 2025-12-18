@@ -11,8 +11,10 @@ Er validiert
 
 und Codes ohne Prüfziffern
 - Date-, Calendar- TimeValidator
-- url
+- Domain Name
+- Email 
+- IP Address
 - [Numeric Validators](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#numeric)
-...
+- URL
 
 TODO
