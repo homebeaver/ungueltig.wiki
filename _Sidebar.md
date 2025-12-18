@@ -1,6 +1,6 @@
 # [[einfache Codes]]
 # [[Codes mit Prüfziffern|Prüfziffern]]
-## Kreditkarten
+## [[Kreditkarten|CreditCard]]
 ## [[IBAN]]
 ## [[VAT-Identifikationsnummer|VATIN]]
 ## [[TIN SteuerIDnummer|TIN]]
