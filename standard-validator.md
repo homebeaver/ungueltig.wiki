@@ -9,4 +9,4 @@ Der standard-validator erweitert den commons-validator um die Implementierung de
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus ...
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
-- IMO 
+- [[IMO Schiffsnummer]]n
