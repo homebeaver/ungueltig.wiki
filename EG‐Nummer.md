@@ -1,6 +1,6 @@
 <!-- ### EG-Nummer -->
 
-### EG-Nummer / EC number == European Community number
+### EG-Nummer / EC number (European Community number)
 Die [EG-Nummer (de.wikipedia)](https://de.wikipedia.org/wiki/EG-Nummer) ist eine Ordnungskategorie des Europäischen Chemikalienrechts.
 
 #### Beispiele
