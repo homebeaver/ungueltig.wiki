@@ -3,7 +3,7 @@
 ### org.apache.commons-validator
 
 Den [apache commons-validator](http://commons.apache.org/proper/commons-validator/) gibt es seit 2003.
-Er validiert 
+Das Programmpaket berechnet und validiert 
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s
 - ISBNs
@@ -21,5 +21,3 @@ und Codes ohne Prüfziffern
 - IP Address
 - [Numeric Validators](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#numeric)
 - URL
-
-TODO
