@@ -7,12 +7,12 @@ Er validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s
 - ISBNs
-- Internationale Wertpapierkennnummer [ISIN](https://de.wikipedia.org/wiki/Internationale_Wertpapierkennnummer)
 - [EAN/UPC](https://de.wikipedia.org/wiki/Universal_Product_Code)
 - US-Bankleitzahlen [[ABA RTN]]
+- Internationale Wertpapierkennnummer [ISIN](https://de.wikipedia.org/wiki/Internationale_Wertpapierkennnummer)
 - US-Wertpapier Nummer ([CUSIP](https://de.wikipedia.org/wiki/Committee_on_Uniform_Security_Identification_Procedures))
 - GB-Wertpapier Nummer [SEDOL](https://de.wikipedia.org/wiki/Stock_Exchange_Daily_Official_List)
-- ...
+- Verhoeff Prüfziffer 
 
 und Codes ohne Prüfziffern
 - [Date-, TimeValidator](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#date)
