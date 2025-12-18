@@ -4,9 +4,9 @@
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig. Seit Jahren wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde abgelehnt weil man Wartungsaufwand vermeiden will.
 
-
 Der standard-validator erweitert den commons-validator um die Implementierung der [[ISO IEC_7064]]-Norm. Das Programmpaket berechnet und validiert 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus ...
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
 - [[IMO Schiffsnummer]]n
+- [[Leitweg-ID]] für elektronische Rechnungen 
