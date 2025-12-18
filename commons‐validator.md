@@ -11,6 +11,8 @@ Er validiert
 
 und Codes ohne Prüfziffern
 - Date-, Calendar- TimeValidator
+- url
+-
 ...
 
 TODO
