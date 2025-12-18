@@ -3,8 +3,11 @@
 ### standard-validator
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig. Seit Jahren wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde abgelehnt weil man Wartungsaufwand vermeiden will.
-Der **standard-validator** erweitert den commons-validator um
+
+Der `standard-validator` erweitert den commons-validator um
 - 
+
+
 Das Programmpaket berechnet und validiert 
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s
