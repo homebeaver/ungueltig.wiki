@@ -1,3 +1,3 @@
 siehe https://en.m.wikipedia.org/wiki/ABA_routing_transit_number ist die US-Bankleitzahl
 
-- ABANumberCheckDigit for ABA Number (or Routing Transit Number (RTN)) check digit calculation in [[]]
+- ABANumberCheckDigit for ABA Number (or Routing Transit Number (RTN)) check digit calculation in [[commons‐validator]]
