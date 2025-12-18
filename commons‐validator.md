@@ -8,6 +8,7 @@ Er validiert
 - [[IBAN]]s
 - ISBNs
 - [[ABA RTN]]
+- US-Wertpapier Nummer ([CUSIP](https://de.wikipedia.org/wiki/Committee_on_Uniform_Security_Identification_Procedures))
 - ...
 
 und Codes ohne Prüfziffern
