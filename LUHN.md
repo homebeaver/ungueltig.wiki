@@ -5,6 +5,7 @@ Das **LUHN** Prüfzeichensystem ist ein [[MOD 10]] System, siehe [de.wikipedia L
 
 #### ISO/IEC 7812-1 Annex B
 Die ISO-Normen sind nur kostenpfichtig zu bekommen. Man kann manchmal Teile davon frei einsehen.
+[[image/LUHN.png]]
 
  Der LUHN-Algorithmus wird verwendet in
 - Kreditkarten-Nummer ([PAN](https://de.wikipedia.org/wiki/Primary_Account_Number))
