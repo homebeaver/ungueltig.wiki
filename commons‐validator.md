@@ -7,7 +7,9 @@ Er validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s
 - ISBNs
+- ...
 
+und Codes ohne Prüfziffern
 ...
 
 TODO
