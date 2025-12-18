@@ -7,7 +7,7 @@ Er validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s
 - ISBNs
-- ISINs
+- Internationale Wertpapierkennnummer [ISIN](https://de.wikipedia.org/wiki/Internationale_Wertpapierkennnummer)
 - [EAN/UPC](https://de.wikipedia.org/wiki/Universal_Product_Code)
 - US-Bankleitzahlen [[ABA RTN]]
 - US-Wertpapier Nummer ([CUSIP](https://de.wikipedia.org/wiki/Committee_on_Uniform_Security_Identification_Procedures))
