@@ -7,6 +7,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 Der standard-validator erweitert den commons-validator um die Implementierung der [[ISO IEC_7064]]-Norm. Das Programmpaket berechnet und validiert 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus ...
+- französische [[SIREN und SIRET|SIRENE]] Codes
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
 - [[IMO Schiffsnummer]]n
 - [[Leitweg-ID]] für elektronische Rechnungen 
