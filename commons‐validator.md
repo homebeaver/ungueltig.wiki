@@ -12,7 +12,7 @@ Er validiert
 und Codes ohne Prüfziffern
 - Date-, Calendar- TimeValidator
 - url
--
+- [Numeric Validators](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#numeric)
 ...
 
 TODO
