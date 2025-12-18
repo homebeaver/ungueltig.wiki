@@ -4,7 +4,7 @@
 
 Den apache commons-validator gibt es seit 2003.
 Er validiert 
-- Kreditkarten Nummern
+- [[Kreditkarten|CreditCard]] Nummern
 - IBAN
 
 ...
