@@ -4,7 +4,7 @@
 
 Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den Apache validator und implementiert alle Algorithmen der [[ISO IEC_7064]] und der [[LUHN]]-Norm.
 
-Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig. Seit Jahren wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde abgelehnt weil man Wartungsaufwand vermeiden will.
+Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es kommen keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde abgelehnt weil man Wartungsaufwand vermeiden will.
 
 Das jar- Artefakt berechnet und validiert außerdem 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
