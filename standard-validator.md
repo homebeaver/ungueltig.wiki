@@ -7,7 +7,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den Apache validator und implementiert alle Algorithmen der [[ISO IEC_7064]]-Norm. Das jar- Artefakt berechnet und validiert außerdem 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
-- französische [[SIREN und SIRET|SIRENE]] Codes
+- französische [[SIREN und SIRET|SIRENE]] Codes (Handelsregisternummer)
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
 - [[IMO Schiffsnummer]]n
 - [[Leitweg-ID]] für elektronische Rechnungen 
