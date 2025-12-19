@@ -6,7 +6,9 @@ Der Projekt [standard-validator](https://github.com/homebeaver/standard-validato
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es kommen keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde nach einem Jahr Wartezeit abgelehnt weil man Wartungsaufwand vermeiden will.
 
-Das standard-validator jar- Artefakt berechnet und validiert zusätzlich 
+Das standard-validator jar- Artefakt berechnet und validiert
+- [[Kreditkarten|CreditCard]] Nummern
+- [[IBAN]]s und
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
 - französische Handelsregister [[SIREN und SIRET|SIRENE]] Nummern
