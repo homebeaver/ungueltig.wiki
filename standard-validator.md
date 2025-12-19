@@ -9,7 +9,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 Das standard-validator jar- Artefakt berechnet und validiert zusätzlich 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
-- französische [[SIREN und SIRET|SIRENE]] Codes (Handelsregisternummer)
+- französische Handelsregister [[SIREN und SIRET|SIRENE]] Nummern
 - chemische Nummern: [[CAS|CAS Nummer]], [[EC index number|ECIndexNumber]] für Gefahrenstoffe und [[EG‐Nummer]] im Chemikalienrecht
 - [[IMO Schiffsnummer]]n
 - [[Leitweg-ID]] für elektronische Rechnungen 
