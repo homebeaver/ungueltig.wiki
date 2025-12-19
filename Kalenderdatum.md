@@ -17,7 +17,7 @@ Linux | 01.01.1970 00:00:00
 MacOS | 01.01.1904 00:00:00
 UNIX  | 01.01.1970 00:00:00
 
-Besonders offensichtlich wird die Funktion des Wochentages als Prüfziffer bei Verwendung des immerwährenden Kalenders [1. , basierend auf einer Idee von Bob McClenon. [[2](https://web.archive.org/web/20250116083322/http://pruefziffernberechnung.de/K/Kalenderdatum.shtml#RWC)] Das Jahr mit 364 Tagen, eingeteilt in 52 Wochen zu je sieben Tagen. Alle paar Jahre wird ein Kurzmonat mit sieben Tagen eingschoben um den Kalender wieder mit den astronomischen Gegebenheiten in Einklang zu bringen. Der Vorteil besteht darin, daß gleiche Daten immer auf den gleichen Wochentag fallen. Erkauft wird dies durch eine etwas höhere Ungenauigkeit in Bezug zum astronomischen Jahr, was aber für den Normalverbraucher und die Wirtschaft ohne Belang ist.
+Besonders offensichtlich wird die Funktion des Wochentages als Prüfziffer bei Verwendung des immerwährenden Kalenders [1.) , basierend auf einer Idee von Bob McClenon. [2.) Das Jahr mit 364 Tagen, eingeteilt in 52 Wochen zu je sieben Tagen. Alle paar Jahre wird ein Kurzmonat mit sieben Tagen eingschoben um den Kalender wieder mit den astronomischen Gegebenheiten in Einklang zu bringen. Der Vorteil besteht darin, daß gleiche Daten immer auf den gleichen Wochentag fallen. Erkauft wird dies durch eine etwas höhere Ungenauigkeit in Bezug zum astronomischen Jahr, was aber für den Normalverbraucher und die Wirtschaft ohne Belang ist.
 
 #### Referenzen
 1. http://www.ct-calendar.org/de/index.php
