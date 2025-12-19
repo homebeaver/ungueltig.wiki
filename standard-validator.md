@@ -8,7 +8,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 
 Das standard-validator jar- Artefakt berechnet und validiert
 - [[Kreditkarten|CreditCard]] Nummern
-- [[IBAN]]s und
+- [[IBAN]]s und US-Bankleitzahlen [[ABA RTN]]
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
 - französische Handelsregister [[SIREN und SIRET|SIRENE]] Nummern
