@@ -18,6 +18,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 # [[Codes mit Prüfziffern|Prüfziffern]]
 
 ## Prüfsummen und Prüfziffer
+### [[Kalenderdatum]]
 
 ## Prüfzeichensysteme
 ### [[MOD 10]]
