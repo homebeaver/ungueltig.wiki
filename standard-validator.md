@@ -4,7 +4,7 @@
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig. Seit Jahren wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde abgelehnt weil man Wartungsaufwand vermeiden will.
 
-Der standard-validator erweitert den commons-validator um die Implementierung der [[ISO IEC_7064]]-Norm. Das Programmpaket berechnet und validiert 
+Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den commons-validator um die Implementierung der [[ISO IEC_7064]]-Norm. Das Programmpaket berechnet und validiert 
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
 - französische [[SIREN und SIRET|SIRENE]] Codes
