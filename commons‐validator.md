@@ -9,8 +9,8 @@ Das Programmpaket berechnet und validiert
 - ISBNs und ISSNs
 - [EAN/UPC](https://de.wikipedia.org/wiki/Universal_Product_Code)
 - US-Bankleitzahlen [[ABA RTN]]
-- Wertpapierkennnummern [ISIN](https://de.wikipedia.org/wiki/Internationale_Wertpapierkennnummer) ([US-CUSIP](https://de.wikipedia.org/wiki/Committee_on_Uniform_Security_Identification_Procedures)) und [GB-SEDOL](https://de.wikipedia.org/wiki/Stock_Exchange_Daily_Official_List))
-- Verhoeff Prüfziffer 
+- Wertpapierkennnummern [ISIN](https://de.wikipedia.org/wiki/Internationale_Wertpapierkennnummer) ([US-CUSIP](https://de.wikipedia.org/wiki/Committee_on_Uniform_Security_Identification_Procedures) und [GB-SEDOL](https://de.wikipedia.org/wiki/Stock_Exchange_Daily_Official_List))
+- berechnet die [Verhoeff](https://en.wikipedia.org/wiki/Verhoeff_algorithm) Prüfziffer 
 
 und validiert Codes ohne Prüfziffern
 - [Date-, TimeValidator](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#date)
