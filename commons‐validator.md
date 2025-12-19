@@ -14,7 +14,7 @@ Das Programmpaket berechnet und validiert
 - GB-Wertpapier Nummer [SEDOL](https://de.wikipedia.org/wiki/Stock_Exchange_Daily_Official_List)
 - Verhoeff Prüfziffer 
 
-und Codes ohne Prüfziffern
+und validiert Codes ohne Prüfziffern
 - [Date-, TimeValidator](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/package-summary.html#date)
 - Domain Name
 - Email 
