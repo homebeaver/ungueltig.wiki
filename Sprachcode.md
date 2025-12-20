@@ -6,3 +6,4 @@ Es gibt
 
 ### Verwendung
 - als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen zusammen mit [[Ländercode]], Beispiel: de_DE, de_CH
+- für die griechische [[Umsatzsteuer|VATIN_EL]] wird als Prefix nicht der Ländercode GR, sondern der Sprachcode bunutzt
