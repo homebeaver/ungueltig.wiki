@@ -2,7 +2,7 @@
 
 ### standard-validator
 
-Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den apache validator und implementiert alle Algorithmen der [[ISO IEC_7064]] und der [[LUHN]]-Norm.
+Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den apache validator und implementiert alle Algorithmen der [[ISO IEC_7064]] und die [[LUHN]]-Norm.
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es kommen keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu europäischen Steuernummern wurde nach einem Jahr Wartezeit abgelehnt weil man Wartungsaufwand vermeiden will.
 
