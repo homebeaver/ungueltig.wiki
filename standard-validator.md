@@ -4,7 +4,7 @@
 
 Der Projekt [standard-validator](https://github.com/homebeaver/standard-validator?tab=readme-ov-file) erweitert den apache validator und implementiert alle Algorithmen der [[ISO IEC_7064]] und die [[LUHN]]-Norm.
 
-Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu Leitweg-ID,französischen Handelsregisternummern und europäischen Steuernummern wurde nach langer Wartezeit abgelehnt weil man Wartungsaufwand vermeiden will.
+Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu Leitweg-ID, französischen Handelsregister- und europäischen Steuernummern wurde nach langer Wartezeit abgelehnt weil man Wartungsaufwand vermeiden will.
 
 Das standard-validator jar- Artefakt berechnet und validiert
 - [[Kreditkarten|CreditCard]] Nummern
