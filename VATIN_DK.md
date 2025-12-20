@@ -23,7 +23,7 @@ acht, nur Ziffern, keine Prüfziffer
 Das verwendete [[MOD 11 Verfahren|MOD 11#27654321]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Eine gültige Prüfziffer ist immer 0 und wird weggelassen.
 
 #### Quellen
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) enthält Infos auch für andere Länder
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
 - [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDK) 
 - erhvervsstyrelsen.dk in [web.archive.org](https://web.archive.org/web/20120916010325/http://www.erhvervsstyrelsen.dk/hvad_er_cvr)
 
