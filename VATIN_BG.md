@@ -75,7 +75,7 @@ Dort kommt noch eine weitere Prüfziffer hinzu `a13`, die sich aus `a9` und der 
 Die verwendeten [[MOD 11|MOD 11#Varianten]]- und MOD 10 Verfahren sind **keine** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : Einer Veröffentlichung der Konstruktionsregeln der Umsatzsteuer Identifikationsnummern wurde nicht zugestimmt. 
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
 - [en.wikipedia](https://en.wikipedia.org/wiki/Unique_citizenship_number): unified civil number
 - [sap.com/crm](https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675948.html)
 - [koblas/stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/bg/vat.ts)
