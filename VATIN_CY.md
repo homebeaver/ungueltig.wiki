@@ -32,4 +32,4 @@ C{0-25} → C{A-Z}
 </code>
 
 #### Quellen
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) Einer Veröffentlichung der Konstruktionsregeln der zypriotischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt.
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
