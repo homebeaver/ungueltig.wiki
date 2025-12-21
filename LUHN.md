@@ -1,7 +1,7 @@
 <!--- ### LUHN --->
 
 ### LUHN Prüfzeichensystem
-Das **LUHN** Prüfzeichensystem ist ein [[MOD 10]] System, siehe [de.wikipedia Luhn-Algorithmus](https://de.wikipedia.org/wiki/Luhn-Algorithmus). Der Luhn-Algorithmus selber ist kein genormter Standard, er hat sich jedoch als de-facto-Standard in vielen Bereichen etabliert. Er wird häufig in Verbindung mit Normen wie [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) (Identifikationskarten) als Best Practice empfohlen, weil er im Anhang dieser Norm beschrieben wird.
+Das **LUHN** Prüfzeichensystem ist ein [[MOD 10]] System, siehe [de.wikipedia Luhn-Algorithmus](https://de.wikipedia.org/wiki/Luhn-Algorithmus). Der Luhn-Algorithmus selber ist kein genormter Standard, er hat sich jedoch als de-facto-Standard in vielen Bereichen etabliert. Er wird häufig in Verbindung mit Normen wie [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) (Identifikationskarten) als Best Practice empfohlen, weil er im Anhang dieser Norm als "Double-Add-Double"-Methode beschrieben wird.
 
 #### ISO/IEC 7812-1 Annex B
 Die ISO-Normen sind nur kostenpfichtig zu bekommen. Man kann manchmal Teile davon frei einsehen. Hier der entsprechende Ausschnitt:
