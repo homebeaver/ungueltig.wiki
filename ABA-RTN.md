@@ -2,4 +2,4 @@ siehe https://en.m.wikipedia.org/wiki/ABA_routing_transit_number ist die US-Bank
 
 - ABANumberCheckDigit for ABA Number (or Routing Transit Number (RTN)) check digit calculation in [[commons‐validator]]
 
--[[MOD-10#371]] Verfahren 
+- [[MOD-10#371]] Verfahren 
