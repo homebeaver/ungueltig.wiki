@@ -11,7 +11,8 @@
 
 Die Kreditorreferenz ist bis zu 25-stellige Zeichenfolge, die mit `RF` und zwei Prüfziffern beginnt. 
 
-Damit ist der Aufbau identisch zur IBAN, allerdings gibt es keine Land mit 
+Damit ist der Aufbau identisch zur IBAN, allerdings gibt es keine Land mit [[L%C3%A4ndercode#alpha-2]] RF.
+
 Creditor Reference looks like IBAN for RF, which is not a country code
 https://github.com/homebeaver/ungueltig/issues/3
 Gebräuchlich sind die folgenden Schreibweisen:
