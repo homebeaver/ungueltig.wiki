@@ -1,0 +1,1 @@
+- [[Kreditorreferenz]] [RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649
