@@ -9,9 +9,9 @@
 
 #### Aufbau
 
-Die Kreditorreferenz ist bis zu 25-stellige Zeichenfolge, die mit `RF` und zwei Prüfziffern beginnt. 
+Die Kreditorreferenz ist eine bis zu 25-stellige Zeichenfolge, die mit `RF` und zwei Prüfziffern beginnt. 
 
-Damit ist der Aufbau identisch zur IBAN, allerdings gibt es keine Land mit [[alpha-2 Code RF|Ländercode#alpha-2]]. Der zweite Unterschied sind die explizit erlaubten Kleinbuchstaben, die aber keinen Bedeutungsunterschied ausmachen.
+Damit ist der Aufbau und die Berechnung der Prüfziffern identisch zur [[IBAN]], allerdings gibt es keine Land mit [[alpha-2 Code RF|Ländercode#alpha-2]]. Der zweite Unterschied sind die explizit erlaubten Kleinbuchstaben, die aber keinen Bedeutungsunterschied ausmachen.
 
 #### Beispiele
 - `RF45abc` : 
@@ -23,7 +23,7 @@ ist gleichbedeutend mit
 
 
 #### Prüfzeichensystem
-Das verwendete [[Luhn]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD 97-10]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://cdn.standards.iteh.ai/samples/50649/a769e57fc5a34724bac3a5d18a2b8407/ISO-11649-2009.pdf
