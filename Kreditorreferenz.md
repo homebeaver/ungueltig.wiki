@@ -9,26 +9,20 @@
 
 #### Aufbau
 
-Die Kreditorreferenz ist bis zu 25-stellige Zeichenfolge, die mit RF und zwei Prüfziffern beginnt. 
+Die Kreditorreferenz ist bis zu 25-stellige Zeichenfolge, die mit `RF` und zwei Prüfziffern beginnt. 
 
+Damit ist der Aufbau identisch zur IBAN, allerdings gibt es keine Land mit 
+Creditor Reference looks like IBAN for RF, which is not a country code
+https://github.com/homebeaver/ungueltig/issues/3
 Gebräuchlich sind die folgenden Schreibweisen:
-
-- FA-NNN/NNNP … leichte Lesbarkeit (Beispiel: 90-123/4567)
-- FA NNN/NNNP … leichte Lesbarkeit (Beispiel: 90 123/4567)
-- FA NNNNNNP … mäßige Lesbarkeit (Beispiel: 90 1234567)
-- FANNNNNNP … bevorzugt für die elektronische Datenverarbeitung (Beispiel: 901234567)
-
 #### Beispiele
+- `RF45abc` : 
+ist gleichbedeutend mit
+- `RF45ABC`
+- `RF18539007547034` : ist gleichbedeutend mit
+- `RF18000000000539007547034` : maximale Länge 
+- `RF18 5390 0754 7034` : bessere Lesbarkeit (nicht normiert)
 
-- `98-123/4560` : leichte Lesbarkeit 
-- `98 123/4560` : leichte Lesbarkeit 
-- `98 1234560` : mäßige Lesbarkeit
-- `981234560` : bevorzugte Schreibweise für die elektronische Datenverarbeitung
-- `90-123/4567` : Finanzamt gültig 
-- `46-376/5321` : Finanzamt gültig 
-- `03-826/1574` : Finanzamt gültig
-- `54-267/9451` : Finanzamt gültig
-- `35-353/5354` : gültig seit 2021 : 35 ist kein AT Finanzamt
 
 #### Prüfzeichensystem
 Das verwendete [[Luhn]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
