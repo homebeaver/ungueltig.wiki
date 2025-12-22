@@ -19,7 +19,7 @@ ist gleichbedeutend mit
 - `RF45ABC`
 - `RF18539007547034` : ist gleichbedeutend mit
 - `RF18000000000539007547034` : maximale Länge 
-- `RF18 5390 0754 7034` : bessere Lesbarkeit (nicht normiert)
+- `RF18 5390 0754 7034` : bessere Lesbarkeit, im Anhang A der Norm
 
 
 #### Prüfzeichensystem
