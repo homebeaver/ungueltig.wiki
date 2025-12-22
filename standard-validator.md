@@ -9,6 +9,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 Das standard-validator jar- Artefakt berechnet und validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s und US-Bankleitzahlen [[ABA RTN]]
+- [[Kreditorreferenz]] ([RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649)
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
 - Steuernummern [[TIN]]s aus AT, DE, HR, ES, ...
 - französische Handelsregister [[SIREN und SIRET|SIRENE]] Nummern
@@ -16,4 +17,3 @@ Das standard-validator jar- Artefakt berechnet und validiert
 - [[IMO Schiffsnummer]]n
 - [[Leitweg-ID]] für elektronische Rechnungen 
 - Rechtsträger-Kennung [LEI (Legal Entity Identifier)](https://de.wikipedia.org/wiki/Legal_Entity_Identifier),  ISO-17442
-- [[Kreditorreferenz]] ([RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649)
