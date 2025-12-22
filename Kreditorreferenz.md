@@ -11,7 +11,7 @@
 
 Die Kreditorreferenz ist eine bis zu 25-stellige Zeichenfolge, die mit `RF` und zwei Prüfziffern beginnt. 
 
-Damit ist der Aufbau und die Berechnung der Prüfziffern identisch zur [[IBAN]], allerdings gibt es keine Land mit [[alpha-2 Code RF|Ländercode#alpha-2]]. Der zweite Unterschied sind die explizit erlaubten Kleinbuchstaben, die aber keinen Bedeutungsunterschied ausmachen.
+Damit ist der Aufbau und die Berechnung der Prüfziffern identisch zur [[IBAN]], allerdings gibt es keine Land mit [[alpha-2 Code|Ländercode#alpha-2]] `RF`. Der zweite Unterschied sind die explizit erlaubten Kleinbuchstaben, die aber keinen Bedeutungsunterschied ausmachen.
 
 #### Beispiele
 - `RF45abc` : 
