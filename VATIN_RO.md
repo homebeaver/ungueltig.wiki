@@ -31,7 +31,7 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 - maximal zehn, nur Ziffern. Ziffernfolge nicht mit `0` beginnend, evtl führende Nullen muß man weglassen. 
 
 #### Prüfzeichensystem
-Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD 11|MOD-11#75321]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]] : einer Veröffentlichung der Konstruktionsregeln der rumänischen VATIN wurde nicht zugestimmt. 
