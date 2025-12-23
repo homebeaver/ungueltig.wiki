@@ -35,7 +35,7 @@ Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](htt
 
 #### Quellen
 - https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675257.html
-- [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/jcr:9f9f8d5f-5496-4886-aa4f-81a4e39ba83e/BMF_UID_Konstruktionsregeln.pdf) : einer Veröffentlichung der Konstruktionsregeln der rumänischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt. 
+- [[AT BMF 2020|Quelle#at_bmf-2020]] : einer Veröffentlichung der Konstruktionsregeln der rumänischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt. 
 
 
 
