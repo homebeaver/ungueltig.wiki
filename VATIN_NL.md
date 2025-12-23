@@ -43,7 +43,7 @@ Ab 01.01.2020 gibt es zwei Validierungsverfahren
 
 #### Quellen
 
-- [BMF_UID_Konstruktionsregeln-Nov-2020.pdf bmf.gv.at](https://www.bmf.gv.at/dam/bmfgvat/finanzonline/fuer-softwarehersteller/sonstige-erklaerungen/Zusammenfassende-Meldung/BMF_UID_Konstruktionsregeln_Stand_November-2020.pdf) enthält Infos auch für andere Länder
-- Mit Beispiel auf [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZBE)
+- [[AT BMF 2020|Quelle#at_bmf-2020]]
+- [[pruefziffernberechnung.de|Quelle#pruefziffernberechnung]]
 - [Steuerbehörde belastingdienst.nl](https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/btw-identficatie-omzetbelastingnummer)
 
