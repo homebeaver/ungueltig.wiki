@@ -26,4 +26,4 @@ ist gleichbedeutend mit
 Das verwendete [[MOD 97-10]] Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://cdn.standards.iteh.ai/samples/50649/a769e57fc5a34724bac3a5d18a2b8407/ISO-11649-2009.pdf
+- [[ISO-11649|Quelle#ISO-11649]]
