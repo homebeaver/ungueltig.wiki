@@ -34,9 +34,8 @@ Adresse | ORŞ. CÂMPENI 515500 STR. TURZII Nr. FN
 Das verwendete MOD 11 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
+- [[AT BMF 2020|Quelle#at_bmf-2020]] : einer Veröffentlichung der Konstruktionsregeln der rumänischen VATIN wurde nicht zugestimmt. 
 - https://help.sap.com/docs/SUPPORT_CONTENT/crm/3354675257.html
-- [[AT BMF 2020|Quelle#at_bmf-2020]] : einer Veröffentlichung der Konstruktionsregeln der rumänischen UmsatzsteuerIdentifikationsnummern wurde nicht zugestimmt. 
-
 
 
 
