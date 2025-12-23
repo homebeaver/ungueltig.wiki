@@ -43,11 +43,11 @@ Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|V
 
 #### 657234567
 
-Dieses Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
+Diese Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
 
 #### 75321
 
-Dieses Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
+Diese Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
 
 #### Varianten 
 
