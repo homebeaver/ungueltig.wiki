@@ -14,20 +14,12 @@ Major Industry Identifier (**MII**)
 Die allererste Ziffer der Karte verrät sofort, aus welcher Branche der Herausgeber stammt. 
 - `2`	Luftfahrt oder andere künftige Branchen
 - `3`	Reise und Unterhaltung (z. B. American Express, Diners Club)
-- `4`	Bankwesen und Finanzwesen (Visa)
+- `4`	Bankwesen und Finanzwesen (**Visa**)
 - `5`	Bankwesen und Finanzwesen (Mastercard)
 
 Obwohl die IIN technisch jetzt 8 Stellen umfasst, lassen sich viele Karten weiterhin an den ersten Ziffern erkennen:
 
-**Visa**: Beginnt immer mit einer 4.
-
-**Mastercard**: Beginnt mit den Zahlenbereichen 51 bis 55 oder 2221 bis 2720.
-
-**American Express**: Beginnt mit 34 oder 37.
-
-**Diners Club**: Beginnt oft mit 36 oder 38.
-
-
-
-
-TODO
+- **Visa**: Beginnt immer mit einer `4`.
+- **Mastercard**: Beginnt mit den Zahlenbereichen `51` bis `55` oder `2221` bis `2720`.
+- **American Express**: Beginnt mit `34` oder `37`.
+- **Diners Club**: Beginnt oft mit `36` oder `38`.
