@@ -21,3 +21,8 @@ Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit,
 - alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
 - mit alpha-2 beginnen [IBANs](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer)
 - als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen, Beispiel: -Duser.language=fr -Duser.country=FR
+
+### Numeric code
+Die numerische Kodierungen für `DE`, `CH` sind 276 und 756.
+
+Es gibt andere Nummern als Ländercode. Der Internationale Eisenbahnverband [(UIC)](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) vergibt `80`	Deutschland und 85 für die Schweiz.
