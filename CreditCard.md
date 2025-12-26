@@ -13,6 +13,9 @@
 Major Industry Identifier (**MII**)
 Die allererste Ziffer der Karte verrät sofort, aus welcher Branche der Herausgeber stammt:
 
-4	Bankwesen und Finanzwesen (Visa)
-5	Bankwesen und Finanzwesen (Mastercard)
+**4**	Bankwesen und Finanzwesen (Visa)
+
+**5**	Bankwesen und Finanzwesen (Mastercard)
+
+
 TODO
