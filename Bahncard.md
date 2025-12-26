@@ -10,4 +10,4 @@ Die BahnCard-Nummer ist eine 16-stellige Zahlenfolge, die mit den Ziffern `7081`
 
 ### ÖBB (Österreich) – Vorteilscard
 
-Die ÖBB hat eine Besonderheit: Da viele Vorteilscards in Kooperation mit Banken ausgegeben wurden, beginnen diese oft mit `5047`. Dies ordnet sie im ISO-7812 dem Finanzwesen zu. Rein betriebliche Karten nutzen oft die `81`, was dem internationalen Ländercode für Österreich im Eisenbahnverkehr entspricht.
+Die ÖBB hat eine Besonderheit: Da viele Vorteilscards in Kooperation mit Banken ausgegeben wurden, beginnen diese oft mit `5047`. Dies ordnet sie im ISO-7812 dem Finanzwesen zu. Rein betriebliche Karten nutzen oft die `81`, was dem [UIC Ländercode](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) für Österreich im Eisenbahnverkehr entspricht.
