@@ -25,4 +25,4 @@ Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit,
 ### Numeric code
 Die numerische Kodierungen für `DE`, `CH` sind 276 und 756.
 
-Es gibt andere Nummern als Ländercode. Der Internationale Eisenbahnverband [(UIC)](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) vergibt `80`	Deutschland und 85 für die Schweiz.
+Es gibt andere Nummern als Ländercode. Der Internationale Eisenbahnverband [(UIC)](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) vergibt `80` für	Deutschland und `85` für die Schweiz.
