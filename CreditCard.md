@@ -23,9 +23,9 @@ Obwohl die IIN technisch jetzt 8 Stellen umfasst, lassen sich viele Karten weite
 
 **Mastercard**: Beginnt mit den Zahlenbereichen 51 bis 55 oder 2221 bis 2720.
 
-American Express: Beginnt mit 34 oder 37.
+**American Express**: Beginnt mit 34 oder 37.
 
-Diners Club: Beginnt oft mit 36 oder 38.
+**Diners Club**: Beginnt oft mit 36 oder 38.
 
 
 
