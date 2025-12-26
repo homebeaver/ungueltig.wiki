@@ -17,7 +17,7 @@ Die ÖBB hat eine Besonderheit: Da viele Vorteilscards in Kooperation mit Banken
 <!--
 Rein betriebliche Karten nutzen oft die `81`, was dem [UIC Ländercode](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) für Österreich  entspricht.
 -->
-### SwissPass (SBB)	
+### SBB - SwissPass 	
 - `S80-11X-XXX-X`	: 1 + 11 Zeichen
 - `S66-242-622-520` : ungültig 
 - `S80-110-123-456` : gültig, [[LUHN]] Algorithmus der Schweizer Post/SBB
