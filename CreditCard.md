@@ -2,7 +2,7 @@
 
 ### Kreditkarten
 
-`CreditCardValidator` im [[commons‐validator]] validiert AMEX, VISA, MASTER- und DISCOVER Karten
+`CreditCardValidator` im [[commons‐validator]] validiert 16-stellige AMEX, VISA, MASTER- und DISCOVER Karten
 
 #### [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) (Identifikationskarten) 
 
@@ -10,4 +10,9 @@
 - Individual Account Identification: Die Nummer des spezifischen Kundenkontos.
 - Check Digit: Eine Prüfziffer am Ende (meist nach dem [[Luhn]]-Algorithmus berechnet), um Tippfehler zu erkennen.
 
+Major Industry Identifier (**MII**)
+Die allererste Ziffer der Karte verrät sofort, aus welcher Branche der Herausgeber stammt:
+
+4	Bankwesen und Finanzwesen (Visa)
+5	Bankwesen und Finanzwesen (Mastercard)
 TODO
