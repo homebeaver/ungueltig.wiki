@@ -12,8 +12,9 @@
 
 Major Industry Identifier (**MII**)
 Die allererste Ziffer der Karte verrät sofort, aus welcher Branche der Herausgeber stammt. 
+- `1`	Luftfahrt (z. B. AirPlus)
 - `2`	Luftfahrt oder andere (künftige) Branchen
-- `3`	Reise und Unterhaltung (z. B. American Express, Diners Club, [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten)
+- `3`	Reise, Unterhaltung, Banken (z. B. American Express, Diners Club, [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten)
 - `4`	Bank- und Finanzwesen (**Visa**)
 - `5`	Bank- und Finanzwesen (Mastercard)
 - `6`	Merchandising and banking/financial (US Discover Card)
