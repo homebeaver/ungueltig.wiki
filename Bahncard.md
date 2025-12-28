@@ -4,7 +4,7 @@
 
 Die BahnCard-Nummer ist eine 16-stellige Zahlenfolge, die mit den Ziffern `7081` beginnt. 
 
-- [Bahncard der DB (de.wikipedia)](https://de.wikipedia.org/wiki/Bahncard) sagt nichts über den Aufbau der Nummer. In Abbildungen sieht man Nummern, die mit `7081 4110` ("Standard"-BahnCard) und `7081 4200` ("Business"-BahnCard) beginnen. Es gibt angeblich noch andere `7081 xxxx` Nummern.
+- [Bahncard der DB (de.wikipedia)](https://de.wikipedia.org/wiki/Bahncard) sagt nichts über den Aufbau der Nummer. In Abbildungen sieht man Nummern, die mit `7081 4100`, `7081 4110` ("Standard"-BahnCard) und `7081 4200` ("Business"-BahnCard) beginnen. Es gibt angeblich noch andere `7081 xxxx` Nummern.
 - 7081 4189 : BahnBonus zum Punkte sammeln ohne Rabatt 
 - 7081 4500 : BahnCard 100
 - 7081 45xx : Jugend BahnCard
