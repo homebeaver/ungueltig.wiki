@@ -16,6 +16,7 @@ Die allererste Ziffer der Karte verrät sofort, aus welcher Branche der Herausge
 - `3`	Reise und Unterhaltung (z. B. American Express, Diners Club)
 - `4`	Bankwesen und Finanzwesen (**Visa**)
 - `5`	Bankwesen und Finanzwesen (Mastercard)
+- `6`	Merchandising and banking/financial (US Discover Card)
 
 Obwohl die IIN technisch jetzt 8 Stellen umfasst, lassen sich viele Karten weiterhin an den ersten Ziffern erkennen:
 
