@@ -2,7 +2,7 @@
 
 ### Kreditkarten
 
-`CreditCardValidator` im [[commons‐validator]] validiert 16-stellige AMEX, VISA, MASTER- und DISCOVER Karten
+`CreditCardValidator` im [[standard-validator]] validiert VISA, MASTER, AMEX, DINERS, US-DISCOVER und [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten).
 
 #### [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) (Identifikationskarten) 
 
