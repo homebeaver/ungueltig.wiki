@@ -1,6 +1,6 @@
 <!-- ### CreditCard -->
 
-### Kreditkarten
+### [Kreditkarten](https://de.wikipedia.org/wiki/Kreditkarte)
 
 `CreditCardValidator` im [[standard-validator]] validiert VISA, MASTER, AMEX, DINERS, US-DISCOVER und [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten).
 
