@@ -15,3 +15,7 @@
 ### ISO-11649
 - [ISO-11649-2009.pdf iteh.ai](https://cdn.standards.iteh.ai/samples/50649/a769e57fc5a34724bac3a5d18a2b8407/ISO-11649-2009.pdf)
 - [[ISO-11649-2009|image/ISO-11649-2009.pdf]]
+
+### ISO/IEC 7812
+- Die IIN (Issuer Identification Number) sind die ersten Stellen einer Karte. Sie identifizieren den Aussteller der Karte. Bis 2017 waren es 6 Stellen, der aktueller Standard (seit 2017): 8 Zeichen. Bei Zahlungskarten wird die IIN auch Bank Identification Number (BIN) genannt. 
+- [[ZVT Card Types|image/ZVT 4.4 - Card Types 23-12-18.pdf]]
