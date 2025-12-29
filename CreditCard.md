@@ -4,7 +4,7 @@
 
 `CreditCardValidator` im [[standard-validator]] validiert VISA, MASTER, AMEX, DINERS, US-DISCOVER und [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten).
 
-Die ersten Stellen einer Zahlungskarte wurden Bank Identification Number **BIN** genannt. Oder allgemein [[IIN]] (Issuer Identification Number). Die Letzte ist eine Prüfziffer (meist nach dem [[Luhn]]-Algorithmus berechnet).
+Die ersten Stellen einer Zahlungskarte werden Bank Identification Number **BIN** genannt. Oder allgemein [[IIN]] (Issuer Identification Number). Die Letzte ist eine Prüfziffer (meist nach dem [[Luhn]]-Algorithmus berechnet).
 
 Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin an den ersten Ziffern erkennen:
 
