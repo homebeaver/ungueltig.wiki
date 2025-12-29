@@ -8,6 +8,8 @@ Die ersten Stellen einer Zahlungskartennummer werden Bank Identification Number 
 
 Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin an den ersten Ziffern erkennen:
 
+![](https://upload.wikimedia.org/wikipedia/commons/f/f9/Credit_card-first_4_digits.jpg)
+
 - **Visa**: Beginnt immer mit einer `4`.
 - **Mastercard**: Beginnt mit den Zahlenbereichen `51` bis `55` oder `2221` bis `2720`.
 - **American Express**: Beginnt mit `34` oder `37`.
