@@ -10,12 +10,16 @@ Die Zeichen nach der IIN sind
 
 #### Major Industry Identifier (**MII**)
 Die allererste Ziffer der IIN verrät sofort, aus welcher Branche der Herausgeber stammt. 
+- `0`	Reserviert für spezielle Finanzdienstleistungen und zukünftige Zuweisungen
 - `1`	Luftfahrt (z. B. AirPlus)
 - `2`	Luftfahrt oder andere (künftige) Branchen
 - `3`	Reise, Unterhaltung, Banken (z. B. American Express, Diners Club, [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten)
 - `4`	Bank- und Finanzwesen (**Visa**)
 - `5`	Bank- und Finanzwesen (Mastercard)
 - `6`	Merchandising and banking/financial (US Discover Card, China UnionPay, [Auslaufmodell Maestro](https://de.wikipedia.org/wiki/Maestro-Karte))
+- `7`	Mineralölindustrie und Transport: Tankkarten / Flottenkarten (z.B. Shell, Aral, BP, DKV).
+- `8`	Gesundheitswesen & Telekommunikation	Krankenversicherungskarten oder SIM-Karten (ICCID-Struktur).
+- `9`	Nationale Verwendung	Reserviert für nationale Normungsorganisationen (nicht für den internationalen Austausch).
 
 Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin an den ersten Ziffern erkennen:
 
