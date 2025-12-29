@@ -10,7 +10,9 @@ Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin a
 
 ![](https://upload.wikimedia.org/wikipedia/commons/f/f9/Credit_card-first_4_digits.jpg)
 
-- **Visa**: Beginnt immer mit einer `4`.
-- **Mastercard**: Beginnt mit den Zahlenbereichen `51` bis `55` oder `2221` bis `2720`.
-- **American Express**: Beginnt mit `34` oder `37`.
-- **Diners Club**: Beginnt oft mit `36` oder `38`.
+- **Visa**: beginnt immer mit einer `4` und sind 16-stellig
+- **Mastercard**: beginnt mit den Zahlenbereichen `51` bis `55` oder `2221` bis `2720`
+- **American Express**: beginnt mit `34` oder `37` und sind 15-stellig
+- **Diners Club**: beginnt oft mit `36`, `38` oder `39` und sind 14-stellig
+- **Discover**: beginnt oft mit `64` oder `65` und sind 16-stellig
+- **JCB** Nummern beginnt mit `35` und sind 16-stellig
