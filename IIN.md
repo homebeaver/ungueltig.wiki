@@ -11,7 +11,7 @@ Die Zeichen nach der IIN sind
 #### Major Industry Identifier (**MII**)
 Die allererste Ziffer der IIN verrät sofort, aus welcher Branche der Herausgeber stammt. 
 - `0`	Reserviert für spezielle Finanzdienstleistungen und zukünftige Zuweisungen
-- `1`	Luftfahrt (z. B. AirPlus)
+- `1`	Luftfahrt (z.B. AirPlus, der Nachfolger der [ersten Zahlungskarte](https://en.wikipedia.org/wiki/Universal_Air_Travel_Plan), die 1936 erschien)
 - `2`	Luftfahrt oder andere (künftige) Branchen
 - `3`	Reise, Unterhaltung, Banken (z. B. American Express, Diners Club, [JCB](https://de.wikipedia.org/wiki/JCB_%28Kreditkartenunternehmen%29)-Karten)
 - `4`	Bank- und Finanzwesen (**Visa**)
