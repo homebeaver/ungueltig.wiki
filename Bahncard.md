@@ -9,7 +9,7 @@ Die BahnCard-Nummer ist eine 16-stellige Zahlenfolge, die mit den Ziffern `7081`
 - 7081 4500 : BahnCard 100
 - 7081 45xx : Jugend BahnCard
 
-- Der [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) MII-Prefix `7` für Identifikationskarten steht für _Petroleum and other future industry assignments_. Die 7 steht im ISO-System (MII) eigentlich für die Erdölindustrie, wird hier aber im Rahmen von Branchen-Identifikationsnummern für Transport/Verkehr genutzt.
+- Der [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) MII-Prefix `7` für [[Identifikationskarten|IIN]] steht für _Petroleum and other future industry assignments_. Die 7 steht im ISO-System (MII) eigentlich für die Erdölindustrie, wird hier aber für Transport/Verkehr genutzt.
 
 ### ÖBB (Österreich) – Vorteilscard
 
