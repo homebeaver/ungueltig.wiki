@@ -5,7 +5,7 @@ Der Text der **ISO/IEC 7064** Normung ist kostenpfichtig ([[1983 7/13|image/ISO-
 
 [[image/ISO-IEC-7064-2003_11.PNG]]
 
-Eine Implementierung gibt es [hier](https://github.com/homebeaver/isoiec7064).
+Eine Implementierung gibt es [hier](https://github.com/homebeaver/standard-validator).
 
 ### Pure Systems 
 - [[MOD 11-2]] und [[MOD 97-10]] für numerische Zeichenketten
