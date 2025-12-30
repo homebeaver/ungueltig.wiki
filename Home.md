@@ -26,9 +26,11 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 
 ### [[MOD 10/LUHN|LUHN]]
+- [[Kreditkarten|CreditCard]]-Nummern 
+- [[Bahncard]] der DB
 - [[CAS Nummer]], Identifikator für Chemikalien
 - [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
-- [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]])
+- [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]]), [[Vorteilscard|Bahncard]] der ÖBB
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 
