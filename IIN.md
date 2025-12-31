@@ -29,4 +29,4 @@ Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin a
 - **Diners Club**: Beginnt oft mit `36` oder `38`.
 
 #### Quellen
-- [[ISO-Präfixe|Quelle#isoiec-7812]]
+- [[Liste mit ISO-IIN-Präfixen|Quelle#isoiec-7812]]
