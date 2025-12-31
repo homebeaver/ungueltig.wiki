@@ -27,3 +27,6 @@ Obwohl die IIN technisch 8 Stellen umfasst, lassen sich viele Karten weiterhin a
 - **Mastercard**: Beginnt mit den Zahlenbereichen `51` bis `55` oder `2221` bis `2720`.
 - **American Express**: Beginnt mit `34` oder `37`.
 - **Diners Club**: Beginnt oft mit `36` oder `38`.
+
+#### Quellen
+- [[ISO-Präfixe|Quelle#isoiec-7812]]
