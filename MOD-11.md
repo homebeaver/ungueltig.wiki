@@ -15,7 +15,7 @@ $${ G_i }$$ ist die Gewichtung von $${ Z_i }$$. Für $${\color{blue}p}$$ wird `X
 Beispiel `3-548-36480-X` bei einer ISBN Nummer oder `017-002-01-X` für Salzsäure bei [[ECIndexNumber]].
 
 #### Prüfziffer zur FIN
-Bei der Fahrzeug-Identifizierungs-Nummer (FIN) sind auch Alphazeichen zugelassen: `0Ly34Ü59810ΙX` ist eine mögliche FIN.
+Bei der Fahrzeug-Identifizierungs-Nummer (FIN) sind auch Alphazeichen zugelassen: `0Ly341Ü59810ΙX` ist eine mögliche FIN.
 
 #### Quersumme 
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
