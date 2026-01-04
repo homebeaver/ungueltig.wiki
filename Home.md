@@ -23,7 +23,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 ## Prüfzeichensysteme
 ### [[MOD 10]]
 - [[IMO-Schiffsnummer]]n
-- US-Bankleitzahlen [[ABA_RTN]]
+- US-Bankleitzahlen [[ABA RTN]]
 - [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] ([[VATIN]])
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 
