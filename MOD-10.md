@@ -33,7 +33,7 @@ Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $$
 
 #### andere Gewichtungen 
 #### 731
-[[ICAO9303]] Auch die [Ausweisnummer](https://de.wikipedia.org/wiki/Ausweisnummer) nutzt dieses Verfahren.
+Der [[ICAO|ICAO9303]]-Standard für Reisedokumente. Auch der deutsche Personal-[Ausweisnummer](https://de.wikipedia.org/wiki/Ausweisnummer) nutzt dieses Verfahren.
 
 #### 371
 
