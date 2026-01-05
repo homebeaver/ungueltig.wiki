@@ -33,13 +33,13 @@ Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $$
 
 #### andere Gewichtungen 
 #### 731
-Die Gewichte werden von links nach rechts angegeben: $${ G_n = 7 , G_{n-1} = 3 , G_{n-2} = 1}$$. 
+Die Gewichte werden von links nach rechts angegeben: $${ G_n = 7 , G_{n-1} = 3 , G_{n-2} = 1}$$ und wird dann wiederholt $${ G_{n-3} = 7 , G_{n-4} = 3 , G_{n-5} = 1}$$.
 
-Der [[ICAO|ICAO9303]]-Standard für Reisedokumente. Auch die Nummer des deutschen Personal-[Ausweis](https://de.wikipedia.org/wiki/Ausweisnummer)es nutzt dieses Verfahren.
+Der [[ICAO|ICAO9303]]-Standard gilt für viele Reisedokumente. Auch die Nummer des deutschen Personal-[Ausweis](https://de.wikipedia.org/wiki/Ausweisnummer)es nutzt dieses Verfahren.
 
 #### 371
 
-Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
+Die Gewichte werden von rechts nach links angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
 
 Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] verwendet. 
 
