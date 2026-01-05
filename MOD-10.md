@@ -33,7 +33,7 @@ Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $$
 
 #### andere Gewichtungen 
 #### 731
-Die Gewichte werden von links nach rechts angegeben: $${ G_n = 7 , G_n-1 = 3 , G_n-2 = 1}$$. 
+Die Gewichte werden von links nach rechts angegeben: $${ G_n = 7 , G_{n-1} = 3 , G_{n-2} = 1}$$. 
 
 Der [[ICAO|ICAO9303]]-Standard für Reisedokumente. Auch die Nummer des deutschen Personal-[Ausweis](https://de.wikipedia.org/wiki/Ausweisnummer)es nutzt dieses Verfahren.
 
