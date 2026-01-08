@@ -22,12 +22,13 @@ Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit,
 - mit alpha-2 beginnen [IBANs](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer)
 - als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen, Beispiel: -Duser.language=fr -Duser.country=FR
 
+### alpha-3 
+In Reisedokumenten wird der [[ICAO alpha-3|ICAO9303]]-Code verwendet. Für Deutschland steht ausnahmsweise `D  ` statt `DEU`.
+
 ### Numeric code
 Die numerische Kodierungen für `DE`, `CH` sind 276 und 756.
 
 ### andere
 Es gibt andere Ländercodes. 
-
-In Reisedokumenten wird der [[ICAO|ICAO9303]]-Code verwendet. `D` für Deutschland.
 
 Der Internationale Eisenbahnverband [(UIC)](https://de.wikipedia.org/wiki/UIC-L%C3%A4ndercode) vergibt `80` für	Deutschland und `85` für die Schweiz.
