@@ -9,7 +9,7 @@ Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/co
 Das [standard-validator](https://mvnrepository.com/artifact/io.github.homebeaver/standard-validator) jar- Artefakt berechnet und validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - Nummern von [[Reisedokumenten|ICAO9303]] und Führerscheinen
-- Miles & More Kartennummern, Bahncard (auch ÖBB Vorteilscard)
+- Miles & More Kartennummern, [[Bahncard (auch ÖBB Vorteilscard)|Bahncard]]
 - [[IBAN]]s und US-Bankleitzahlen [[ABA RTN]]
 - [[Kreditorreferenz]] ([RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649)
 - alle europäischen [[VATIN]] Umsatzsteuer-Nummern
