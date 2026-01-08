@@ -1,5 +1,8 @@
 ## Quellen
 
+### DE_BMI-2025
+- [DE_BMI_maschinenlesbare-zone-paesse-ausweise.pdf](https://www.bmi.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/themen/moderne-verwaltung/ausweise/maschinenlesbare-zone-paesse-ausweise.pdf)
+
 ### AT_BMF-2020
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/bmfgvat/finanzonline/fuer-softwarehersteller/sonstige-erklaerungen/Zusammenfassende-Meldung/BMF_UID_Konstruktionsregeln_Stand_November-2020.pdf) enthält Infos zur Umsatzsteuer VATIN auch für andere Länder
 
