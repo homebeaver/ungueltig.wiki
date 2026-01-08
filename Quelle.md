@@ -4,7 +4,7 @@
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/bmfgvat/finanzonline/fuer-softwarehersteller/sonstige-erklaerungen/Zusammenfassende-Meldung/BMF_UID_Konstruktionsregeln_Stand_November-2020.pdf) enthält Infos zur Umsatzsteuer VATIN auch für andere Länder
 
 ### ICAO
-- [9303_p3](https://www2023.icao.int/publications/Documents/9303_p3_cons_en.pdf)
+- [9303_p3 Specifications Common to all MRTDs](https://www2023.icao.int/publications/Documents/9303_p3_cons_en.pdf)
 
 ### pruefziffernberechnung
 - [pruefziffernberechnung.de](https://web.archive.org/web/20250210132711/http://pruefziffernberechnung.de/) - mit 56 Anwendungen (die website wurde abgeschaltet) 
