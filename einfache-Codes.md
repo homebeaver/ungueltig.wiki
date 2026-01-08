@@ -7,6 +7,10 @@
 Bei 26 Buchstaben gibt es 676 potenzielle Codes. Derzeit gibt es lt. UNO 193 Staaten. Also sind nicht alle Codes vergeben. Aber es sind mehr Codes als 193 vergeben. Manche Fragen/Antworten sind politisch: welcher Code soll für Grossbritanien verwendet werden? UK oder GB? Beide existieren. Jersey und Guernsey haben eigene Codes, Isle of Man auch. Was ist mit Schottland und Nordirland? Sehr politisch! Die Codes SC und NI sind bereits vergeben. Bei der MwSt-Identifikation muss für Nordirland der [[Prefix XI|VATIN_XI]] verwendet werden. Zurück zum Kontinent. Kosovo hat nocht keinen Code, KS wäre frei. In der IBAN wird bereits XK verwendet. DD für DDR ist nicht mehr gültig und könnte neu vergeben werden. Wie GE für Georgien, GE stand mal für pazifische Gilbert and Ellice Islands aus denen Tuvalu und Kiribati hervorging.
 
 Siehe hierzu: [omg.org: Languages, Countries, and Codes (LCC)](https://www.omg.org/spec/LCC/1.1/PDF)
+## ISO 3166-1 alpha-3 country codes
+
+To-Do
+
 
 ## Sprachcodes
 
