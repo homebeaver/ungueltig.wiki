@@ -6,7 +6,7 @@ Das Projekt [standard-validator](https://github.com/homebeaver/standard-validato
 
 Das Programmpaket [apache commons-validator](http://commons.apache.org/proper/commons-validator/) ist etwas US-lastig und wird seit Jahren nur verwaltet. Es wurden keine neuen Funktionen hinzugefügt. Der Vorschlag zur Erweiterung mit Validatoren zu Leitweg-ID, französischen Handelsregister- und [europäischen Steuernummern](https://github.com/apache/commons-validator/pull/271) wurde nach langer Wartezeit abgelehnt weil man Wartungsaufwand vermeiden will.
 
-Das standard-validator jar- Artefakt berechnet und validiert
+Das [standard-validator](https://mvnrepository.com/artifact/io.github.homebeaver/standard-validator) jar- Artefakt berechnet und validiert
 - [[Kreditkarten|CreditCard]] Nummern
 - [[IBAN]]s und US-Bankleitzahlen [[ABA RTN]]
 - [[Kreditorreferenz]] ([RF Creditor Reference](https://de.wikipedia.org/wiki/Strukturierte_Kreditorreferenz), ISO-11649)
