@@ -8,6 +8,8 @@
 
 ### ICAO
 - [9303_p3 Specifications Common to all MRTDs](https://www2023.icao.int/publications/Documents/9303_p3_cons_en.pdf)
+- [9303_p3 Specifications for Machine Readable Passports](https://www2023.icao.int/publications/Documents/9303_p4_cons_en.pdf)
+- [9303_p3 Specifications TD1 Size (ID-Cards)](https://www2023.icao.int/publications/Documents/9303_p5_cons_en.pdf)
 
 ### pruefziffernberechnung
 - [pruefziffernberechnung.de](https://web.archive.org/web/20250210132711/http://pruefziffernberechnung.de/) - mit 56 Anwendungen (die website wurde abgeschaltet) 
