@@ -9,6 +9,7 @@ Die ISO-Normen sind nur kostenpfichtig zu bekommen. Man kann manchmal Teile davo
 
 Der LUHN-Algorithmus wird verwendet in
 - [[Kreditkarten|CreditCard]]-Nummern ([PAN](https://de.wikipedia.org/wiki/Primary_Account_Number))
+- [[Miles & More]] der Lufthansa
 - [[Bahncard]] der DB
 - [[CAS Nummer]], Identifikator für Chemikalien
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]])
