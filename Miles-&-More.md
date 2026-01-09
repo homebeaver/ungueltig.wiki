@@ -7,7 +7,7 @@ Miles & More ist das Kundenbindungs- und Rabattsystem, kreiert von der Lufthansa
 #### Struktur
 
 #### Prüfziffer
-Bezüglich der Prüfzifferberechnung verhalten sich Miles & More - Karten wie [Kreditkarten](, abgesehen von der fehlenden Zahlungsfunktion. Dort ist alles weitere beschrieben.
+Bezüglich der Prüfzifferberechnung verhalten sich Miles & More - Karten wie [[Kreditkarten|CreditCard]], abgesehen von der fehlenden Zahlungsfunktion. Dort ist alles weitere beschrieben.
 
 #### Quelle
 - [[pruefziffernberechnung|Quelle#pruefziffernberechnung]]
