@@ -12,6 +12,8 @@ The service card number is a 15-digit number. For example, it may start with
 - `222` : Senator or 
 - `333` : HON Circle Member
 
+The last number is a [[LUHN]]-CheckDigit.
+
 #### Prüfziffer
 Bezüglich der Prüfzifferberechnung verhalten sich Miles & More - Karten wie [[Kreditkarten|CreditCard]], abgesehen von der fehlenden Zahlungsfunktion. Dort ist alles weitere beschrieben.
 
