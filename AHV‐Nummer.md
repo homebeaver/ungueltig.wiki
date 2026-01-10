@@ -7,7 +7,39 @@ Versichertennummer für alle in der Schweiz wohnhaften oder erwerbstätigen Pers
 #### Struktur
 Eine vollständige Beschreibung der Versichertennummer wurde vom Bundesamtes für Sozialversicherung herausgegeben
 
-TODO
+TODO:
+
+Länge | Struktur
+-- | --
+11 | StammnummerOrdnungsnr.PZa1a2a3.j1j2.qt1t2.Xnp | a1 | a2 | a3 | . | j1 | j2 | . | q | t1 | t2 | . | X | n | p
+
+a1 | a2 | a3 | . | j1 | j2 | . | q | t1 | t2 | . | X | n | p
+a :100-999Alphabetsgruppe des Familiennamnesj :00-99Geburtsjahrq :1-8Quartal 1-4 männlich 5-8 weiblicht :00-93Tag im Quartal 00 = Geburtsdatum unbekannt Jeder Monat zählt mit 31 Tagenx :Laufende Nummer für Personenmit gleicher Stammnummer. Wird nur von derZentralen Ausgleichsstelle der AHV vergeben.n :1-8Nationalität: 1-4 schweizerisch 5-8 Eingebürgerte und Ausländer | a : | 100-999 | Alphabetsgruppe des Familiennamnes | j : | 00-99 | Geburtsjahr | q : | 1-8 | Quartal 1-4 männlich 5-8 weiblich | t : | 00-93 | Tag im Quartal 00 = Geburtsdatum unbekannt Jeder Monat zählt mit 31 Tagen | x : |   | Laufende Nummer für Personenmit gleicher Stammnummer. Wird nur von derZentralen Ausgleichsstelle der AHV vergeben. | n : | 1-8 | Nationalität: 1-4 schweizerisch 5-8 Eingebürgerte und Ausländer
+a : | 100-999 | Alphabetsgruppe des Familiennamnes
+j : | 00-99 | Geburtsjahr
+q : | 1-8 | Quartal 1-4 männlich 5-8 weiblich
+t : | 00-93 | Tag im Quartal 00 = Geburtsdatum unbekannt Jeder Monat zählt mit 31 Tagen
+x : |   | Laufende Nummer für Personenmit gleicher Stammnummer. Wird nur von derZentralen Ausgleichsstelle der AHV vergeben.
+n : | 1-8 | Nationalität: 1-4 schweizerisch 5-8 Eingebürgerte und Ausländer
+
+Länge	Struktur
+11	
+Stammnummer		Ordnungsnr.	PZ
+a1	a2	a3	.	j1	j2	.	q	t1	t2	.	X	n	p
+a :	100-999	[Alphabetsgruppe des Familiennamnes](https://web.archive.org/web/20250121044127/http://www.pruefziffernberechnung.de/Begleitdokumente/Alphabetgruppe-CH.shtml)
+j :	00-99	Geburtsjahr
+q :	1-8	Quartal
+ 1-4 männlich
+ 5-8 weiblich
+t :	00-93	Tag im Quartal
+ 00 = Geburtsdatum unbekannt
+ Jeder Monat zählt mit 31 Tagen
+x :		Laufende Nummer für Personen
+mit gleicher Stammnummer. Wird nur von der
+Zentralen Ausgleichsstelle der AHV vergeben.
+n :	1-8	Nationalität:
+ 1-4 schweizerisch
+ 5-8 Eingebürgerte und Ausländer
 
 #### Prüfziffer
 - Die Ziffernfolge wird von links nach rechts mit `5, 4, 3, 2, 7, 6, 5, 4, 3, 2` gewichtet.
