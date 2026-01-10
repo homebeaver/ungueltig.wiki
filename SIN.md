@@ -14,7 +14,7 @@ Länge | Struktur: Ziffernfolge PZ
 
 x1 | x2 | x3 |   | x4 | x5 | x6 |   | x7 | x8 | p
 
-
+```
 1	Atlantische Provinzen: Neufundland & Labrador [NF], Neuschottland [NS], Neubrunswick [NB], Prinz-Edward-Insel [PE]
 2	Québec [QC]
 3	Québec [QC]
@@ -25,6 +25,8 @@ x1 | x2 | x3 |   | x4 | x5 | x6 |   | x7 | x8 | p
 8	unbenutzt
 9	Einwanderer und temporäre SIN
 0	unbenutzt
+```
+
 Nach [[1](https://web.archive.org/web/20250121005149/http://www.pruefziffernberechnung.de/S/SIN.shtml#HackCA), [2](https://web.archive.org/web/20250121005149/http://www.pruefziffernberechnung.de/S/SIN.shtml#WikiNAS)]
 
 #### Prüfziffer
