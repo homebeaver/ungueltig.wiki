@@ -53,7 +53,7 @@ n :	1-8	Nationalität:
 Beispiel `123.45.678.11p`
 
 #### Bemerkungen
-
+[wikipedia](https://de.wikipedia.org/wiki/Sozialversicherungsnummer#AHV-Nummer)
 
 #### Referenzen
 - [Die Versichertennummer, Broschüre des Bundesamtes für Sozialversicherung, 1994](https://web.archive.org/web/20250121044127/http://www.pruefziffernberechnung.de/Originaldokumente/Index.shtml#VersNr)
