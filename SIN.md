@@ -30,9 +30,18 @@ x1 | x2 | x3 |   | x4 | x5 | x6 |   | x7 | x8 | p
 Nach [[1](https://web.archive.org/web/20250121005149/http://www.pruefziffernberechnung.de/S/SIN.shtml#HackCA), [2](https://web.archive.org/web/20250121005149/http://www.pruefziffernberechnung.de/S/SIN.shtml#WikiNAS)]
 
 #### Prüfziffer
+[[LUHN]]
 
 #### Bemerkungen
 
 #### Referenzen
+
+- [http://WWW.hackcanada.com/canadian/other/sin.html](https://web.archive.org/web/20250121005149/http://www.hackcanada.com/canadian/other/sin.html)
+- Numéro d´assurance sociale (Canada): [http://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27assurance_sociale_(Canada)](https://web.archive.org/web/20250121005149/http://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27assurance_sociale_(Canada))
+- Privacy Commissioner of Canada: [http://WWW.privcom.gc.CA/fs-fi/02_05_d_02_e.asp](https://web.archive.org/web/20250121005149/http://www.privcom.gc.ca/fs-fi/02_05_d_02_e.asp)
+- [http://WWW.meydabbs.com/privacy/ssn/](https://web.archive.org/web/20250121005149/http://www.meydabbs.com/privacy/ssn/)
+- Brazilian Community Association (BC) Canada: [http://WWW.Braziliansinbc.CA/sin.htm](https://web.archive.org/web/20250121005149/http://www.braziliansinbc.ca/sin.htm)
+- [http://WWW.Halifax.cbc.CA/streetcents/show/more/show_04_00/sin.html](https://web.archive.org/web/20250121005149/http://www.halifax.cbc.ca/streetcents/show/more/show_04_00/sin.html)
+
 #### Quelle
 - [[pruefziffernberechnung|Quelle#pruefziffernberechnung]]
