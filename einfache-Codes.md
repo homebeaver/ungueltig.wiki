@@ -10,8 +10,7 @@ Siehe hierzu: [omg.org: Languages, Countries, and Codes (LCC)](https://www.omg.o
 
 ## ISO 3166-1 alpha-3 [country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
 
-To-Do
-
+In Reisedokumenten wird der leicht abgewandelte [[ICAO alpha-3|ICAO9303]]-Code verwendet. Für Deutschland steht ausnahmsweise `D  ` statt `DEU`.
 
 ## Sprachcodes
 
