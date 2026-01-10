@@ -13,7 +13,7 @@ Offiziell enthält die SSN keine Prüfziffer. Einige Institutionen sind jedoch d
 Obwohl es keine ofizielle Prüfziffer gibt, wird eine solche mit dem Verfahren, welches auch bei Kreditkarten zum Einsatz kommt errechnet. Die Prüfziffer ist aber kein Bestandteil der SSN.
 
 #### Bemerkungen
-
+[wikipedia: US Sozialversicherungsnummer](https://de.wikipedia.org/wiki/Sozialversicherungsnummer#Vereinigte_Staaten)
 
 #### Referenzen
 - Privacy Commissioner of Canada: [http://WWW.meydabbs.com/privacy/ssn/](https://web.archive.org/web/20250120162016/http://www.meydabbs.com/privacy/ssn/)
