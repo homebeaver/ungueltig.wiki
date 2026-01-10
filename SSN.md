@@ -2,7 +2,7 @@
 
 ### US Social Security Number
 
-Wie der Name Sozialversicherungsnummer vermuten läßt, war und ist die SSN für diesen Zweck gedacht. Allerdings ist sie von ihrer Bedeutung her inzwischen mehr eine Personenkennzahl, da sie jeden Bürger der USA eindeutig identifiziert und von vielen privaten und staatlichen Organisationen verlangt wird (Banken, Steuerveranlagung, vielerlei Arten von Mietverträgen). Jedem deutschen Datenschützer läßt diese Nummer und deren Nutzung die Haare zu Berge stehen. In Kanada heißt diese Nummer [Social Insurance Number (SIN)](https://web.archive.org/web/20250120162016/http://www.pruefziffernberechnung.de/S/SIN.shtml) und dient denselben Zwecken.
+Wie der Name Sozialversicherungsnummer vermuten läßt, war und ist die SSN für diesen Zweck gedacht. Allerdings ist sie von ihrer Bedeutung her inzwischen mehr eine Personenkennzahl, da sie jeden Bürger der USA eindeutig identifiziert und von vielen privaten und staatlichen Organisationen verlangt wird (Banken, Steuerveranlagung, vielerlei Arten von Mietverträgen). Jedem deutschen Datenschützer läßt diese Nummer und deren Nutzung die Haare zu Berge stehen. In Kanada heißt diese Nummer [[Social Insurance Number|SIN]] und dient denselben Zwecken.
 
 #### Struktur
 Beispiel: `306-30-2348`
