@@ -2,7 +2,7 @@
 
 ### [ISO/IEC 7812](https://en.wikipedia.org/wiki/ISO%2FIEC_7812) Identification cards
 
-Die IIN (Issuer Identification Number) sind die ersten Stellen einer Zahlungs- oder anderen Karte ([[Bahncard]]), die den Aussteller identifizieren. Bis 2017 waren es 6 Stellen, der aktueller Standard (seit 2017): 8 Ziffern. Bei [[Zahlungskarten|CreditCard]] wird die IIN auch Bank Identification Number (**BIN**) genannt. 
+Die IIN (Issuer Identification Number) sind die ersten Stellen einer Zahlungs- oder anderen Karte ([[Bahncard]], [[Miles & More]]), die den Aussteller identifizieren. Bis 2017 waren es 6 Stellen, der aktueller Standard (seit 2017): 8 Ziffern. Bei [[Zahlungskarten|CreditCard]] wird die IIN auch Bank Identification Number (**BIN**) genannt. 
 
 Die Zeichen nach der IIN sind
 - Individual Account Identification: Die Nummer des spezifischen Kundenkontos.
