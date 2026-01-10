@@ -10,6 +10,8 @@ Siehe hierzu: [omg.org: Languages, Countries, and Codes (LCC)](https://www.omg.o
 
 ## ISO 3166-1 alpha-3 [country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3)
 
+Derzeit haben wir 193 UNO-Mitgliedsstaaten. Dazu kommt der Vatikan und Palästina und 54 abhängige oder besondere Gebiete wie Grönland, Puerto Rico oder die Antarktis. Das macht 249 alpha-3 codes.
+
 In Reisedokumenten wird der leicht abgewandelte [[ICAO alpha-3|ICAO9303]]-Code verwendet. Für Deutschland steht ausnahmsweise `D  ` statt `DEU`.
 
 ## Sprachcodes
