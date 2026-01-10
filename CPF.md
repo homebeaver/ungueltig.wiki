@@ -1,10 +1,18 @@
 <!-- ### CPF-->
 
-### Social Insurance Number (CAN)
+### Cadastro de Pessoas Físicas (BRA)
 
 In Brasilien dient die CPF zur Identifikation jedes dort lebenden Bürgers (egal ob brasilianischer Staatsbürger oder nicht) und wird bei den verschiedensten Gelegenheiten (Behörden, Kontoeröffnung, Mietverträge etc.) verlangt. Zusammen mit dem "[Título Eleitoral](https://web.archive.org/web/20250116085442/http://pruefziffernberechnung.de/T/Titulo_Eleitoral.shtml)" ist sie mit Abstand das wichtigste Identifikationsmerkmal jedes brasilianischen Staatsangehörigen. Diesbezüglich ist sie mit der Kanadas [[SIN]] und der [[SSN]] der USA vergleichbar, obwohl die CPF keine Versicherungsnummer ist, sondern vom Finanzamt vergeben wird. Gegenwärtig wird in Deutschland die Einführung der entsprechenden [bundesweiten Identifkationsnummer](https://web.archive.org/web/20250116085442/http://pruefziffernberechnung.de/I/Identifikationsnummer.shtml) zur flächendeckenden Überwachung des Bürgers vorbereitet.
 
 #### Struktur
+
+Länge | Struktur + PZ
+-- | --
+11 | x1x2x3.x4x5x6.x7x8x9-p1p2 | x1 | x2 | x3 | . | x4 | x5 | x6 | . | x7 | x8 | x9 | - | p1 | p2
+
+x1 | x2 | x3 | . | x4 | x5 | x6 | . | x7 | x8 | x9 | - | p1 | p2
+
+Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
 #### Prüfziffer
 
