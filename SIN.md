@@ -4,7 +4,7 @@
 
 Die Social Insurance Number (SIN) wurde ursprünglich 1964 als Kundennummer des Canada Pension Plan (CPP) eingeführt und erst später auch für andere Zwecke verwendet. Wie der Name Sozialversicherungsnummer vermuten läßt, war und ist SIN für diesen Zweck gedacht. Allerdings ist sie von ihrer Bedeutung her inzwischen mehr eine Personenkennzahl, da sie jeden Bürger Kanadas eindeutig identifiziert. In den USA heißt diese Nummer [[Social Security Number|SSN]] und dient denselben Zwecken.
 
-Wie bei anderen Personenkennzahlen ([CPF [BR]](https://web.archive.org/web/20250121005149/http://www.pruefziffernberechnung.de/C/CPF.shtml), SSN [US] auch, ist bei Kenntnis und Verwendung derselben durch Dritte ein hohes Mißbrauchspotential gegeben.
+Wie bei anderen Personenkennzahlen [[CPF]] [BR], SSN [US] auch, ist bei Kenntnis und Verwendung derselben durch Dritte ein hohes Mißbrauchspotential gegeben.
 
 #### Struktur
 
