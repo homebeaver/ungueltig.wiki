@@ -34,6 +34,8 @@ Nach [[1](https://web.archive.org/web/20250121005149/http://www.pruefziffernbere
 #### Prüfziffer
 [[LUHN]]
 
+Die Validierung einer gegebenen Nummer erfolgt durch Anwendung des Verfahrens auf die gesamte Nummer (inkl. der Prüfziffer). Für eine gültige Nummer muß dann für die Summe s mod 10 = 0 gelten.
+
 #### Bemerkungen
 
 #### Referenzen
