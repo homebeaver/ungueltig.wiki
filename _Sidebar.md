@@ -4,6 +4,7 @@
 ## [[Identifikationskarten|IIN]]
 ### [[Kreditkarten|CreditCard]]
 ## [[IBAN]]
+## [[Versicherungen]]
 ## [[VAT-Identifikationsnummer|VATIN]]
 ## [[TIN SteuerIDnummer|TIN]]
 # Prüfzeichensysteme
