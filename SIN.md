@@ -14,6 +14,8 @@ Länge | Struktur: Ziffernfolge PZ
 
 x1 | x2 | x3 |   | x4 | x5 | x6 |   | x7 | x8 | p
 
+Beispiel 112 547 35p, p==1
+
 ```
 1	Atlantische Provinzen: Neufundland & Labrador [NF], Neuschottland [NS], Neubrunswick [NB], Prinz-Edward-Insel [PE]
 2	Québec [QC]
