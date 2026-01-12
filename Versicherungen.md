@@ -2,4 +2,4 @@
 
 ## Versicherungen
 
-- Die [[SSN|US Social Security Number]] hat keine Prüfziffer 
+- Die [[US Social Security Number|SSN]] hat keine Prüfziffer 
