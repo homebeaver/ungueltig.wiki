@@ -39,7 +39,7 @@ Der [[ICAO|ICAO9303]]-Standard gilt für viele [[Reisedokumente|ICAO9303]]. Auch
 
 #### 371
 
-Die Gewichte werden **von rechts nach links** angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
+Ähnlich! Die Gewichte werden aber **von rechts nach links** angegeben: $${ G_1 = 3 , G_2 = 7 , G_3 = 1}$$. Für die anderen Ziffern werden die Gewichte wiederholt $${ G_4 = 3 , G_5 = 7 , G_6 = 1}$$ usw.
 
 Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] verwendet. 
 
