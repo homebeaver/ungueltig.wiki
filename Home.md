@@ -1,4 +1,4 @@
-Welcome to the ungueltig wiki!
+Welcome to the **ungültig** wiki!
 
 Es geht um Kodierungen, Validierung, Prüfziffern usw.
 
