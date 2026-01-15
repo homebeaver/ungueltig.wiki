@@ -8,5 +8,5 @@ In Deutschland ist die [[Steuer-ID|TIN]] eine mögliches Personenkennzeichen. Ih
 Datenschutzbehörden und andere Institutionen äußerten Zweifel an der Verfassungsmäßigkeit dieses Gesetzes.
 
 De facto Personenkennzeichen sind
-- [[Versicherungsnummern]] ind den Staaten und Canada
+- [[Versicherungsnummern|Versicherung]] in den Staaten und Canada und die italienische 
 - in Brasilien dient die [[CPF]] zur Identifikation jedes dort lebenden Bürgers. 
