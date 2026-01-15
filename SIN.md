@@ -41,7 +41,7 @@ Die Validierung einer gegebenen Nummer erfolgt durch Anwendung des Verfahrens au
 #### Referenzen
 
 - [http://WWW.hackcanada.com/canadian/other/sin.html](https://web.archive.org/web/20250121005149/http://www.hackcanada.com/canadian/other/sin.html)
-- Numéro d´assurance sociale (Canada): [http://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27assurance_sociale_(Canada)](https://web.archive.org/web/20250121005149/http://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27assurance_sociale_(Canada))
+- [wikipedia (en)](https://en.wikipedia.org/wiki/Social_insurance_number)
 - Privacy Commissioner of Canada: [http://WWW.privcom.gc.CA/fs-fi/02_05_d_02_e.asp](https://web.archive.org/web/20250121005149/http://www.privcom.gc.ca/fs-fi/02_05_d_02_e.asp)
 - [http://WWW.meydabbs.com/privacy/ssn/](https://web.archive.org/web/20250121005149/http://www.meydabbs.com/privacy/ssn/)
 - Brazilian Community Association (BC) Canada: [http://WWW.Braziliansinbc.CA/sin.htm](https://web.archive.org/web/20250121005149/http://www.braziliansinbc.ca/sin.htm)
