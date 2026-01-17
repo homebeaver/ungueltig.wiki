@@ -8,4 +8,5 @@
 - [Versicherungsnummer](https://de.wikipedia.org/wiki/Versicherungsnummer#Österreich) in Österreich
 - [[AHV-Versichertennummer|AHV‐Nummer]] in der Schweiz 
 - UK [National Insurance number](https://en.wikipedia.org/wiki/National_Insurance_number)
+- [Personal Public Service Number](https://en.wikipedia.org/wiki/Personal_Public_Service_Number) in Irland
 - In Italien ist die Sozialversicherungsnummer identisch mit der Steuernummer (codice fiscale). Beispiel: MST MAX 90A01 A000A
