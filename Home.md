@@ -36,6 +36,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]]), [[Vorteilscard|Bahncard]] der ÖBB
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
+- [[KANADA Social Insurance Number|SIN]]
 
 ### [[MOD 11]]
 - [[EC index number|ECIndexNumber]] für Gefahrenstoffe 
