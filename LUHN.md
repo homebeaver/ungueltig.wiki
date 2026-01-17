@@ -12,9 +12,9 @@ Der LUHN-Algorithmus wird verwendet in
 - [[Miles & More]] der Lufthansa
 - [[Bahncard]] der DB
 - [[CAS Nummer]], Identifikator für Chemikalien
-- [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]])
+- [[ÖSTERREICH Steuernummer (Abgabenkontonummer)|TIN_AT]] ([[TIN]])
 - [[FRANKREICH die Codes SIREN und SIRET für Unternehmen|SIRENE]]
 - [[ITALIEN il numero di registrazione (Partita IVA)|VATIN_IT]] ([[VATIN]])
 - [[SCHWEDEN Registreringsnummer för mervärdesskatt (Momsnummer)|VATIN_SE]] ([[VATIN]])
 - Firmensteuernummer in [[SPANIEN NIF-IVA|VATIN_ES]] und [[TIN|TIN_ES]] ([[VATIN]])
-
+- [[KANADA Social Insurance Number|SIN]]
