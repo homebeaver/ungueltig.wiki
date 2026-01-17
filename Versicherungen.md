@@ -7,5 +7,5 @@
 - deutsche [Rentenversicherungsnummer](https://de.wikipedia.org/wiki/Versicherungsnummer)
 - [Versicherungsnummer](https://de.wikipedia.org/wiki/Versicherungsnummer#Österreich) in Österreich
 - [[AHV-Versichertennummer|AHV‐Nummer]] in der Schweiz 
-- UK National Insurance number
+- UK [National Insurance number](https://en.wikipedia.org/wiki/National_Insurance_number)
 - In Italien ist die Sozialversicherungsnummer identisch mit der Steuernummer (codice fiscale). Beispiel: MST MAX 90A01 A000A
