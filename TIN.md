@@ -4,3 +4,4 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
 - [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
+- [[BRASILIEN Cadastro de Pessoas Físicas (CPF)|CPF]]
