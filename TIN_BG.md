@@ -6,8 +6,7 @@ siehe [Wikipedia (bg)](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0
 Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziffernfolge als einheitliche Bürgernummer (EGN). Diese persönlichen Identifikationsnummern sind auf amtlichen bulgarischen Identitätsnachweisen (Pass, Personalausweis, Führerschein) angeführt. 
 
 #### Abkürzungen
-- ЕГН : Numéro National
-- NRN° : National Register Numéro 
+- ЕГН : Едѝнният грàждански нòмер
 
 #### Aufbau
 
