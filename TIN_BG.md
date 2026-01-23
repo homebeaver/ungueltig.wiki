@@ -11,7 +11,9 @@ Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziff
 
 #### Aufbau
 
-Die ersten 6 Ziffern sind JJ.MM.DD des Geburtsdatums. Das kann unvollständig sein (Beispiel: `40 00 00 955-79` oder `00 00 01 003-64`). Die folgenden 3 Positionen bilden den täglichen Geburtszähler, wobei die Zahl für Frauen gerade und für Männer ungerade ist. Die zweistellige Prüfziffer ist eine Zahl zwischen 01 und 97.
+Die ersten sechs Ziffern entsprechen dem Geburtsdatum (JJMMTT). Da nur zwei Ziffern für das Geburtsjahr vorgesehen sind, können diese Jahre aus verschiedenen Jahrhunderten repräsentieren; beispielsweise kann 08 sowohl für 1908 als auch für 2008 stehen. Um das Datum eindeutig zu bestimmen, wird der Monat anders kodiert. Er wird nur für die Jahre von 1900 bis 1999 mit seinen Ziffern dargestellt. Für andere Jahre wird der Monat wie folgt kodiert:
+- Für alle, die vor dem 1. Januar 1900 geboren wurden, wird die Zahl 20 zum Monat addiert.
+- Für alle, die nach dem 31. Dezember 1999 bis zum 31. Dezember 2099 geboren wurden, wird die Zahl 40 zum Monat addiert.
 
 Gebräuchlich sind die folgenden Schreibweisen:
 
