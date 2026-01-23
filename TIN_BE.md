@@ -7,6 +7,7 @@ Die von Belgien vergebenen TINs sind auf amtlichen Identitätsnachweisen angefü
 
 #### Abkürzungen
 - NN : Numéro National
+- NRN° : National Register Numéro 
 
 #### Aufbau
 https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png
