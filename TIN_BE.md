@@ -10,9 +10,8 @@ Die von Belgien vergebenen TINs sind auf amtlichen Identitätsnachweisen angefü
 - NRN° : National Register Numéro 
 
 #### Aufbau
-https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png
 
-Die ersten 6 Ziffern sind JJ.MM.DD des Geburtsdatums. Das kann unvollständig sein (Beispiel: `40 00 00 955-79` oder `00 00 01 003-64`). Die folgenden 3 Positionen bilden den täglichen Geburtszähler. Die zweistellige Prüfziffer ist eine Zahl zwischen 01 und 97.
+Die ersten 6 Ziffern sind JJ.MM.DD des Geburtsdatums. Das kann unvollständig sein (Beispiel: `40 00 00 955-79` oder `00 00 01 003-64`). Die folgenden 3 Positionen bilden den täglichen Geburtszähler, wobei die Zahl für Frauen gerade und für Männer ungerade ist. Die zweistellige Prüfziffer ist eine Zahl zwischen 01 und 97.
 
 Gebräuchlich sind die folgenden Schreibweisen:
 
@@ -30,7 +29,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 - `17 07 30 033 84`
 
 #### Prüfzeichensystem
-Das verwendete [[Luhn]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
