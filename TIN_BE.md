@@ -1,0 +1,31 @@
+<!--- ### TIN_BE --->
+
+### BELGIEN Numéro National (NN)
+siehe [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_registre_national).
+
+Die von Belgien vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei natürlichen Personen entspricht die TIN der „Numéro National (NN)“, die bei der Eintragung einer Person in das nationale Register natürlicher Personen zugewiesen wird. Diese Identifikationsnummer besteht aus 11 Ziffern. Sie dient zur eindeutigen Identifizierung jeder gemeldeten Person.
+
+#### Abkürzungen
+- NN : Numéro National
+
+#### Aufbau
+https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png
+
+Die ersten 6 Ziffern sind JJ.MM.DD des Geburtsdatums. Das kann unvollständig sein (Beispiel: 40 00 00 955-79 oder 00 00 01 003-64). Die folgenden 3 Positionen bilden den täglichen Geburtszähler. Die zweistellige Prüfziffer ist eine Zahl zwischen 01 und 97.
+
+Gebräuchlich sind die folgenden Schreibweisen:
+
+- JJ MM TT 999-97
+- JJ.MM.TT-999.97
+- JJMMTT99997
+
+#### Beispiele
+
+- `95.02.28-998.74` : aus https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png
+
+#### Prüfzeichensystem
+Das verwendete [[Luhn]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+#### Quellen
+- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
