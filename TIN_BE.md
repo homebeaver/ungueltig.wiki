@@ -29,7 +29,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 - `17 07 30 033 84`
 
 #### Prüfzeichensystem
-Das verwendete Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Die verwendete Variante des [[MOD 97-10]] Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BE]] berechnet.
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
