@@ -16,6 +16,9 @@ Die ersten sechs Ziffern entsprechen dem Geburtsdatum (JJMMTT). Da nur zwei Ziff
 
 Die nächsten drei Ziffern ( siebte , achte und neunte ) geben Auskunft über die Region in Bulgarien und die Geburtenreihenfolge, wobei die siebte und achte Ziffer je nach Region zufällig generiert werden und die neunte Ziffer für einen Jungen gerade und für ein Mädchen ungerade ist. 
 
+Die zehnte Ziffer ist eine Prüfziffer und wird nach folgendem Algorithmus berechnet:
+
+
 Gebräuchlich sind die folgenden Schreibweisen:
 
 - JJ MM TT 999 97
