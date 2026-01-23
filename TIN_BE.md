@@ -17,7 +17,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 
 - JJ MM TT 999 97
 - JJ MM TT 999-97
-- JJ.MM.TT-999.97
+- JJ.MM.TT-999.97 : diese Schreibweise wird im Pers.Ausweis benutzt
 - JJMMTT99997
 
 #### Beispiele
