@@ -6,7 +6,7 @@ siehe [Wikipedia (bg)](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0
 Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziffernfolge als einheitliche Bürgernummer (EGN). Diese persönlichen Identifikationsnummern sind auf amtlichen bulgarischen Identitätsnachweisen (Pass, Personalausweis, Führerschein) angeführt. 
 
 #### Abkürzungen
-- NN : Numéro National
+- ЕГН : Numéro National
 - NRN° : National Register Numéro 
 
 #### Aufbau
@@ -14,6 +14,8 @@ Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziff
 Die ersten sechs Ziffern entsprechen dem Geburtsdatum (JJMMTT). Da nur zwei Ziffern für das Geburtsjahr vorgesehen sind, können diese Jahre aus verschiedenen Jahrhunderten repräsentieren; beispielsweise kann 08 sowohl für 1908 als auch für 2008 stehen. Um das Datum eindeutig zu bestimmen, wird der Monat anders kodiert. Er wird nur für die Jahre von 1900 bis 1999 mit seinen Ziffern dargestellt. Für andere Jahre wird der Monat wie folgt kodiert:
 - Für alle, die vor dem 1. Januar 1900 geboren wurden, wird die Zahl 20 zum Monat addiert.
 - Für alle, die nach dem 31. Dezember 1999 bis zum 31. Dezember 2099 geboren wurden, wird die Zahl 40 zum Monat addiert.
+
+Die nächsten drei Ziffern ( siebte , achte und neunte ) geben Auskunft über die Region in Bulgarien und die Geburtenreihenfolge, wobei die siebte und achte Ziffer je nach Region zufällig generiert werden und die neunte Ziffer für einen Jungen gerade und für ein Mädchen ungerade ist. 
 
 Gebräuchlich sind die folgenden Schreibweisen:
 
