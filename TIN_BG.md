@@ -3,7 +3,7 @@
 ### BULGARIEN Einheitliche Personenkennziffer ЕГН
 siehe [Wikipedia (bg)](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80).
 
-Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet die Einheitliche Bürgernummer (UCN) als Persönliche Identifikationsnummer (TIN). Die Persönlichen Identifikationsnummern sind auf den amtlichen bulgarischen Identitätsnachweisen (Pass, Personalausweis, Führerschein) angeführt. 
+Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziffernfolge als einheitliche Bürgernummer (EGN). Diese persönlichen Identifikationsnummern sind auf amtlichen bulgarischen Identitätsnachweisen (Pass, Personalausweis, Führerschein) angeführt. 
 
 #### Abkürzungen
 - NN : Numéro National
