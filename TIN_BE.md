@@ -25,6 +25,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 
 - `95.02.28-998.74` : aus https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png
 - `85 07 30 033 28`
+- `17 07 30 033 84`
 
 #### Prüfzeichensystem
 Das verwendete [[Luhn]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
