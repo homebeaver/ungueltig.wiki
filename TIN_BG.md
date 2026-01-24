@@ -18,7 +18,9 @@ Die nächsten drei Ziffern ( siebte , achte und neunte ) geben Auskunft über di
 
 Die zehnte Ziffer ist eine Prüfziffer und wird nach folgendem Algorithmus berechnet:
 
-TODO
+1. Die ersten neun Ziffern werden jeweils mit ihrem entsprechenden Gewicht aus der Gewichtstabelle multipliziert und die Ergebnisse werden addiert;
+2. Der resultierende Betrag wird durch 11 geteilt, wobei ein Rest verbleibt;
+3. Ist der Rest der Endrechnung (Punkt 2 unten) kleiner als 10, so wird er als Prüfziffer verwendet; ist er 0 oder 10, so ist die Prüfziffer 0.
 
 #### Beispiele
 
