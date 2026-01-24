@@ -28,7 +28,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 
 #### Beispiele
 
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/1f/New_Belgian_ID_%282021%29_%28front%29.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bulgarian_identity_card_02.jpg/500px-Bulgarian_identity_card_02.jpg)
 
 - `95.02.28-998.74` : siehe Bild oben 
 - `85 07 30 033 28`
