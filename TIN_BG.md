@@ -26,8 +26,8 @@ Die zehnte Ziffer ist eine Prüfziffer und wird nach folgendem Algorithmus berec
 
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bulgarian_identity_card_02.jpg/500px-Bulgarian_identity_card_02.jpg)
 
-- `95.02.28-998.74` : siehe Bild oben 
-- `85 07 30 033 28`
+- `9508.28-998.74` : siehe Bild oben 
+- `0011113966` ist die persönliche Identifikationsnummer eines Mannes, der am 11. November 1900 in der Region Pleven geboren wurde und der erste Junge war, der an diesem Tag und in dieser Region geboren wurde;
 - `17 07 30 033 84`
 
 #### Prüfzeichensystem
