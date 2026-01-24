@@ -18,13 +18,7 @@ Die nächsten drei Ziffern ( siebte , achte und neunte ) geben Auskunft über di
 
 Die zehnte Ziffer ist eine Prüfziffer und wird nach folgendem Algorithmus berechnet:
 
-
-Gebräuchlich sind die folgenden Schreibweisen:
-
-- JJ MM TT 999 97
-- JJ MM TT 999-97
-- JJ.MM.TT-999.97 : diese Schreibweise wird im Pers.Ausweis benutzt
-- JJMMTT99997
+TODO
 
 #### Beispiele
 
