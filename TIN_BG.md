@@ -7,6 +7,7 @@ Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziff
 
 #### Abkürzungen
 - EGN = ЕГН : Единният Граждански Номер (ЕГН) (einheitliche Zivilnummer)
+- NRA : National Revenue Agency
 
 #### Aufbau
 
