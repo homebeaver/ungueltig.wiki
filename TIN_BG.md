@@ -26,9 +26,9 @@ Die zehnte Ziffer ist eine Prüfziffer und wird nach folgendem Algorithmus berec
 
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bulgarian_identity_card_02.jpg/500px-Bulgarian_identity_card_02.jpg)
 
-- `9508.28-998.74` : siehe Bild oben 
+- `9508010133` : siehe Bild oben (ungültig)
 - `0011113966` ist die persönliche Identifikationsnummer eines Mannes, der am 11. November 1900 in der Region Pleven geboren wurde und der erste Junge war, der an diesem Tag und in dieser Region geboren wurde;
-- `17 07 30 033 84`
+- `0847038794` persönliche Identifikationsnummer einer Frau, die am 3. Juli 2008 in der Region Schumen geboren wurde und das vierte Mädchen ist, das an diesem Tag und in dieser Region geboren wurde.
 
 #### Prüfzeichensystem
 Die verwendete Variante des [[MOD 97-10]] Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BE]] berechnet.
