@@ -26,7 +26,7 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 
 - `211271-426U` : siehe oben (ungültige PZ)
 - `131052-308T` : aus wikipedia
-- `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
+- `720310-1212` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
 #### Prüfzeichensystem
 Das verwendete modulus-31 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
