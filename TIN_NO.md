@@ -6,9 +6,7 @@ Schweden ( personnummer ), Norwegen ( fødselsnummer ), Dänemark ( personnummer
 ### NORWEGEN fødselsnummer
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
 
-Schweden unterscheidet zwischen zwei Arten von TINs für natürliche Personen:  
-- Persönliche Identitätsnummern (personnummer) für Personen, die in Schweden gemeldet sind oder waren und  
-- Koordinierungsnummern (samordningsnummer) für Personen, die nicht in Schweden gemeldet sind oder waren. 
+Ab 2032 wird sich dies in NO ändern
 
 #### Abkürzungen
 
