@@ -11,15 +11,12 @@ Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angef�
 #### Aufbau
 
 eleven characters of the form DDMMYYCZZZQ, where DDMMYY is the day, month and year of birth, C the century sign, ZZZ the individual number and Q the control character (checksum).
-`JJMMTTOOPC` : wobei JJ die letzten beiden Ziffern des Geburtsjahres (00 bis 99) sind;
 
-`MM` der Geburtsmonat (01 bis 12) (bzw. MM+20 vor 1900 oder MM+40 von 2000 bis 2099);
-
-`TT` der Tag der Geburt (01 bis 31);
-
-`OOP` eine separate Nummer für die Geburtenfolge nach Bezirk (Region) und Geschlecht (P – gerade Zahl für einen Mann oder ungerade für eine Frau) (000 bis 999);
-
-`K` eine Prüfziffer, die als gewichtete Summe der verbleibenden neun Ziffern, reduziert modulo 11, berechnet wird.
+- `DDMMYYCZZZQ` : elf Zeichen 
+- `DDMMYY` der Geburtstag 
+- `C` Zeichen für Jahrhundert 
+- `ZZZ` individuelle Nummer 
+- `Q` Prüfzeichen, die als gewichtete Summe der verbleibenden neun Ziffern, reduziert modulo 11, berechnet wird.
 
 Die ersten sechs Ziffern entsprechen dem Geburtsdatum `JJMMTT`. Da nur zwei Ziffern für das Geburtsjahr vorgesehen sind, können diese Jahre aus verschiedenen Jahrhunderten repräsentieren; beispielsweise kann 08 sowohl für 1908 als auch für 2008 stehen. Um das Datum eindeutig zu bestimmen, wird der Monat anders kodiert. Er wird nur für die Jahre von 1900 bis 1999 mit seinen Ziffern dargestellt. Für andere Jahre wird der Monat wie folgt kodiert:
 - Für alle, die vor dem 1. Januar 1900 geboren wurden, wird die Zahl 20 zum Monat addiert.
