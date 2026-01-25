@@ -6,7 +6,7 @@ siehe [Wikipedia](https://en.wikipedia.org/wiki/National_identification_number#F
 Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich um die finnische Sozialversicherungsnummer, die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
 
 #### Abkürzungen
-- hetu
+- HETU : HEnkilöTUnnus 
 
 #### Aufbau
 
@@ -29,8 +29,9 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 - `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
 #### Prüfzeichensystem
-Das verwendete Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BG]] berechnet.
+Das verwendete modulus-31 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#moduli-31
