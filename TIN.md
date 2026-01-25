@@ -3,6 +3,7 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
+- [[FINLAND henkilötunnus (hetu)|TIN_FI]]
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
 - [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
 - [[BRASILIEN Cadastro de Pessoas Físicas (CPF)|CPF]]
