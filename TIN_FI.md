@@ -6,11 +6,11 @@ siehe [Wikipedia](https://en.wikipedia.org/wiki/National_identification_number#F
 Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich um die finnische Sozialversicherungsnummer, die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
 
 #### Abkürzungen
-- EGN = ЕГН : Единният Граждански Номер (ЕГН) (einheitliche Zivilnummer)
-- NRA : National Revenue Agency
+- hetu
 
 #### Aufbau
 
+eleven characters of the form DDMMYYCZZZQ, where DDMMYY is the day, month and year of birth, C the century sign, ZZZ the individual number and Q the control character (checksum).
 `JJMMTTOOPC` : wobei JJ die letzten beiden Ziffern des Geburtsjahres (00 bis 99) sind;
 
 `MM` der Geburtsmonat (01 bis 12) (bzw. MM+20 vor 1900 oder MM+40 von 2000 bis 2099);
