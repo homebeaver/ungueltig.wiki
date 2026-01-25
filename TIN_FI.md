@@ -21,7 +21,7 @@ Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angef�
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bulgarian_identity_card_02.jpg/500px-Bulgarian_identity_card_02.jpg)
 
 - `131052-308T` : aus wikipedia
-- `0011113966` ist die persönliche Identifikationsnummer eines Mannes, der am 11. November 1900 in der Region Pleven geboren wurde und der erste Junge war, der an diesem Tag und in dieser Region geboren wurde;
+- `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 - `0847038794` persönliche Identifikationsnummer einer Frau, die am 3. Juli 2008 in der Region Schumen geboren wurde und das vierte Mädchen ist, das an diesem Tag und in dieser Region geboren wurde.
 
 #### Prüfzeichensystem
