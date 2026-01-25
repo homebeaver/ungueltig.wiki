@@ -1,7 +1,7 @@
 <!--- ### TIN_FI --->
 
 ### FINLAND Suomalainen henkilötunnus (HETU)
-siehe [Wikipedia](https://en.wikipedia.org/wiki/National_identification_number#Finland).
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Finland).
 
 Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich um die finnische Sozialversicherungsnummer, die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
 
@@ -13,7 +13,7 @@ Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angef�
 - `DDMMYYCZZZQ` : elf Zeichen 
 - `DDMMYY` der Geburtstag 
 - `C` Zeichen für Jahrhundert 
-- `ZZZ` individuelle Nummer, gerade für weiblich
+- `ZZZ` individuelle Nummer, gerade für weiblich. Die Nummer liegt zwischen 002 und 899, Die Zahlen von 900 bis 999 werden für temporäre Personenkennziffern verwendet
 - `Q` Prüfzeichen, nach dem modulo 31 Verfahren berechnet
 
 #### Beispiele
