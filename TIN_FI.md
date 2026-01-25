@@ -24,7 +24,7 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
 
-- `211271-426U` : siehe oben
+- `211271-426U` : siehe oben (ungültige PZ)
 - `131052-308T` : aus wikipedia
 - `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
