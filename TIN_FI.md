@@ -17,12 +17,16 @@ Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angef�
 - `Q` Prüfzeichen, nach dem modulo 31 Verfahren berechnet
 
 #### Beispiele
-
+Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
+- Personalausweis (Henkilökortti / Identitetskort)
+- Reisepass (Passi / Pass)
+- Führerschein (Ajokortti-Körkort)
+ 
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
 
+- `211271-426U` : siehe oben
 - `131052-308T` : aus wikipedia
 - `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
-- `0847038794` persönliche Identifikationsnummer einer Frau, die am 3. Juli 2008 in der Region Schumen geboren wurde und das vierte Mädchen ist, das an diesem Tag und in dieser Region geboren wurde.
 
 #### Prüfzeichensystem
 Das verwendete Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BG]] berechnet.
