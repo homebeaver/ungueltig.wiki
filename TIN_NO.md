@@ -13,10 +13,11 @@ Schweden unterscheidet zwischen zwei Arten von TINs für natürliche Personen:
 #### Abkürzungen
 
 #### Aufbau
-- `YYMMDD-ZZGP` : zehn Zeichen 
-- `YYMMDD` der Geburtstag 
+Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
+- `DDMMYYZZGPP` : zehn Zeichen 
+- `DDMMZZ` der Geburtstag 
 - `ZZG` individuelle Nummer, gerade für weiblich
-- `P` Prüfzeichen, nach dem [[LUHN]] Verfahren berechnet
+- `PP` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
 #### Beispiele
 Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
