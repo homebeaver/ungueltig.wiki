@@ -10,3 +10,4 @@
 - UK [National Insurance number](https://en.wikipedia.org/wiki/National_Insurance_number)
 - [Personal Public Service Number](https://en.wikipedia.org/wiki/Personal_Public_Service_Number) in Irland
 - In Italien ist die Sozialversicherungsnummer identisch mit der Steuernummer (codice fiscale). Beispiel: MST MAX 90A01 A000A
+- die [[Suomalainen henkilötunnus (HETU)|TIN_FI]] in Finnland war ursprünglich eine Sozialversicherungsnummer
