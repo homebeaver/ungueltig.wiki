@@ -33,4 +33,4 @@ Das verwendete [[LUHN]] Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
-- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#moduli-31
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#pnr
