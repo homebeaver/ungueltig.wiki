@@ -1,7 +1,7 @@
 <!--- ### TIN_FI --->
 
 ### FINLAND Suomalainen henkilötunnus (HETU)
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Finland).
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Finland) oder [Wikipedia (fi)](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 
 Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich um die finnische Sozialversicherungsnummer, die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
 
