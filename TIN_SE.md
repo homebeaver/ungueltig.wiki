@@ -21,11 +21,11 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 - Personalausweis (Nationellt Id-Kort)
 - Führerschein (Körkort Sverige)
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/4/42/Svensk_pass_biodatakort.png)
 
-- `211271-426U` : siehe oben (ungültige PZ)
-- `131052-308T` : aus wikipedia
-- `720310-1212` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
+- `820821-2384` : siehe oben
+- `870314-2391` : 
+- `720310-1212` ist die persönliche Identifikationsnummer eines Mannes, die am 10. März 1972 geboren wurde 
 
 #### Prüfzeichensystem
 Das verwendete [[LUHN}} Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
