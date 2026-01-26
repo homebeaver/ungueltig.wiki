@@ -28,6 +28,7 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
 
 - `230456 12345` : siehe oben
 - `020161 26007` : [matematikk.org](https://web.archive.org/web/20070815200826/http://www.matematikk.org/pub/mattetekst/Persnr/)
+- `091285 17526` : teppo
 
 #### Prüfzeichensystem
 Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
