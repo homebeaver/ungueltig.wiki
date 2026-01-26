@@ -25,11 +25,11 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
 
 - `211271-426U` : siehe oben (ungültige PZ)
-- `131052-308T` : aus wikipedia
+- `44051401458` : aus wikipedia
 - `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
 #### Prüfzeichensystem
-Das verwendete modulus-31 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD10-1379 wie [[VATI N_HU]] Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
