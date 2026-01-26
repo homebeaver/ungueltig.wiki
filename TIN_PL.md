@@ -29,7 +29,7 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 - `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
 #### Prüfzeichensystem
-Das verwendete MOD10-1379 wie [[VATI N_HU]] Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD-10#9731]] Verfahren (wie in [[VATIN_HU]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
