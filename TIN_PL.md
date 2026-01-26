@@ -23,11 +23,11 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/11/PL_Passport_data_page_2018_series.jpg)
 
 - `81010200131` : siehe oben (ungültige PZ, sollte 4 sein)
-- `44051401458` : aus wikipedia
-- `26083006995` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
+- `44051401458`, `55030101193`, `55030101230`: aus wikipedia
+- `26083006995` ist die persönliche Identifikationsnummer eines Mannes, die am 30. Augus 1926 geboren wurde 
 
 #### Prüfzeichensystem
-Das verwendete [[MOD-10#9731]] Verfahren (wie in [[VATIN_HU]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD-10#9731]] Verfahren (ähnlich in [[VATIN_HU]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
