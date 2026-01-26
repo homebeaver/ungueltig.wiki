@@ -22,7 +22,7 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/11/PL_Passport_data_page_2018_series.jpg)
 
-- `81010200131` : siehe oben (ungültige PZ ?)
+- `81010200131` : siehe oben (ungültige PZ, sollte 4 sein)
 - `44051401458` : aus wikipedia
 - `26083006995` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
