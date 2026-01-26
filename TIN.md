@@ -6,7 +6,9 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
 - [[FINNLAND henkilötunnus (HETU)|TIN_FI]]
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
-- [[POLEN PESEL|TIN_PL]]
+- [[POLEN Numer PESEL|TIN_PL]]
 - [[SCHWEDEN personnummer|TIN_SE]]
 - [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
+
+Nicht EU:
 - [[BRASILIEN Cadastro de Pessoas Físicas (CPF)|CPF]]
