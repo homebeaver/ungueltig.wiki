@@ -27,11 +27,10 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
 - `230456 12345` : siehe oben
-- `870314-2391` : 
-- `720310-1212` ist die persönliche Identifikationsnummer eines Mannes, die am 10. März 1972 geboren wurde 
+- `020161 26007` : [matematikk.org](https://web.archive.org/web/20070815200826/http://www.matematikk.org/pub/mattetekst/Persnr/)
 
 #### Prüfzeichensystem
-Das verwendete [[LUHN]] Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
