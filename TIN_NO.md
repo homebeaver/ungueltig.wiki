@@ -24,7 +24,7 @@ k2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 
 #### Beispiele
 Die TIN findet man auf der Rückseite vom Personalausweis: 
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/12/Norwegian_national_identity_card_%28back%29.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
 - `230456 12345` : siehe oben
 - `870314-2391` : 
