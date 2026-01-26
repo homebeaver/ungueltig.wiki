@@ -22,14 +22,11 @@ k1 = 11 - ((3  × d1 + 7 ×  d2 + 6 ×  m1 + 1  × m2 + 8  × y1 + 9 ×  y2 + 4 
 k2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 ×  z1 + 4 ×  z2 + 3 ×  g3 + 2 ×  k1 ) mod 11).
 
 #### Beispiele
-Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
-- Reisepass
-- Personalausweis (Nationellt Id-Kort)
-- Führerschein (Körkort Sverige)
+Die TIN findet man auf der Rückseite vom Personalausweis: 
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/4/42/Svensk_pass_biodatakort.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/12/Norwegian_national_identity_card_%28back%29.png)
 
-- `820821-2384` : siehe oben
+- `230456 12345` : siehe oben
 - `870314-2391` : 
 - `720310-1212` ist die persönliche Identifikationsnummer eines Mannes, die am 10. März 1972 geboren wurde 
 
