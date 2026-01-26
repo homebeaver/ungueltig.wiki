@@ -11,4 +11,5 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
 
 Nicht EU:
+- [[NORWEGEN fødselsnummer|TIN_NO]]
 - [[BRASILIEN Cadastro de Pessoas Físicas (CPF)|CPF]]
