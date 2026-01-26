@@ -10,23 +10,21 @@ Per 1.09.2011 erkennt Polen die elfstellige PESEL-Nummer, die natürlichen Perso
 
 #### Aufbau
 
-- `DDMMYYCZZZQ` : elf Zeichen 
-- `DDMMYY` der Geburtstag 
-- `C` Zeichen für Jahrhundert 
-- `ZZZ` individuelle Nummer, gerade für weiblich. Die Nummer liegt zwischen 002 und 899, Die Zahlen von 900 bis 999 werden für temporäre Personenkennziffern verwendet
-- `Q` Prüfzeichen, nach dem modulo 31 Verfahren berechnet
+- `YYMMDDZZZGP` : elf Zeichen 
+- `YYMMDD` der Geburtstag, das Jahrhundert wird im Monat kodiert
+- `ZZZG` individuelle Nummer, gerade für weiblich.
+- `P` Prüfzeichen, nach dem [[MOD-10#9731]] Verfahren berechnet
 
 #### Beispiele
 Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
 - Reisepass
 - Personalausweis
-- Führerschein (Ajokortti-Körkort)
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/1/11/PL_Passport_data_page_2018_series.jpg)
 
-- `211271-426U` : siehe oben (ungültige PZ)
+- `81010200131` : siehe oben (ungültige PZ ?)
 - `44051401458` : aus wikipedia
-- `120464-126J` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
+- `26083006995` ist die persönliche Identifikationsnummer einer Frau, die am 12. April 1964 geboren wurde 
 
 #### Prüfzeichensystem
 Das verwendete [[MOD-10#9731]] Verfahren (wie in [[VATIN_HU]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
