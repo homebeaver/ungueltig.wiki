@@ -45,7 +45,7 @@ Dieses Verfahren wird für [[ABA RTN]] und in [[ESTLAND Käibemaksukohustuslase 
 
 #### 9731
 
-Dieses Verfahren wird für [[UNGARN közösségi adószám|VATIN_HU]] verwendet.
+Dieses Verfahren wird für [[UNGARN közösségi adószám|VATIN_HU]] und für [[TIN_PL]] verwendet.
 
 #### Erweiterung auf Buchstaben 
 Neben Ziffern kann man auch Buchstaben zulassen.
