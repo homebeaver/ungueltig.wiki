@@ -1,9 +1,9 @@
 <!--- ### TIN_PL --->
 
-### POLEN Nummer PESEL
+### POLEN Numer PESEL
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Poland) oder [Wikipedia (pl)](https://pl.wikipedia.org/wiki/PESEL)
 
-Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich ursprünglich um die finnische Sozialversicherungsnummer (sotu), die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
+Per 1.09.2011 erkennt Polen die elfstellige PESEL-Nummer, die natürlichen Personen zugewiesen wird, als Steuer-Identifikationsnummer an. 
 
 #### Abkürzungen
 - PESEL : Powszechny Elektroniczny System Ewidencji Ludności 
@@ -18,8 +18,8 @@ Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angef�
 
 #### Beispiele
 Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
-- Personalausweis (Henkilökortti / Identitetskort)
-- Reisepass (Passi / Pass)
+- Reisepass
+- Personalausweis
 - Führerschein (Ajokortti-Körkort)
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/2/24/Finland_biodata.png)
