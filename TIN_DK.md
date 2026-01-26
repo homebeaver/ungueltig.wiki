@@ -1,28 +1,33 @@
 <!--- ### TIN_DK --->
 
-Schweden ( personnummer ), Norwegen ( fødselsnummer ), Dänemark ( personnummer oder CPR-nummer ), Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
+Dänemark ( personnummer oder CPR-nummer ) - In the 1980s, the electronic system was exported to Kuwait, Jamaica, Malaysia, Thailand, Romania, Cyprus, Estonia, Latvia, Slovakia, and Saint Petersburg.
+
+Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
 
 
 ### DÄNEMARK CPR-nummer
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
 
-Im Rahmen des dänischen CPR-Systems wird jeder Person eine Bürgerregistrierungsnummer zugewiesen, die den Steuerbehörden zufolge zur Abwicklung ihrer steuerlichen Angelegenheiten benötigt wird.
+Im Rahmen des dänischen CPR-Systems wird jeder Person eine 10-stellige Bürgerregistrierungsnummer zugewiesen, die den Steuerbehörden zufolge zur Abwicklung ihrer steuerlichen Angelegenheiten benötigt wird.
 
 #### Abkürzungen
 
+CPR : Det Centrale PersonRegister
+
 #### Aufbau
 Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
-- `DDMMYYZZGPP` : zehn Zeichen 
+- `DDMMYY-CSSP` : zehn Zeichen 
 - `DDMMYY` der Geburtstag 
 - `ZZG` individuelle Nummer, gerade für weiblich
-- `PP` Prüfzeichen, nach einem mod-11 Verfahren berechnet
+- `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
-k1 = 11 - ((3  × d1 + 7 ×  d2 + 6 ×  m1 + 1  × m2 + 8  × y1 + 9 ×  y2 + 4 ×  z1 + 5 ×  z2 + 2 ×  g3 ) mod 11)
-
-k2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 ×  z1 + 4 ×  z2 + 3 ×  g3 + 2 ×  k1 ) mod 11).
+4x1 + 3x2 + 2x3 + 7x4 + 6x5 + 5x6 + 4x7 + 3x8 + 2x9 + x10 ≡ 0 (mod 11)
 
 #### Beispiele
-Die TIN findet man auf der Rückseite vom Personalausweis: 
+Die CPR-Nummer (TIN) ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
+- Reisepass (Pas)
+- Krankenversicherungskarte (Sundhedskort) 
+- Führerschein (Kørekort) 
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
