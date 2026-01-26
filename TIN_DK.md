@@ -6,7 +6,7 @@ Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenum
 
 
 ### DÄNEMARK CPR-nummer
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [CPR-nummer (da)](https://da.wikipedia.org/wiki/CPR-nummer)
 
 Im Rahmen des dänischen CPR-Systems wird jeder Person eine 10-stellige Bürgerregistrierungsnummer zugewiesen, die den Steuerbehörden zufolge zur Abwicklung ihrer steuerlichen Angelegenheiten benötigt wird.
 
@@ -16,7 +16,7 @@ CPR : Det Centrale PersonRegister
 
 #### Aufbau
 Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
-- `DDMMYY-CSSP` : zehn Zeichen 
+- `DDMMYY-CSSP` : zehn Zeichen, der Bindestrich ist optional
 - `DDMMYY` der Geburtstag 
 - `ZZG` individuelle Nummer, gerade für weiblich
 - `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
@@ -31,7 +31,7 @@ Die CPR-Nummer (TIN) ist auf den folgenden amtlichen Identitätsnachweisen angef
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
-- `230456 12345` : siehe oben
+- `311279-1234` : ??? wiki (de)
 - `020161 26007` : [matematikk.org](https://web.archive.org/web/20070815200826/http://www.matematikk.org/pub/mattetekst/Persnr/)
 - `091285 17526` : teppo
 
