@@ -4,6 +4,7 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
 - [[BULGARIEN einheitliche Zivilnummer ЕГН|TIN_BG]]
 - [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
+- [[DÄNEMARK CPR-nummer|TIN_DK]]
 - [[FINNLAND henkilötunnus (HETU)|TIN_FI]]
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
 - [[POLEN Numer PESEL|TIN_PL]]
