@@ -12,7 +12,7 @@ Im Rahmen des dänischen CPR-Systems wird jeder Person eine 10-stellige Bürgerr
 
 #### Abkürzungen
 
-CPR : Det Centrale PersonRegister
+CPR : det Centrale PersonRegister
 
 #### Aufbau
 Eine CPR-nummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
