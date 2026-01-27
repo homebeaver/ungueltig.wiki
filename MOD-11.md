@@ -41,7 +41,7 @@ Die Ziffern der Gewichte werden von links nach rechts angegeben: $${ G_8 = 2 , G
 #### 234567
 Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
 
-Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer|VATIN_DK]] bzw. [[CPR-nummer|TIN_DK]] verwendet.
+Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer|VATIN_DK]] bzw. [[CPR-nummer|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
 
 <!-- 
 #### 7,9,10,5,8,4,2
