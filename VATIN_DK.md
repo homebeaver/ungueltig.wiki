@@ -12,7 +12,7 @@ Die däniche VATIN hat keine Prüfziffer. Denn sie ist immer 0 und kann daher we
 
 #### Beispiele
 - DK `58233528` : gültig aus [dsv.com/Impressum](https://www.dsv.com/de-de/ueber-dsv/impressum)
-- DK `13585628` : gültig Brørup Boligforening aus [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZDK) 
+- DK `13585628` : gültig Brørup Boligforening aus [pruefziffernberechnung.de (archive)](https://web.archive.org/web/20250217065604/http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml) 
 - DK `88146328` : valide aus BMF_UID_Konstruktionsregeln, in VIES manchmal _Tangvejen 5 v/Arne Sørensen_
 - DK `13748136` : valide aus erhvervsstyrelsen.dk
 
