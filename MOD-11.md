@@ -33,11 +33,7 @@ Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnumme
 $${ G_i = i }$$ wird auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[SI|VATIN_SI]] verwendet.
 
 #### andere Gewichtungen 
-<!--
-#### 27654321 bzw. 4327654321
 
-Die Ziffern der Gewichte werden von links nach rechts angegeben: $${ G_8 = 2 , G_7 = 7 , \dots , G_1 = 1}$$, bzw. $${ G_10 = 4 , G_9 = 3 , G_8 = 2  , \dots , G_1 = 1}$$.
--->
 #### 234567
 Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
 
