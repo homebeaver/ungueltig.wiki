@@ -1,10 +1,5 @@
 <!--- ### TIN_DK --->
 
-Dänemark ( personnummer oder CPR-nummer ) - In the 1980s, the electronic system was exported to Kuwait, Jamaica, Malaysia, Thailand, Romania, Cyprus, Estonia, Latvia, Slovakia, and Saint Petersburg.
-
-Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
-
-
 ### DÄNEMARK CPR-nummer
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [CPR-nummer (da)](https://da.wikipedia.org/wiki/CPR-nummer)
 
