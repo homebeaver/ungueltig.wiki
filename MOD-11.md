@@ -43,7 +43,7 @@ Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G
 
 Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer|VATIN_DK]] bzw. [[CPR-nummer|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
 
-$${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \right) \space {mod} \space 11 = 0}$$
+$${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
 <!-- 
 #### 7,9,10,5,8,4,2
