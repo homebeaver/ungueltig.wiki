@@ -15,11 +15,8 @@ Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) 
 
 #### Abkürzungen
 
-CPR : det Centrale PersonRegister
-
 #### Aufbau
-Eine CPR-nummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
-- `DDMMYY-CZZG` : zehn Zeichen, der Bindestrich ist optional
+- `DDMMYY-CZZG` : 13 Ziffern 
 - `DDMMYY` der Geburtstag 
 - `CZZG` individuelle Nummer, gerade für weiblich, das Jahrhundert ist in der ersten Ziffer kodiert 
 - eine Prüfziffer gibt es nicht, da die gewichtete Summe immer durch 11 teilbar sein muss (PZ = 0 kann entfallen)
