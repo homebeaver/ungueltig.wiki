@@ -37,7 +37,7 @@ $${ G_i = i }$$ wird auch für [[VATIN]] in [[NL|VATIN_NL]], [[PT|VATIN_PT]], [[
 #### 234567
 Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
 
-Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer|VATIN_DK]] bzw. [[CPR-nummer|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
+Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]] bzw. [[CPR-nummer (TIN)|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
