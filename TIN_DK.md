@@ -16,15 +16,12 @@ Eine CPR-nummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind:
 - `CZZG` individuelle Nummer, gerade für weiblich, das Jahrhundert ist in der ersten Ziffer kodiert 
 - eine Prüfziffer gibt es nicht, da die gewichtete Summe immer durch 11 teilbar sein muss (PZ = 0 kann entfallen)
 
-4x1 + 3x2 + 2x3 + 7x4 + 6x5 + 5x6 + 4x7 + 3x8 + 2x9 + x10 ≡ 0 (mod 11)
-
-#### Beispiele
 Die CPR-Nummer (TIN) ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
 - Reisepass (Pas)
 - Krankenversicherungskarte (Sundhedskort) 
 - Führerschein (Kørekort) 
  
-
+#### Beispiele
 - `311279-1234` : ungültig 
 - `211062-5629` : Wikipedia 
 - `111111-1118` : 
