@@ -32,7 +32,7 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 - Reisepass
 - Personalausweis
  
-![ID-Card](https://commons.wikimedia.org/wiki/File:Latvia-ID_(Front).png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
 - `325035-11782` : siehe oben (ohne Geburtsdatum)
 - `290758-10403` : teppo
