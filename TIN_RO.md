@@ -5,20 +5,27 @@ Dänemark ( personnummer oder CPR-nummer ) - In the 1980s, the electronic system
 Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
 
 
-### RUMÄNIEN Codul de înregistrare fiscală
+### RUMÄNIEN Codul de înregistrare fiscală (CIF)
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
 
 Die rumänische Steuerverwaltung vergibt TINs, die nur auf amtlichen Steuerdokumenten aufgeführt sind und nur für steuerliche Zwecke verwendet werden können. Die TIN (Codul de înregistrare fiscală) wird auch für Personen ohne steuerlichen Wohnsitz in Rumänien vergeben und unterscheidet sich 
 von der Personenidentifikationsnummer (CNP). 
 
-Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) wird vom Innenministerium vergeben.
+Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) wird vom Innenministerium vergeben. CIF und CNP nutzen dasselbe Prüfzeichenvefahren.
 
 #### Abkürzungen
 - CIF : Codul de Inregistrare Fiscală
 - NIF : Număr de Identificare Fiscală
+- CNP : Cod Numeric Personal
 
 #### Aufbau
-- `ZZZZZZZZZZZZZ` : 13 Ziffern 
+- `ZZZZZZZZZZZZP` : 13 Ziffern 
+
+CNP:
+- `GYYMMDDZZ999P`
+- `G` : gender and century of birth (1/3/5/7 for male, 2/4/6/8 for female and 9 for foreign citizen)
+- `YYMMDD` : Geburtsdatum
+- `ZZ` : country zone (two digits, from 01 to 52, or 99)
 
 #### Beispiele
 
