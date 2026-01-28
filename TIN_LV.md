@@ -35,7 +35,9 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 ![Passport](https://upload.wikimedia.org/wikipedia/commons/e/e9/Romanian_passport_2024_model_datapage.jpg)
 
 - `290758-10403` : teppo
-
+- `111111-11410`
+- `121282-88882`
+- `161171-22345`
 
 #### Prüfzeichensystem
 Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet.
