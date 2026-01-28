@@ -1,10 +1,5 @@
 <!--- ### TIN_RO --->
 
-Dänemark ( personnummer oder CPR-nummer ) - In the 1980s, the electronic system was exported to Kuwait, Jamaica, Malaysia, Thailand, Romania, Cyprus, Estonia, Latvia, Slovakia, and Saint Petersburg.
-
-Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
-
-
 ### RUMÄNIEN Codul de înregistrare fiscală (CIF)
 siehe [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
 
