@@ -31,15 +31,11 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
  
 ![Passport](https://upload.wikimedia.org/wikipedia/commons/e/e9/Romanian_passport_2024_model_datapage.jpg)
 
-- `9000123456785` : gültig, 45 == București - [Sector 5](https://ro.wikipedia.org/wiki/Sectorul_5)
-- `2570120400241` : gültig, 40 == București
-- `1800101221144` : CNP (wikipedia), 22 == [Iași](https://ro.wikipedia.org/wiki/Jude%C8%9Bul_Ia%C8%99i)
-- `4800101017005` : CNP (Pass, siehe oben), 01 == Alba
-- `2570120400241` : CNP (aus Pass, in EU-TIN_by_country)
-- `2870212450080` : CNP (aus e-Pass, in EU-TIN_by_country)
+- `290758-10403` : teppo
+
 
 #### Prüfzeichensystem
-Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD-11-2 Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
