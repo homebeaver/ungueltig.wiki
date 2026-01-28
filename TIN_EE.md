@@ -1,7 +1,7 @@
 <!--- ### TIN_EE --->
 
 ### ESTLAND ???
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Estonia) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
 
 PZ an vorletzten Stelle 
 
