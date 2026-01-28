@@ -1,7 +1,7 @@
 <!--- ### TIN_LT --->
 
 ### LITAUEN asmens kodas
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Isikukood(et)](https://et.wikipedia.org/wiki/Isikukood)
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Asmens kodas(lt)](https://lt.wikipedia.org/wiki/Asmens_kodas)
 
 #### Abkürzungen
 
@@ -20,6 +20,7 @@ Die TIN ist auf amtlichen Identitätsnachweisen (Pass, Perso, Führerschein) ang
 - `49003111045` : siehe oben (PZ sollte 7 sein)
 - `46411231034` : 
 - `45911231023` : 
+- `33309240064` : wikipedia
 - `37107290014` : teppo
 
 #### Prüfzeichensystem
