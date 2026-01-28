@@ -32,8 +32,9 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 - Reisepass
 - Personalausweis
  
-![Passport](https://upload.wikimedia.org/wikipedia/commons/e/e9/Romanian_passport_2024_model_datapage.jpg)
+![ID-Card](https://commons.wikimedia.org/wiki/File:Latvia-ID_(Front).png)
 
+- `325035-11782` : siehe oben (ohne Geburtsdatum)
 - `290758-10403` : teppo
 - `111111-11410`
 - `121282-88882`
