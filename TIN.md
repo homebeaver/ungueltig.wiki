@@ -10,7 +10,7 @@ https://ec.europa.eu/taxation_customs/tin/#/tin-country
 - [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
 - [[LITAUEN asmens kodas|TIN_LT]]
 - [[POLEN Numer PESEL|TIN_PL]]
-- [[TIN_RO]]
+- [[RUMÄNIEN Codul de înregistrare fiscală (CIF)|TIN_RO]]
 - [[SCHWEDEN personnummer|TIN_SE]]
 - [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
 
