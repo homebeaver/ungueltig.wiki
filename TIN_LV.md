@@ -18,9 +18,11 @@ Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z mu
 - NMIN : nodokļu maksātāja identifikācijas numurs
 
 #### Aufbau
-- `DDMMYY-GNNNP` : 11 Ziffern 
+- `DDMMYY-CNNGP` : 11 Ziffern 
 - `DDMMYY` : Geburtsdatum 
-- `G` : Geschlecht und Jahrhundert kodiert 0..7
+- `C` : Jahrhundert kodiert 0..7
+- `NNG` : Seriennummer, die nach Geschlecht und Geburtsreihenfolge der Person vergeben wird 
+- `P` : Prüfziffer 
 
 #### Beispiele
 Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
