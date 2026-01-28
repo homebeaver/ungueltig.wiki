@@ -20,10 +20,9 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
 
 - `47101010033` : siehe oben
 - `47302200234` : specimen perso
-- `091285 17526` : teppo
 
 #### Prüfzeichensystem
-Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete zweistufige MOD-11 Verfahren (wie bei [[VATIN_LT]]!) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
