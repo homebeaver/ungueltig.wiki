@@ -35,6 +35,8 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 
 
 #### Prüfzeichensystem
+Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet.
+
 Das verwendete MOD-11-2 Verfahren ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
