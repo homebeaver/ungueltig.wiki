@@ -6,7 +6,7 @@ Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenum
 
 
 ### LETTLAND personas kods
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Isikukood(et)](https://et.wikipedia.org/wiki/Isikukood)
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
 
 
 
