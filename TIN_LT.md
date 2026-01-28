@@ -15,9 +15,10 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 #### Beispiele
 Die TIN ist auf amtlichen Identitätsnachweisen angeführt. 
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
+![Passport](https://upload.wikimedia.org/wikipedia/commons/8/89/LR_pasas_data_page.jpg)
 
-- `46411231034` : siehe oben
+- `49003111045` : siehe oben
+- `46411231034` : 
 - `37605030299` : wikipedia
 - `091285 17526` : teppo
 
