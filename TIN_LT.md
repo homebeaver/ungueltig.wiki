@@ -7,9 +7,9 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 
 #### Aufbau
 - `GYYMMDDSSSC` : elf Zeichen
-- `G` : the person's sex and century of birth
+- `G` = floor(year / 100) * 2 – 34 – gender
 - `YYMMDD` der Geburtstag 
-- `SSS` individuelle Nummer, gerade für weiblich
+- `SSS` individuelle Nummer
 - `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
 #### Beispiele
