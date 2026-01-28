@@ -29,10 +29,14 @@ CNP:
 
 #### Beispiele
 
+    Reisepass
+    Personalausweis
+
 - `9000123456785` : gültig 
 - `2570120400241` : gültig
 - `1800101221144` : CNP (wikipedia)
 - `2570120400241` : CNP (aus Pass, in EU-TIN_by_country)
+- `2870212450080` : CNP (aus e-Pass, in EU-TIN_by_country)
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
