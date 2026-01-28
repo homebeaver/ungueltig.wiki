@@ -25,7 +25,7 @@ CNP:
 - `GYYMMDDJJ999P`
 - `G` : gender and century of birth (1/3/5/7 for male, 2/4/6/8 for female and 9 for foreign citizen)
 - `YYMMDD` : Geburtsdatum
-- `JJ` : country zone (two digits, from 01 to 52, or 99), Landkreis oder Sektor, in dem die Person geboren wurde oder in der sie zum Zeitpunkt der Gewährung der CNP ansässig war oder wohnte
+- `JJ` : country zone (two digits, from 01 to 52, or 99), [Landkreis oder Sektor](https://ro.wikipedia.org/wiki/Cod_numeric_personal_(Rom%C3%A2nia)#JJ), in dem die Person geboren wurde oder in der sie zum Zeitpunkt der Gewährung der CNP ansässig war oder wohnte
 
 #### Beispiele
 Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
