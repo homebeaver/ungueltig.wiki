@@ -21,7 +21,7 @@ Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z mu
 - NMIN : nodokļu maksātāja identifikācijas numurs
 
 #### Aufbau
-- `DDMMYY-CNNGP` : 11 Ziffern 
+- `DDMMYYCNNGP` : 11 Ziffern, PIC Schreibwiese: `DDMMYY-CNNGP`
 - `DDMMYY` : Geburtsdatum, ab 1.7.2017 `32XXXX`
 - `C` : Jahrhundert kodiert 0..7
 - `NNG` : Seriennummer, die nach Geschlecht und Geburtsreihenfolge der Person vergeben wird 
@@ -34,11 +34,11 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
-- `325035-11782` : siehe oben (ohne Geburtsdatum)
-- `290758-10403` : teppo
-- `111111-11410`
-- `121282-88882`
-- `161171-22345`
+- `32503511782` : siehe oben (ohne Geburtsdatum)
+- `29075810403` : teppo
+- `11111111410`
+- `12128288882`
+- `16117122345`
 
 #### Prüfzeichensystem
 Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet.
