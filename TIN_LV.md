@@ -37,7 +37,6 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 - `32503511782` : siehe oben (ohne Geburtsdatum)
 - `29075810403` : teppo
 - `11111111410`
-- `16117122345`
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren (wie bei [[VATIN_LV]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
