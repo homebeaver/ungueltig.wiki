@@ -15,6 +15,7 @@ In Latvia the Personal Code (Latvian: personas kods) consists of 11 digits in fo
 Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z must equal to (1101-(1*A+6*B+3*C+7*D+9*E+10*F+5*X+8*G+4*H+2*I)) | Mod 11 | Mod 10.
 
 #### Abkürzungen
+- NMIN : nodokļu maksātāja identifikācijas numurs
 
 #### Aufbau
 - `DDMMYY-GNNNP` : 11 Ziffern 
