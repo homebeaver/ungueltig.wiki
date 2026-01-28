@@ -28,13 +28,16 @@ CNP:
 - `ZZ` : country zone (two digits, from 01 to 52, or 99)
 
 #### Beispiele
-
-    Reisepass
-    Personalausweis
+Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
+- Reisepass
+- Personalausweis
+ 
+![Passport](https://upload.wikimedia.org/wikipedia/commons/e/e9/Romanian_passport_2024_model_datapage.jpg)
 
 - `9000123456785` : gültig 
 - `2570120400241` : gültig
 - `1800101221144` : CNP (wikipedia)
+- `4800101017005` : CNP (Pass, siehe oben)
 - `2570120400241` : CNP (aus Pass, in EU-TIN_by_country)
 - `2870212450080` : CNP (aus e-Pass, in EU-TIN_by_country)
 
