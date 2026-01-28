@@ -17,10 +17,10 @@ Die TIN ist auf amtlichen Identitätsnachweisen angeführt.
  
 ![Passport](https://upload.wikimedia.org/wikipedia/commons/8/89/LR_pasas_data_page.jpg)
 
-- `49003111045` : siehe oben
+- `49003111045` : siehe oben (PZ sollte 7 sein)
 - `46411231034` : 
-- `37605030299` : wikipedia
-- `091285 17526` : teppo
+- `45911231023` : 
+- `37107290014` : teppo
 
 #### Prüfzeichensystem
 Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
