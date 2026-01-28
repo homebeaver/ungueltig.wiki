@@ -3,8 +3,6 @@
 ### ESTLAND isikukood IK
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Estonia) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
 
-PZ an vorletzten Stelle 
-
 #### Abkürzungen
 IK : isikukood 
 
@@ -20,7 +18,7 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
-- `230456 12345` : siehe oben
+- `47101010021` : siehe oben
 - `020161 26007` : [matematikk.org](https://web.archive.org/web/20070815200826/http://www.matematikk.org/pub/mattetekst/Persnr/)
 - `091285 17526` : teppo
 
