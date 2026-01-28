@@ -11,7 +11,7 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 Die rumänische Steuerverwaltung vergibt TINs, die nur auf amtlichen Steuerdokumenten aufgeführt sind und nur für steuerliche Zwecke verwendet werden können. Die TIN (Codul de înregistrare fiscală) wird auch für Personen ohne steuerlichen Wohnsitz in Rumänien vergeben und unterscheidet sich 
 von der Personenidentifikationsnummer (CNP). 
 
-Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) wird vom Innenministerium vergeben. CIF und CNP nutzen dasselbe Prüfzeichenvefahren.
+Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) wird vom Innenministerium vergeben und sind in Ausweisen aufgeführt. CIF und CNP nutzen dasselbe Prüfzeichenvefahren.
 
 #### Abkürzungen
 - CIF : Codul de Inregistrare Fiscală
@@ -32,6 +32,7 @@ CNP:
 - `9000123456785` : gültig 
 - `2570120400241` : gültig
 - `1800101221144` : CNP (wikipedia)
+- `2570120400241` : CNP (aus Pass, in EU-TIN_by_country)
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
