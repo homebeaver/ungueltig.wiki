@@ -23,6 +23,7 @@ Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) 
 #### Beispiele
 
 - `9000123456785` : gültig 
+- `2570120400241` : gültig
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
