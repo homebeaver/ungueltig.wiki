@@ -5,28 +5,20 @@ Dänemark ( personnummer oder CPR-nummer ) - In the 1980s, the electronic system
 Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
 
 
-### LETTLAND Codul de înregistrare fiscală (CIF)
-siehe [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
+### LETTLAND personas kods
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Isikukood(et)](https://et.wikipedia.org/wiki/Isikukood)
 
-Latvia
-edit
+
+
 In Latvia the Personal Code (Latvian: personas kods) consists of 11 digits in form DDMMYY-XNNNZ where the first six digits are person's date of birth, the next one stands for a century person was born in (0 for 19. (1800–1899), 1 for 20. (1900–1999) and 2 for 21. (2000–2099)), NNN is birth serial number in that day, and Z is checksum digit calculated in a way that modulo validation formula is equals to Z.[58]
 
 Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z must equal to (1101-(1*A+6*B+3*C+7*D+9*E+10*F+5*X+8*G+4*H+2*I)) | Mod 11 | Mod 10.
 
 #### Abkürzungen
-- CIF : Codul de Inregistrare Fiscală
-- NIF : Număr de Identificare Fiscală
-- CNP : Cod Numeric Personal
 
 #### Aufbau
-- `ZZZZZZZZZZZZP` : 13 Ziffern 
+- `DDMMYY-CNNNP` : 13 Ziffern 
 
-CNP:
-- `GYYMMDDJJ999P`
-- `G` : gender and century of birth (1/3/5/7 for male, 2/4/6/8 for female and 9 for foreign citizen)
-- `YYMMDD` : Geburtsdatum
-- `JJ` : country zone (two digits, from 01 to 52, or 99), [Landkreis oder Sektor](https://ro.wikipedia.org/wiki/Cod_numeric_personal_(Rom%C3%A2nia)#JJ), in dem die Person geboren wurde oder in der sie zum Zeitpunkt der Gewährung der CNP ansässig war oder wohnte
 
 #### Beispiele
 Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
