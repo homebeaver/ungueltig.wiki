@@ -7,7 +7,7 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 IK : isikukood 
 
 #### Aufbau
-- `GYYMMDDSSSC` : elfZeichen 
+- `GYYMMDDSSSC` : elf Zeichen 
 - `G` : the person's sex and century of birth
 - `YYMMDD` der Geburtstag 
 - `SSS` individuelle Nummer, gerade für weiblich
