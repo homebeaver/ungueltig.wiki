@@ -13,11 +13,11 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 - `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
 #### Beispiele
-Die TIN findet man auf der Rückseite vom Personalausweis: 
+Die TIN ist auf amtlichen Identitätsnachweisen angeführt. 
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
-- `47101010021` : siehe oben
+- `46411231034` : siehe oben
 - `37605030299` : wikipedia
 - `091285 17526` : teppo
 
