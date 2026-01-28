@@ -18,8 +18,8 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
-- `47101010021` : siehe oben
-- `37605030299` : wikipedia
+- `47101010033` : siehe oben
+- `47302200234` : specimen perso
 - `091285 17526` : teppo
 
 #### Prüfzeichensystem
