@@ -17,7 +17,7 @@ Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z mu
 #### Abkürzungen
 
 #### Aufbau
-- `DDMMYY-CNNNP` : 13 Ziffern 
+- `DDMMYY-CNNNP` : 11 Ziffern 
 
 
 #### Beispiele
