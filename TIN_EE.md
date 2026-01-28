@@ -16,7 +16,7 @@ IK : isikukood
 #### Beispiele
 Die TIN findet man auf der Rückseite vom Personalausweis: 
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/e/e2/Estonian_identity_card_front.png)
 
 - `47101010033` : siehe oben
 - `47302200234` : specimen perso
