@@ -13,7 +13,7 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 - `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
 #### Beispiele
-Die TIN ist auf amtlichen Identitätsnachweisen angeführt. 
+Die TIN ist auf amtlichen Identitätsnachweisen (Pass, Perso, Führerschein) angeführt. 
  
 ![Passport](https://upload.wikimedia.org/wikipedia/commons/8/89/LR_pasas_data_page.jpg)
 
