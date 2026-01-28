@@ -6,7 +6,7 @@ Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenum
 
 
 ### RUMÄNIEN Codul de înregistrare fiscală (CIF)
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Denmark) und [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
+siehe [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
 
 Die rumänische Steuerverwaltung vergibt TINs, die nur auf amtlichen Steuerdokumenten aufgeführt sind und nur für steuerliche Zwecke verwendet werden können. Die TIN (Codul de înregistrare fiscală) wird auch für Personen ohne steuerlichen Wohnsitz in Rumänien vergeben und unterscheidet sich 
 von der Personenidentifikationsnummer (CNP). 
