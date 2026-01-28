@@ -17,8 +17,9 @@ Given the input in the following format ABCDEF-XGHIZ, Validation formula is Z mu
 #### Abkürzungen
 
 #### Aufbau
-- `DDMMYY-CNNNP` : 11 Ziffern 
-
+- `DDMMYY-GNNNP` : 11 Ziffern 
+- `DDMMYY` : Geburtsdatum 
+- `G` : Geschlecht und Jahrhundert kodiert 1..7
 
 #### Beispiele
 Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
