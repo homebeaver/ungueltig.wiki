@@ -22,10 +22,10 @@ Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) 
 - `ZZZZZZZZZZZZP` : 13 Ziffern 
 
 CNP:
-- `GYYMMDDZZ999P`
+- `GYYMMDDJJ999P`
 - `G` : gender and century of birth (1/3/5/7 for male, 2/4/6/8 for female and 9 for foreign citizen)
 - `YYMMDD` : Geburtsdatum
-- `ZZ` : country zone (two digits, from 01 to 52, or 99)
+- `JJ` : country zone (two digits, from 01 to 52, or 99), Landkreis oder Sektor, in dem die Person geboren wurde oder in der sie zum Zeitpunkt der Gewährung der CNP ansässig war oder wohnte
 
 #### Beispiele
 Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
@@ -34,10 +34,10 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
  
 ![Passport](https://upload.wikimedia.org/wikipedia/commons/e/e9/Romanian_passport_2024_model_datapage.jpg)
 
-- `9000123456785` : gültig 
-- `2570120400241` : gültig
-- `1800101221144` : CNP (wikipedia)
-- `4800101017005` : CNP (Pass, siehe oben)
+- `9000123456785` : gültig, 45 == București - [Sector 5](https://ro.wikipedia.org/wiki/Sectorul_5)
+- `2570120400241` : gültig, 40 == București
+- `1800101221144` : CNP (wikipedia), 22 == [Iași](https://ro.wikipedia.org/wiki/Jude%C8%9Bul_Ia%C8%99i)
+- `4800101017005` : CNP (Pass, siehe oben), 01 == Alba
 - `2570120400241` : CNP (aus Pass, in EU-TIN_by_country)
 - `2870212450080` : CNP (aus e-Pass, in EU-TIN_by_country)
 
