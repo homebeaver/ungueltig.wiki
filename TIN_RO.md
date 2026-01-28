@@ -18,23 +18,11 @@ Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) 
 - NIF : Număr de Identificare Fiscală
 
 #### Aufbau
-- `DDMMYY-CZZG` : 13 Ziffern 
-- `DDMMYY` der Geburtstag 
-- `CZZG` individuelle Nummer, gerade für weiblich, das Jahrhundert ist in der ersten Ziffer kodiert 
-- eine Prüfziffer gibt es nicht, da die gewichtete Summe immer durch 11 teilbar sein muss (PZ = 0 kann entfallen)
-
-4x1 + 3x2 + 2x3 + 7x4 + 6x5 + 5x6 + 4x7 + 3x8 + 2x9 + x10 ≡ 0 (mod 11)
+- `ZZZZZZZZZZZZZ` : 13 Ziffern 
 
 #### Beispiele
-Die CPR-Nummer (TIN) ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
-- Reisepass (Pas)
-- Krankenversicherungskarte (Sundhedskort) 
-- Führerschein (Kørekort) 
- 
 
-- `311279-1234` : ungültig 
-- `211062-5629` : Wikipedia 
-- `111111-1118` : 
+- `9000123456785` : gültig 
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
