@@ -31,6 +31,7 @@ CNP:
 
 - `9000123456785` : gültig 
 - `2570120400241` : gültig
+- `1800101221144` : CNP (wikipedia)
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
