@@ -35,7 +35,7 @@ Nationale [DB-Abfrage](https://www6.vid.gov.lv/PVN) für beide Formate.
 ##### Firmensteuernummer
 Beginnend mit $${\color{red}x_1 > 3}$$: juristische Person $${\color{red}x_1 \color{grey}234567890 \color{blue}p}$$
 
-##### Steuernummer für Personen
+##### Steuernummer für Personen ([[TIN_LV]])
 Beginnend mit $${\color{red}0 < x_1 x_2 <= 31}$$: natürliche Person mit Geburtsdatum $${\color{red}31 \color{orange}1299 \color{red}1 \color{grey}890 \color{blue}p}$$. In den ersten 6 Ziffern ist das Datum DDMMYY codiert (z.B. 31.12.1999). $${\color{red}x_7 <= 2}$$ zeigt das Jahrhundert:
 - `0` - 18YY
 - `1` - 19YY
