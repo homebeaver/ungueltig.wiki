@@ -10,6 +10,7 @@ Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Ident
 
 #### Abkürzungen
 - BSN : burgerservicenummer 
+- sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
 - `?` : 9 Ziffern
