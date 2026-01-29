@@ -6,7 +6,7 @@
 Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Personnenkennzeichen (PID) und steht in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen. Personnenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes).
 
 #### Region
-Historisch bedingt werden in manchen Personnenkennzeichen oder TINs Regionen kodiert, was sich manchmal als Überholt heraustellt. Beispiel: die österreichische Abgabenkontonummer (TIN) beginnt mit zwei Ziffern, der Finanzamtsnummer (`46` für Linz). Seit 2021 haben diese Ziffern keine Bedeutung, denn die Finanzämter wurden in einer Reform zentralisiert.
+Historisch bedingt werden in manchen Personnenkennzeichen oder TINs Regionen kodiert, was sich manchmal als Überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer (`46` für Linz). Seit 2021 haben diese Ziffern keine Bedeutung, denn die Finanzämter wurden in einer Reform zentralisiert.
 
 #### Kodierung des Geschlechts
 
@@ -25,7 +25,7 @@ $${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender g
 
 Details | PID Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| [[pdf|pdf/TIN_-_country_sheet_AT_de.pdf]] Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_AT]]| [[pdf/TIN_-_country_sheet_AT_de.pdf]] Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
 [[TIN_BG]]| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| |  |
