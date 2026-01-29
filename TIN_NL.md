@@ -24,7 +24,7 @@ Die niederländische Burgerservicenummer (BSN) ist eine 9-stellige Zahl, deren l
 #### Beispiele
 Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Führerschein und im Reisepass.
  
-![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/5a/Nederlandse_identiteitskaart_2021-II_%28Rug%29.jpg)
 
 - `999999990` : siehe oben
 - `123456782` : 
