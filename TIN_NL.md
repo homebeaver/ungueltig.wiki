@@ -24,7 +24,7 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
 - `999999990` : siehe oben
-- `29075810403` : teppo
+- `123456782` : 
 - `11111111410`
 
 #### Prüfzeichensystem
