@@ -4,13 +4,12 @@ TODO : Niederlanden ( burgerservicenummer ) , Frankreich ( code INSEE ), Chile (
 
 
 ### NIEDERLANDE burgerservicenummer 
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
+siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Netherlands) und [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
 
 Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Identitätsnachweisen angeführt. 
 
 #### Abkürzungen
-- PK : personas kods
-- NMIN : nodokļu maksātāja identifikācijas numurs
+- BSN : burgerservicenummer 
 
 #### Aufbau
 - `?` : 9 Ziffern
