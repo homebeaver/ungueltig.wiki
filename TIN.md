@@ -9,7 +9,7 @@ Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land 
 Historisch bedingt werden in manchen Personnenkennzeichen oder TINs Regionen kodiert, was sich manchmal als Überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer (`46` für Linz). Seit 2021 haben diese Ziffern keine Bedeutung, denn die Finanzämter wurden in einer Reform zentralisiert.
 
 #### Kodierung des Geschlechts
-
+Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Ziffer $${\color{orange}g}$$ bestimmt, aus der das Geschlecht abgeleitet werden kann. Gerade Ziffern stehen für weiblich.
 
 #### Geburtsdatum
 
@@ -21,19 +21,17 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 $${\color{black}U}$$ : Konstanter Wert <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
-$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender g
+$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender $${\color{orange}g}$$
 
-Details | PID Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
+Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| [[x||pdf/TIN_-_country_sheet_AT_de.pdf]] Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
-[[TIN_BE]]| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
-[[TIN_BG]]| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
+[[TIN_AT]]| Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_BE]]<br>ist PID| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
+[[TIN_BG]]<br>ist PID| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| |  |
 [[TIN_CZ]]| |  |
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
-[[TIN_DK]]| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
-
-`DDMMYY-CZZG` : zehn Zeichen, der Bindestrich ist optional
+[[TIN_DK]<br>ist PID]| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
