@@ -1,6 +1,6 @@
 <!--- ### TIN_LV --->
 
-TODO : Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Chile ( Rol Único Nacional oder RUN ).
+TODO : Niederlanden ( burgerservicenummer ) , Frankreich ( code INSEE ), Chile ( Rol Único Nacional oder RUN ).
 
 
 ### LETTLAND personas kods
