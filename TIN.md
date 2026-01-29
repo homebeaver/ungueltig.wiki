@@ -25,7 +25,7 @@ $${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender g
 
 Details | PID Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| [[pdf/TIN_-_country_sheet_AT_de.pdf]] Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_AT]]| [[x||pdf/TIN_-_country_sheet_AT_de.pdf]] Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
 [[TIN_BG]]| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| |  |
