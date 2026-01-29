@@ -5,6 +5,8 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 
 Im Rahmen des dänischen CPR-Systems wird jeder Person eine 10-stellige Bürgerregistrierungsnummer zugewiesen, die den Steuerbehörden zufolge zur Abwicklung ihrer steuerlichen Angelegenheiten benötigt wird.
 
+personnummer : In the 1980s, the electronic CPR-system was exported to Kuwait, Jamaica, Malaysia, Thailand, [[Romania|TIN_RO]], Cyprus, [[Estonia|TIN_EE]], [[Latvia|TIN_LV]], [[Slovakia|TIN_SK]], and Saint Petersburg.
+
 #### Abkürzungen
 
 CPR : det Centrale PersonRegister
