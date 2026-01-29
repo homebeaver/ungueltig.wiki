@@ -1,8 +1,6 @@
 <!--- ### TIN_AT --->
 
 ### ÖSTERREICH Steuer-Identifikationsnummer (TIN)
-siehe [Wikipedia](https://de.wikipedia.org/wiki/Abgabenkontonummer).
-
 Abgabenkontonummer ist ein gängiger Name der Steuer-Identifikationsnummer beim österreichischen Finanzamt.
 
 #### Abkürzungen
@@ -36,5 +34,6 @@ Gebräuchlich sind die folgenden Schreibweisen:
 Das verwendete [[Luhn]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia](https://de.wikipedia.org/wiki/Abgabenkontonummer).
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_AT.pdf|pdf/TIN_-_country_sheet_AT_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
