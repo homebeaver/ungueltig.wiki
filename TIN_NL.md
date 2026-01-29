@@ -9,7 +9,7 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Identitätsnachweisen angeführt. The number does not contain any information about the person to whom it is assigned (i.e. no information, such as gender or date of birth). 
 
 #### Abkürzungen
-- BSN : burgerservicenummer 
+- BSN : Burgerservicenummer 
 - sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
@@ -17,9 +17,7 @@ Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Ident
 - `P` : Prüfziffer 
 
 #### Beispiele
-Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt: 
-- Reisepass
-- Personalausweis
+Die Burgerservicenummer ist auf der Rückseite vom Personalausweis und im Reisepass.
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
