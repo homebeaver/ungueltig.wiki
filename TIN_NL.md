@@ -17,13 +17,13 @@ Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Ident
 - `P` : Prüfziffer 
 
 #### Beispiele
-Die Burgerservicenummer ist auf der Rückseite vom Personalausweis und im Reisepass.
+Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Führerschein und im Reisepass.
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
 - `999999990` : siehe oben
 - `123456782` : 
-- `11111111410`
+- `987654321` : 
 
 #### Prüfzeichensystem
 Das verwendete MOD-11 Verfahren (wie bei [[VATIN_LV]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
