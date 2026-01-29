@@ -13,10 +13,7 @@ Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Ident
 - sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
-- `?` : 9 Ziffern
-- `DDMMYY` : Geburtsdatum, ab 1.7.2017 `32XXXX`
-- `C` : Jahrhundert kodiert 0..7
-- `NNG` : Seriennummer, die nach Geschlecht und Geburtsreihenfolge der Person vergeben wird 
+- `99999999P` : 9 Ziffern
 - `P` : Prüfziffer 
 
 #### Beispiele
@@ -26,7 +23,7 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/54/Latvia-ID_%28Front%29.png)
 
-- `32503511782` : siehe oben (ohne Geburtsdatum)
+- `999999990` : siehe oben
 - `29075810403` : teppo
 - `11111111410`
 
