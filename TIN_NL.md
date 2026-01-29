@@ -6,7 +6,7 @@ TODO : Niederlanden ( burgerservicenummer ) , Frankreich ( code INSEE ), Chile (
 ### NIEDERLANDE burgerservicenummer 
 siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Netherlands) und [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
 
-Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Identitätsnachweisen angeführt. 
+Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Identitätsnachweisen angeführt. The number does not contain any information about the person to whom it is assigned (i.e. no information, such as gender or date of birth). 
 
 #### Abkürzungen
 - BSN : burgerservicenummer 
