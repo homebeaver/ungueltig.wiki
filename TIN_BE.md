@@ -1,6 +1,6 @@
 <!--- ### TIN_BE --->
 
-### BELGIEN Numéro National (NN)
+### BELGIEN Numéro National (NN), rijksregisternummer 
 siehe [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_registre_national) oder [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Rijksregisternummer)
 
 Die von Belgien vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei natürlichen Personen entspricht die TIN der „Numéro National (NN)“, die bei der Eintragung einer Person in das nationale Register natürlicher Personen zugewiesen wird. Diese Identifikationsnummer besteht aus 11 Ziffern. Sie dient zur eindeutigen Identifizierung jeder gemeldeten Person.
