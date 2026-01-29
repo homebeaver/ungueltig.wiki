@@ -13,8 +13,10 @@ Die von den Niederlanden vergebenen neun stelligen TINs sind auf amtlichen Ident
 - sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
-- `99999999P` : 9 Ziffern
+- `99999999P` : 9 Ziffern, oft im Format NNNN.NN.NNN
 - `P` : Prüfziffer 
+
+Berechnung (Algorithmus): \(((N_{1}\times 9)+(N_{2}\times 8)+(N_{3}\times 7)+(N_{4}\times 6)+(N_{5}\times 5)+(N_{6}\times 4)+(N_{7}\times 3)+(N_{8}\times 2))\quad (\mod 11)=N_{9}\).
 
 #### Beispiele
 Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Führerschein und im Reisepass.
