@@ -3,7 +3,7 @@
 ## TAX identification number (TIN)
 
 ### EU
-Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. Oft dient die Steuernummer als Personnenkennzeichen und steht in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen. 
+Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. Oft dient die Steuernummer als Personnenkennzeichen und steht in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen. In Personnenkennzeichen sind oft Geburtstag und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsorts).
 
 siehe https://ec.europa.eu/taxation_customs/tin/#/tin-country
 
@@ -13,16 +13,19 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 $${\color{black}U}$$ : Konstanter Wert <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
-$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
+$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender g
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
 [[TIN_AT]]| Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
-[[TIN_BG]]| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}G \color{blue}pp}$$ | VATidBG
+[[TIN_BG]]| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| |  |
 [[TIN_CZ]]| |  |
-[[TIN_DE]]| persönliche Steuer-IdNr | $${color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
+[[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
+[[TIN_DK]]| CPR-nummer |  $${\color{orange}311290 \color{grey}-c99 \color{blue}p}$$ | Modulus11DK
+
+`DDMMYY-CZZG` : zehn Zeichen, der Bindestrich ist optional
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
