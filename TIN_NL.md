@@ -27,11 +27,11 @@ Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Füh
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/5/5a/Nederlandse_identiteitskaart_2021-II_%28Rug%29.jpg)
 
 - `999999990` : siehe oben
-- `123456782` : 
-- `987654321` : 
+- `123456789` : 
+- `987654321` : invalid
 
 #### Prüfzeichensystem
-Das verwendete MOD-11 Verfahren (wie bei [[VATIN_LV]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete MOD-11 Verfahren (wie bei [[VATIN_PT]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
