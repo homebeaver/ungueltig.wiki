@@ -1,4 +1,24 @@
-https://ec.europa.eu/taxation_customs/tin/#/tin-country
+<!--- ## TIN --->
+
+## TAX identification number (TIN)
+
+### EU
+Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. Oft dient die Steuernummer als Personnenkennzeichen und steht in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen. 
+
+siehe https://ec.europa.eu/taxation_customs/tin/#/tin-country
+
+Die folgende Tabelle verschafft einen Überblick.
+
+$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
+$${\color{black}U}$$ : Konstanter Wert <br>
+$${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
+$${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
+$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
+
+Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
+------- | ------------------ | ------ | ---
+TIN_AT | Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+TIN_BE | Numéro National (NN) | YY.MM.DD-999.PP $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
