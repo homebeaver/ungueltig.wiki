@@ -17,8 +17,9 @@ $${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-TIN_AT | Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
-TIN_BE | Numéro National (NN) | YY.MM.DD-999.PP $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
+[[TIN_AT]] | Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_BE ]]| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
+[[TIN_BG ]]| | |
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
