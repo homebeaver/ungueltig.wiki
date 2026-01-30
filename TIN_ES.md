@@ -22,5 +22,5 @@ weitgehend wie [[VATIN_ES]]
 siehe  [[VATIN_ES]]
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_ES.pdf|pdf/TIN_-_country_sheet_ES_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)

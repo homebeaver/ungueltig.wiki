@@ -1,8 +1,6 @@
 <!--- ### TIN_FI --->
 
 ### FINNLAND Suomalainen henkilötunnus (HETU)
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Finland) oder [Wikipedia (fi)](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
-
 Die von Finnland vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei der TIN handelt es sich ursprünglich um die finnische Sozialversicherungsnummer (sotu), die bei der Geburt oder bei der Einwanderung durch das finnische Bevölkerungsmeldezentrum vergeben wird. 
 
 #### Abkürzungen
@@ -32,6 +30,8 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 Das verwendete modulus-31 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Finland) 
+- [Wikipedia (fi)](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_FI.pdf|pdf/TIN_-_country_sheet_FI_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
 - https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#moduli-31

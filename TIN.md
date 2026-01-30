@@ -3,19 +3,19 @@
 ## TAX identification number (TIN)
 
 ### EU
-Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Kennzeichen für Personnen (PID) und ist in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen aufgeführt. Personnenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes).
+Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Kennzeichen für Personen (PID) und ist in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen aufgeführt. Personenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes).
 
 #### Region
-Historisch bedingt werden in einigen Personnenkennzeichen oder TINs Regionen kodiert, was sich manchmal als Überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer wo die TIN vergeben wurde (`46` für Linz). Seit 2021 haben diese Ziffern nicht mehr so vergeben, denn die Finanzämter wurden in einer Reform zentralisiert.
+Historisch bedingt werden in einigen Personenkennzeichen oder TINs Regionen kodiert, was sich manchmal als überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer wo die TIN vergeben wurde (`46` für Linz). Seit 2021 werden diese Ziffern nicht mehr so vergeben, denn die Finanzämter wurden in einer Reform zentralisiert.
 
 #### Kodierung des Geschlechts
 Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Ziffer $${\color{orange}g}$$ bestimmt, aus der das Geschlecht abgeleitet werden kann. Gerade Ziffern stehen für weiblich. Auch diese Regelung wird in einigen Ländern als nicht mehr zeitgemäß betrachtet.
 
 #### Geburtsdatum
-Nicht einheitliche Kodierung (manchmal $${\color{orange}JJMMTT}$$, manchmal $${\color{orange}TTMMJJ}$$), ohne Jahrhundert. Das Jahrhundert wird in einer Ziffer $${\color{orange}c}$$ kodiert. Die Ziffer kann der Monat sein, z.B. [[TIN_BG]] oder in [[Polen|TIN_PL]] wird bei Geburten vor 1900 zum Monat 80 addiert: `999231` bedeutet 31.Dez.1999. Es gibt Fälle, bei denen das genaue Geburtsdatum nicht bekannt ist - dann wird `00` oder `01` als Tag oder `0000`, `0101` als Monat und Tag kodiert. Diese Praxis hat dazu geführt, dass in Gegenden mit starkem Migrantenzuzug passende Nummern am Monatsanfang ausgehen.
+Nicht einheitliche Kodierung (manchmal $${\color{orange}JJMMTT}$$, manchmal $${\color{orange}TTMMJJ}$$), ohne Jahrhundert. Das Jahrhundert wird in einer Ziffer $${\color{orange}c}$$ kodiert. Die Ziffer kann der Monat sein, z.B. [[TIN_BG]] oder in [[Polen|TIN_PL]], wo bei Geburten vor 1900 zum Monat 80 addiert wird: `999231` bedeutet 31.Dez.1899. Es gibt Fälle, bei denen das genaue Geburtsdatum nicht bekannt ist - dann wird `00` oder `01` als Tag oder `0000`, `0101` als Monat und Tag kodiert. Diese Praxis hat dazu geführt, dass in Gegenden mit starkem Migrantenzuzug passende Nummern am Monatsanfang ausgehen.
 
 #### PIDs ändern sich zeitlebens nicht
-Diese Aussage ist ein Wunsch. Denn in [[Schweden|TID_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei über hundertjährigen ändert es sich zu $${\color{orange}+}$$.
+Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$.
 
 ### Tabelle TINs in der EU
 Die folgende Tabelle verschafft einen Überblick.
@@ -26,7 +26,9 @@ $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
 $${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31
 $${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
-$${\color{orange}c}$$ : Kodierung des Jahrhunderts
+$${\color{orange}c}$$ : Kodierung des Jahrhunderts, <br>
+$${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts
+
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
@@ -37,7 +39,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_CZ]]| |  |
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
 [[TIN_DK]]<br>ist PID| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
-[[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}g \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
+[[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_ES]]<br>ist PID| Número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
 [[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
@@ -46,7 +48,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_HU]]| |  |
 [[TIN_IE]]| |  |
 [[TIN_IT]]| |  |
-[[TIN_LT]]<br>ist PID| asmens kodas | $${\color{grey}g \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
+[[TIN_LT]]<br>ist PID| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_LU]]| |  |
 [[TIN_LV]]<br>ist PID| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
 [[TIN_MT]]| |  |

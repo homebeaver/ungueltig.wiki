@@ -6,7 +6,7 @@ siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_num
 #### Abkürzungen
 
 #### Aufbau
-- `GYYMMDDSSSC` : elf Zeichen
+- `GYYMMDDSSSP` : elf Zeichen
 - `G` = floor(year / 100) * 2 – 34 – gender
 - `YYMMDD` der Geburtstag 
 - `SSS` individuelle Nummer

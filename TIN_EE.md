@@ -1,13 +1,13 @@
 <!--- ### TIN_EE --->
 
 ### ESTLAND isikukood IK
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Estonia) und [Isikukood(et)](https://et.wikipedia.org/wiki/Isikukood)
+Die von Estland vergebenen elfstellige TINs sind auf amtlichen Identitätsnachweisen angeführt.  
 
 #### Abkürzungen
 IK : isikukood 
 
 #### Aufbau
-- `GYYMMDDSSSC` : elf Zeichen 
+- `GYYMMDDSSSP` : elf Zeichen 
 - `G` : the person's sex and century of birth
 - `YYMMDD` der Geburtstag 
 - `SSS` individuelle Nummer, gerade für weiblich
@@ -26,6 +26,8 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
 Das verwendete zweistufige MOD-11 Verfahren (wie bei [[VATIN_LT]]!) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Estonia)
+- [Isikukood (et)](https://et.wikipedia.org/wiki/Isikukood)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_EE.pdf|pdf/TIN_-_country_sheet_EE_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
 - https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#f-num
