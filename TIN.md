@@ -15,7 +15,7 @@ Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Zi
 Nicht einheitliche Kodierung (manchmal JJMMTT, manchmal TTMMJJ), ohne Jahrhundert. Das Jahrhundert wird in einer Ziffer $${\color{orange}c}$$ kodiert. Die Ziffer kann der Monat sein, z.B. in Polen wird bei Geburten vor 1900 zum Monat 80 addiert: `999231` bedeutet 31.Dez.1999. Es gibt Fälle, bei denen das genaue Geburtsdatum nicht bekannt ist - dann wird `00` oder `01` als Tag oder `0000`, `0101` als Monat und Tag kodiert. Diese Praxis hat dazu geführt, dass in Gegenden mit starkem Migrantenzuzug passende Nummern am Monatsanfang ausgehen.
 
 #### PIDs ändern sich zeitlebens nicht
-Diese Aussage ist ein Wunsch. Dann ...
+Diese Aussage ist ein Wunsch. Denn in [[Schweden|TID_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$, bei über hundertjährigen ändert es sich z $${\color{orange}+}$$.
 
 siehe https://ec.europa.eu/taxation_customs/tin/#/tin-country
 
@@ -25,8 +25,8 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 $${\color{black}U}$$ : Konstanter Wert <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
-$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
-$${\color{orange}g}$$ : Kodierung des Geschlechts,
+$${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31
+$${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
 $${\color{orange}c}$$ : Kodierung des Jahrhunderts
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
@@ -38,26 +38,27 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_CZ]]| |  |
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
 [[TIN_DK]]<br>ist PID| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
-[[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}g \color{orange}901231 \color{grey}999c}$$ | VATidLT
+[[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}g \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_ES]]<br>ist PID| Número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
 [[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
 [[TIN_FR]]| |  |
 [[TIN_HR]]| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
+[[TIN_HU]]| |  |
+[[TIN_IE]]| |  |
+[[TIN_IT]]| |  |
+[[TIN_LT]]<br>ist PID| asmens kodas | $${\color{grey}g \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
+[[TIN_LU]]| |  |
+[[TIN_LV]]<br>ist PID| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
+[[TIN_MT]]| |  |
+[[TIN_NL]]| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | VATidPT
+[[TIN_PL]]<br>ist PID| Numer PESEL | $${\color{orange}901231 \color{grey}999g \color{blue}p}$$ | ModulusTen
+[[TIN_PT]]| |  |
+[[TIN_RO]]<br>ist PID| Codul de înregistrare fiscală (CIF) | $${\color{grey}g \color{orange}901231 \color{red}70 \color{grey}999 \color{blue}p}$$ | TidRO
+[[TIN_SE]]<br>ist PID| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
+[[TIN_SI]]| |  |
+[[TIN_SK]]| |  |
 
-- [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
-- [[BELGIEN Numéro National (NN)|TIN_BE]]
-- [[BULGARIEN einheitliche Zivilnummer ЕГН|TIN_BG]]
-- [[DEUTSCHLAND persönliche Steuer-Identifikationsnummer|TIN_DE]]
-- [[DÄNEMARK CPR-nummer|TIN_DK]]
-- [[ESTLAND isikukood IK|TIN_EE]]
-- [[FINNLAND henkilötunnus (HETU)|TIN_FI]]
-- [[KROATIEN Osobni identifikacijski broj (OIB)|TIN_HR]]
-- [[LITAUEN asmens kodas|TIN_LT]]
-- [[POLEN Numer PESEL|TIN_PL]]
-- [[RUMÄNIEN Codul de înregistrare fiscală (CIF)|TIN_RO]]
-- [[SCHWEDEN personnummer|TIN_SE]]
-- [[SPANIEN Número de identificación fiscal (NIF)|TIN_ES]]
 
 Nicht EU:
 - [[NORWEGEN fødselsnummer|TIN_NO]]
