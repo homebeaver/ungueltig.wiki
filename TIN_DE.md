@@ -1,7 +1,6 @@
 <!--- ### TIN_DE --->
 
 ### DEUTSCHLAND persönliche Steuer-Identifikationsnummer (TIN)
-siehe https://de.wikipedia.org/wiki/Steuerliche_Identifikationsnummer
 
 #### Abkürzungen
 - IdNr oder Steuer-IdNr
@@ -25,5 +24,7 @@ Die Steueridentifikationsnummer ist eine elfstellige Ziffernfolge, die elfte Ste
 
 - `12720320213` : hat zwei Ziffer doppelt 0 und 1 (!) und wurde angeblich vergeben <!-- gschnaid -->
 
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+#### Quellen
+- [Wikipedia](https://de.wikipedia.org/wiki/Steuerliche_Identifikationsnummer)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_DE.pdf|pdf/TIN_-_country_sheet_DE_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)

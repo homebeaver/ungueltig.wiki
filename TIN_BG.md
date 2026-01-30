@@ -1,8 +1,6 @@
 <!--- ### TIN_BG --->
 
 ### BULGARIEN einheitliche Zivilnummer ЕГН
-siehe [Wikipedia (bg)](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80).
-
 Die bulgarische Steuerverwaltungsbehörde (NRA) verwendet eine zehnstellige Ziffernfolge als einheitliche Zivilnummer (EGN). Diese persönlichen Identifikationsnummern sind auf amtlichen bulgarischen Identitätsnachweisen (Pass, Personalausweis, Führerschein) angeführt. 
 
 #### Abkürzungen
@@ -45,5 +43,6 @@ Die zehnte Ziffer `K` ist eine Prüfziffer und wird nach folgendem Algorithmus b
 Das verwendete Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BG]] berechnet.
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (bg)](https://bg.wikipedia.org/wiki/%D0%95%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BD%D0%BE%D0%BC%D0%B5%D1%80).
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_BG.pdf|pdf/TIN_-_country_sheet_BG_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)

@@ -1,8 +1,6 @@
 <!--- ### TIN_BE --->
 
 ### BELGIEN Numéro National (NN), rijksregisternummer 
-siehe [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_registre_national) oder [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Rijksregisternummer)
-
 Die von Belgien vergebenen TINs sind auf amtlichen Identitätsnachweisen angeführt. Bei natürlichen Personen entspricht die TIN der „Numéro National (NN)“, die bei der Eintragung einer Person in das nationale Register natürlicher Personen zugewiesen wird. Diese Identifikationsnummer besteht aus 11 Ziffern. Sie dient zur eindeutigen Identifizierung jeder gemeldeten Person.
 
 #### Abkürzungen
@@ -32,5 +30,7 @@ Gebräuchlich sind die folgenden Schreibweisen:
 Die verwendete Variante des [[MOD 97-10]] Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfzeichen werden wie bei [[VATIN_BE]] berechnet.
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (fr)](https://fr.wikipedia.org/wiki/Num%C3%A9ro_de_registre_national) 
+- [Wikipedia (nl)](https://nl.wikipedia.org/wiki/Rijksregisternummer)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_BE.pdf|pdf/TIN_-_country_sheet_BE_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
