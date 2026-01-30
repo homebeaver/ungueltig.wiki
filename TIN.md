@@ -32,7 +32,7 @@ $${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| Steuer-Identifikationsnummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]<br>ist PID| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
 [[TIN_BG]]<br>ist PID| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| Tax Identification Code (TIC) | $${\color{red}0 \color{grey}234567 \color{blue}P}$$ | Modulus26CY
