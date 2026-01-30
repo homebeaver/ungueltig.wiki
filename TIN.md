@@ -40,9 +40,10 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_DK]]<br>ist PID| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
 [[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}g \color{orange}901231 \color{grey}999c}$$ | VATidLT
 [[TIN_ES]]<br>ist PID| Número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
-[[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Mudulus31
+[[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
 [[TIN_FR]]| |  |
+[[TIN_HR]]| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
