@@ -9,9 +9,13 @@ Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land 
 Historisch bedingt werden in manchen Personnenkennzeichen oder TINs Regionen kodiert, was sich manchmal als Überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer (`46` für Linz). Seit 2021 haben diese Ziffern keine Bedeutung, denn die Finanzämter wurden in einer Reform zentralisiert.
 
 #### Kodierung des Geschlechts
-Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Ziffer $${\color{orange}g}$$ bestimmt, aus der das Geschlecht abgeleitet werden kann. Gerade Ziffern stehen für weiblich.
+Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Ziffer $${\color{orange}g}$$ bestimmt, aus der das Geschlecht abgeleitet werden kann. Gerade Ziffern stehen für weiblich. Auch diese Regelung wird in einigen Ländern als nicht zeitgemäß betrachtet.
 
 #### Geburtsdatum
+Nicht einheitliche Kodierung (manchmal JJMMTT, manchmal TTMMJJ), ohne Jahrhundert. Das Jahrhundert wird in einer Ziffer $${\color{orange}c}$$ kodiert. Die Ziffer kann der Monat sein, z.B. in Polen wird bei Geburten vor 1900 zum Monat 80 addiert: `999231` bedeutet 31.Dez.1999. Es gibt Fälle, bei denen das genaue Geburtsdatum nicht bekannt ist - dann wird `00` oder `01` als Tag oder `0000`, `0101` als Monat und Tag kodiert. Diese Praxis hat dazu geführt, dass in Gegenden mit starkem Migrantenzuzug passende Nummern am Monatsanfang ausgehen.
+
+#### PIDs ändern sich zeitlebens nicht
+Diese Aussage ist ein Wunsch. Dann ...
 
 siehe https://ec.europa.eu/taxation_customs/tin/#/tin-country
 
@@ -21,7 +25,9 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 $${\color{black}U}$$ : Konstanter Wert <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
-$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31, Gender $${\color{orange}g}$$
+$${\color{orange}901231}$$ : spezielle Codierung, z.B. Datum 90-12-31
+$${\color{orange}g}$$ : Kodierung des Geschlechts
+$${\color{orange}c}$$ : Kodierung des Jahrhunderts
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
@@ -32,6 +38,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_CZ]]| |  |
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
 [[TIN_DK]<br>ist PID]| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
+[[TIN_EE]<br>ist PID]| isikukood IK | $${\color{grey}g \color{orange}901231 \color{grey}999c}$$ | VATidLTCheckDigit
+[[TIN_EL]]| |  |
 
 - [[ÖSTERREICH Steuer-Identifikationsnummer (Abgabenkontonummer)|TIN_AT]]
 - [[BELGIEN Numéro National (NN)|TIN_BE]]
