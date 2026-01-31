@@ -42,7 +42,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_ES]]<br>(PID)| número de identificación fiscal NIF | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
 [[TIN_FI]]<br>(PID)| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
-[[TIN_GR]]| |  |
+[[TIN_GR]]| Arithmos Forologikou Mitroou AFM | $${\color{grey}12345678 \color{blue}p}$$ | VATidEL
 [[TIN_FR]]| |  |
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
 [[TIN_HU]]| |  |
