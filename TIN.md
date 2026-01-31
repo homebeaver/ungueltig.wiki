@@ -20,43 +20,43 @@ Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN s
 ### Tabelle TINs in der EU
 Die folgende Tabelle verschafft einen Überblick.
 
+<!-- $${\color{black}U}$$ : Konstanter Wert <br>
+  -- wird nicht verwendet -->
 $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
-$${\color{black}U}$$ : Konstanter Wert <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
-$${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31
+$${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31 <br>
 $${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
 $${\color{orange}c}$$ : Kodierung des Jahrhunderts, <br>
 $${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts
 
-
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
 [[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
-[[TIN_BE]]<br>ist PID| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
-[[TIN_BG]]<br>ist PID| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
+[[TIN_BE]]<br>(PID)| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
+[[TIN_BG]]<br>(PID)| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
 [[TIN_CY]]| Tax Identification Code (TIC) | $${\color{red}0 \color{grey}234567 \color{blue}P}$$ | Modulus26CY
-[[TIN_CZ]]| |  |
+[[TIN_CZ]]<br>(PID)| Identifikační číslo osoby IČO | $${\color{orange}90g231 \color{grey}/999 \color{blue}p}$$ | MOD 11
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
-[[TIN_DK]]<br>ist PID| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
-[[TIN_EE]]<br>ist PID]| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
-[[TIN_ES]]<br>ist PID| Número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
-[[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
+[[TIN_DK]]<br>(PID)| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
+[[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
+[[TIN_ES]]<br>(PID)| número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
+[[TIN_FI]]<br>(PID)| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
 [[TIN_FR]]| |  |
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
 [[TIN_HU]]| |  |
 [[TIN_IE]]| |  |
 [[TIN_IT]]| |  |
-[[TIN_LT]]<br>ist PID| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
+[[TIN_LT]]<br>(PID)| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_LU]]| |  |
-[[TIN_LV]]<br>ist PID| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
+[[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
 [[TIN_MT]]| |  |
 [[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | VATidPT
-[[TIN_PL]]<br>ist PID| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
+[[TIN_PL]]<br>(PID)| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
 [[TIN_PT]]| |  |
-[[TIN_RO]]<br>ist PID| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}70 \color{grey}zzz \color{blue}p}$$ | TidRO
-[[TIN_SE]]<br>ist PID| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
+[[TIN_RO]]<br>(PID)| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}zz \color{grey}999 \color{blue}p}$$ | TidRO
+[[TIN_SE]]<br>(PID)| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
 [[TIN_SI]]| |  |
 [[TIN_SK]]| |  |
 
