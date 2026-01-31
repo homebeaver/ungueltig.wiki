@@ -20,14 +20,13 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 
 - `930112/5207` : siehe Bild oben 
 - `710319/2745` : gültig Josef Mazánek, CHABAŘOVICE (born 71)
-Beispiele aus TIN_-_country_sheet_CZ_de.pdf
-- `685229/4449` : valide 
+- `685229/4449` : valide, female born 29.Feb.1968 
 - `795229/0292` : Invalid date 02/29/1979
-- `816001/0610` : nicht valide CheckDigit falsch 
-- `110101/111`  : valide, Format ohne Prüfziffer
-- `115229/1111` : Invalid date 02/29/2011 
-- `695622/0612` : valide
-- `721124/0180` : valide
+- `816001/0610` : nicht valide CheckDigit falsch
+- `110101/111`  : valide ? (Format ohne Prüfziffer)
+- `115229/1111` : Invalid date 02/29/2011
+- `695622/0612` : valid
+- `721124/0180` : valid
 
 #### Prüfzeichensystem
 Das verwendete [[MOD 11 Verfahren|MOD 11#Varianten]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).

@@ -22,13 +22,13 @@ Die folgende Tabelle verschafft einen Überblick.
 
 <!-- $${\color{black}U}$$ : Konstanter Wert <br>
   -- wird nicht verwendet -->
-$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
 $${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31 <br>
 $${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
 $${\color{orange}c}$$ : Kodierung des Jahrhunderts, <br>
-$${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts
+$${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts <br>
+$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
@@ -40,7 +40,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | TidDE
 [[TIN_DK]]<br>(PID)| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
 [[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
-[[TIN_ES]]<br>(PID)| número de identificación fiscal (NIF) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
+[[TIN_ES]]<br>(PID)| número de identificación fiscal NIF | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
 [[TIN_FI]]<br>(PID)| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
 [[TIN_FR]]| |  |
