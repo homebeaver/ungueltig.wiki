@@ -44,7 +44,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_FI]]<br>ist PID| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
 [[TIN_GR]]| |  |
 [[TIN_FR]]| |  |
-[[TIN_HR]]| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
+[[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | IsoIecHybrid1110System
 [[TIN_HU]]| |  |
 [[TIN_IE]]| |  |
 [[TIN_IT]]| |  |
@@ -52,10 +52,10 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_LU]]| |  |
 [[TIN_LV]]<br>ist PID| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
 [[TIN_MT]]| |  |
-[[TIN_NL]]| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | VATidPT
+[[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | VATidPT
 [[TIN_PL]]<br>ist PID| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
 [[TIN_PT]]| |  |
-[[TIN_RO]]<br>ist PID| Codul de înregistrare fiscală (CIF) | $${\color{grey}g \color{orange}901231 \color{red}70 \color{grey}999 \color{blue}p}$$ | TidRO
+[[TIN_RO]]<br>ist PID| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}70 \color{grey}zzz \color{blue}p}$$ | TidRO
 [[TIN_SE]]<br>ist PID| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
 [[TIN_SI]]| |  |
 [[TIN_SK]]| |  |
