@@ -16,9 +16,12 @@ Die eindeutige persönliche Identifikationsnummer RČ (mit der TIN vergleichbare
 - Personalausweis
 - Reisepass
 
-- `123456783` : gültig ΚΟΛΛΑΡΟΣ ΑΝΤΩΝΙΟΣ ΕΥΑΓΓΕΛΟΣ. Quelle: pruefziffernberechnung.de
-- `040127797` : valide, Quelle: SAP 
-- `023456780` : valide, aus https://old.formvalidation.io/validators/vat/
+![ID-Card](https://upload.wikimedia.org/wikipedia/commons/8/8c/Slovak_identity_card_1993_model.jpg)
+
+- `600101/8760` : siehe oben
+- `2021896096` : valide, TIN und VATIN
+- `4030000007` : valide, VATIN ungültig
+- `2022749619` : valide, VATIN ungültig
 
 #### Prüfzeichensystem
 Das verwendete einfache [[MOD 11 Verfahren|MOD 11#Wert]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Wert der Nummer muss ohne Rest durch `11` teilbar sein. Die Prüfziffer `0` kann daher entfallen.
