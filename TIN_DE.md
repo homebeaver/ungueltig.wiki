@@ -25,6 +25,9 @@ Die Steueridentifikationsnummer ist eine elfstellige Ziffernfolge, die elfte Ste
 
 - `12720320213` : hat zwei Ziffer doppelt 0 und 1 (!) und wurde angeblich vergeben <!-- gschnaid -->
 
+#### Prüfzeichensystem
+Das verwendete Variante des [[MOD-11,10]] Verfahrens ist ein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
 #### Quellen
 - Konstruktionsregeln veröffentlicht in Bayerisches Landesamt für Steuern [elster.de (pdf)](https://download.elster.de/download/schnittstellen/Pruefung_der_Steuer_und_Steueridentifikatsnummer.pdf).
 - [Wikipedia](https://de.wikipedia.org/wiki/Steuerliche_Identifikationsnummer)
