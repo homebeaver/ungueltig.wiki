@@ -1,10 +1,7 @@
 <!--- ### TIN_RO --->
 
 ### RUMÄNIEN Codul de înregistrare fiscală (CIF)
-siehe [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
-
-Die rumänische Steuerverwaltung vergibt TINs, die nur auf amtlichen Steuerdokumenten aufgeführt sind und nur für steuerliche Zwecke verwendet werden können. Die TIN (Codul de înregistrare fiscală) wird auch für Personen ohne steuerlichen Wohnsitz in Rumänien vergeben und unterscheidet sich 
-von der Personenidentifikationsnummer (CNP). 
+Die rumänische Steuerverwaltung vergibt TINs, die nur auf amtlichen Steuerdokumenten aufgeführt sind und nur für steuerliche Zwecke verwendet werden können. Die TIN (Codul de înregistrare fiscală) wird auch für Personen ohne steuerlichen Wohnsitz in Rumänien vergeben und unterscheidet sich von der Personenidentifikationsnummer (CNP). 
 
 Die [CNP](https://en.wikipedia.org/wiki/National_identification_number#Romania) wird vom Innenministerium vergeben und sind in Ausweisen aufgeführt. CIF und CNP haben das gleiche Format und nutzen dasselbe Prüfzeichenvefahren. Daher erkenne ich nicht, dass es sich dabei um verschiedene Identifikatoren handelt.
 
@@ -40,6 +37,7 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 Das verwendete MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [CNP wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Romania)
+- [Număr de identificare fiscală (ro)](https://ro.wikipedia.org/wiki/Num%C4%83r_de_identificare_fiscal%C4%83)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_RO.pdf|pdf/TIN_-_country_sheet_RO_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
-
