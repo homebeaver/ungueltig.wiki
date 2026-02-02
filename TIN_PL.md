@@ -1,8 +1,6 @@
 <!--- ### TIN_PL --->
 
 ### POLEN Numer PESEL
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Poland) oder [Wikipedia (pl)](https://pl.wikipedia.org/wiki/PESEL)
-
 Per 1.09.2011 erkennt Polen die elfstellige PESEL-Nummer, die natürlichen Personen zugewiesen wird, als Steuer-Identifikationsnummer an. 
 
 #### Abkürzungen
@@ -30,5 +28,7 @@ Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt:
 Das verwendete [[MOD-10#9731]] Verfahren (ähnlich in [[VATIN_HU]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Poland) 
+- [Wikipedia (pl)](https://pl.wikipedia.org/wiki/PESEL)
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_PL.pdf|pdf/TIN_-_country_sheet_PL_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
