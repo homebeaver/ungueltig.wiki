@@ -57,7 +57,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_PT]]| |  |
 [[TIN_RO]]<br>(PID)| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}zz \color{grey}999 \color{blue}p}$$ | TidRO
 [[TIN_SE]]<br>(PID)| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
-[[TIN_SI]]| |  |
+[[TIN_SI]]| davčna številka | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_SK]]| Daňové identifikačné číslo (DIČ) | $${\color{red}1 \color{grey}234567890}$$ | [[MOD 11]]
 
 ### Quellen
