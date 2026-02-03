@@ -1,4 +1,4 @@
-<!--- ### MOD 11 --->
+<!--- ### MOD-11 --->
 
 ### MOD 11 Prüfzeichensystem
 Der Algorithmus mit der gewichteten Quersumme wird häufig verwendet, obwohl er wie das [[MOD 10]] Verfahren **nicht** zu den standardisierten Verfahren zählt.
@@ -21,7 +21,7 @@ Bei der Fahrzeug-Identifizierungs-Nummer (FIN) sind auch Alphazeichen zugelassen
 Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersumme](https://de.wikipedia.org/wiki/Quersumme) der Nummer.
 
 #### Wert
-Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] und [TIN_SK]] verwendet. 
+Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] und [[TIN_SK]] verwendet. 
 
 #### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
@@ -30,7 +30,7 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
-$${ G_i = i }$$ wird auch für [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI] verwendet.
+$${ G_i = i }$$ wird auch für [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
 
 #### andere Gewichtungen 
 
