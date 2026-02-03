@@ -22,9 +22,12 @@ Die TIN ist auf den eigens von der portugiesischen Steuerverwaltung ausgestellte
 - `136695973` : valide, als VATIN ungültig. Quelle pruefziffernberechnung.de
 - `501964843` : valide, als VATIN ungültig. Quelle https://old.formvalidation.io/validators/vat/
 - `504308548` : valide, als VATIN ungültig. Quelle https://www.adresslabor.de/en/products/vat-id-no-check.html
+- PT `510728189` : gültige VATIN. CLARANET II SOLUTIONS S.A., PORTO
+- PT `501728210` : gültige VATIN. SAMORINOX MONTAGENS METALOMECANICAS LDA, SAMORA CORREIA
+- PT `503067490` : gültige VATIN. LIVRARIA CAPA RICA LDA, COSTA DA CAPARICA
 
 #### Prüfzeichensystem
-Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfziffer ist die Differenz des Restes zu 11. Bei 10 wird nicht X, sondern 0 verwendet.
+Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Die Prüfziffer ist die Differenz des Restes zu 11. Bei 10 wird 0 verwendet.
 
 #### Quellen
 - [different identification numbers Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Portugal) 

@@ -27,7 +27,7 @@ Besonderheiten:
 
 #### Länge und Formate
 
-zwölf Zeichen, neun Ziffern, die Neunte ist Prüfziffer beim [[MOD 11 Verfahren|MOD 11#i]], die letzen drei Zeichen `B` und eine Subnummer spielen für die MOD 11 Validierung keine Rolle.
+zwölf Zeichen, neun Ziffern, die Neunte ist Prüfziffer beim [[MOD 11 Verfahren|MOD-11#i]], die letzen drei Zeichen `B` und eine Subnummer spielen für die MOD 11 Validierung keine Rolle.
 
 Uw ob-nummer ziet er zo uit:
 
