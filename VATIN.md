@@ -39,7 +39,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | $${\color{red}02 \color{grey}345678 \color{blue}P}$$   | MOD 26
 [[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | $${\color{red}8 \color{grey}234567 \color{blue}p}$$ <br> $${\color{black}6 \color{grey}4090392 \color{blue}p}$$ <br> $${\color{orange}901231 \color{grey}012 \color{blue}p}$$ | MOD 11
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11,10]]
-[[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | $${\color{grey}12345678}$$                             | [[MOD-11#234567]]
+[[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | $${\color{grey}12345678}$$                             | [[MOD 11#234567]]
 [[VATIN_EE]] | Käibemaksukohustuslase registreeri-misnumber (KMKR-number) | $${\color{grey}12345678 \color{blue}p}$$               | [[ MOD-10#371]]
 [[VATIN_EL]] | Arithmos Forologikou Mitroou FPA (A.Φ.M.)                  | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11-2]] Variante
 [[VATIN_ES]] | el número de identificación a efectos del Impuesto sobre el Valor Anadido (N.IVA) | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
@@ -59,7 +59,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_RO]] | cod de înregistrare în scopuri de TVA (TVA)                | $${\color{red}1 \color{grey}(23456789) \color{blue}p}$$   | [[MOD 11]]
 [[VATIN_SE]] | Registreringsnummer för mervärdesskatt (MomsNr.)           | $${\color{grey}123456789 \color{blue}p \color{black}01}$$ | [[LUHN]]
 [[VATIN_SI]] | davčna številka (DDV)                                      | $${\color{red}1 \color{grey}234567 \color{blue}p}$$       | [[MOD 11#i]]
-[[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)    | $${\color{grey}1234567890}$$                              | [[MOD-11#wert]]
+[[VATIN_SK]] | Identifikačné číslo pre daň z pridanej hodnoty (IČ DPH)    | $${\color{grey}1234567890}$$                              | [[MOD 11#wert]]
 [[VATIN_GB]] | value added tax registration number (VAT Reg.No.)          | $${\color{grey}1234567 \color{blue}pp \color{lightgrey}001}$$ <br> $${\color{orange}8888 \color{grey}123 \color{blue}pp}$$     | MOD 97, 9755
 
 ### [[BELGIEN le numéro d’identification à la taxe sur la valeur ajoutée|VATIN_BE]]
