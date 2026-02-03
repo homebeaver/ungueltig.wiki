@@ -24,7 +24,7 @@ Die eindeutige persönliche Identifikationsnummer RČ (mit der TIN vergleichbare
 - `2022749619` : valide, VATIN ungültig
 
 #### Prüfzeichensystem
-Das verwendete einfache [[MOD 11 Verfahren|MOD-11#Wert]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Wert der Nummer muss ohne Rest durch `11` teilbar sein. Die Prüfziffer `0` kann daher entfallen.
+Das verwendete einfache [[MOD-11#wert]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Wert der Nummer muss ohne Rest durch `11` teilbar sein. Die Prüfziffer `0` kann daher entfallen.
 
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Slovakia) 
