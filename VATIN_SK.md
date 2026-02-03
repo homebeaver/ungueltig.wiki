@@ -21,7 +21,7 @@ Es gibt keine Prüfziffer. Die DPH muss durch 11 teilbar sein.
 - zehn, nur Ziffer, ohne Prüfziffer 
 
 #### Prüfzeichensystem
-Das verwendete einfache [[MOD 11 Verfahren|MOD 11#Wert]] ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Wert der Nummer muss ohne Rest durch `11` teilbar sein. Die Prüfziffer `0` kann daher entfallen.
+Das verwendete einfache [[MOD-11#Wert]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Der Wert der Nummer muss ohne Rest durch `11` teilbar sein. Die Prüfziffer `0` kann daher entfallen.
 
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]]
