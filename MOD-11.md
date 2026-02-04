@@ -23,7 +23,8 @@ Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersum
 #### Wert
 Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] und [[TIN_SK]] verwendet. 
 
-#### Index
+<a name="index"></a>
+#### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
 
 ![zehnstellige ISBN](https://upload.wikimedia.org/wikipedia/commons/d/d8/ISBNundEAN.jpg)
