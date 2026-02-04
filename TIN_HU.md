@@ -22,7 +22,7 @@ Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf 
 - `8234560018` : erfunden, valide
 
 #### Prüfzeichensystem
-Es wird eine Variante des [[MOD 11 Verfahrens|MOD-11.md#i]] verwendet.
+Es wird eine Variante des [[MOD 11 #i Verfahrens|MOD-11#i]] verwendet.
 
 #### Quellen
 - [Wikipedia (hu) Adóazonosító jel](https://hu.wikipedia.org/wiki/Ad%C3%B3azonos%C3%ADt%C3%B3_jel)
