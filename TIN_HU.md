@@ -22,6 +22,7 @@ Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf 
 - `8234560018` : erfunden, valide
 
 #### Prüfzeichensystem
+<!-- in chrom funktioniert der link: -->
 Es wird eine Variante des [[MOD 11 #i Verfahrens|MOD-11#i]] verwendet.
 
 #### Quellen

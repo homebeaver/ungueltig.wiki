@@ -56,7 +56,4 @@ Diese Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de 
 
 #### Varianten
 
-<!-- 
-    [[EG‐Nummer]] [[VATIN_BG]] [[VATIN_CZ]] [[VATIN_LT]] [[VATIN_LV]] 
-    
--->
+[[EG‐Nummer]], [[VATIN_BG]], [[VATIN_CZ]], [[VATIN_LT]], [[VATIN_LV]] 
