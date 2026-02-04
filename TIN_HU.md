@@ -13,7 +13,7 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
 - `8gebtt999p` : 10 Ziffern. adóazonosító jel beginnend mit const `8`
 - `gebtt` : Geburtsdatum, Anzahl der Tage seit dem 1. Januar 1867
 - `999` : Geburtenzähler, um am selben Tag Geborene zu unterscheiden 
-- `p` : Die Prüfziffer wird gebildet, indem die ersten Ziffern jeweils mit der entsprechenden Position in der TIN multipliziert werden (erste Ziffer mit 1, zweite mit 2 usw.). Die Summe dieser Produkte wird durch 11 geteilt; der Rest der Division entspricht `p` an der zehnten Stelle [[MOD-11#i]] Variante. Ein Geburtenzähler wird nicht vergeben, wenn der Rest der Division durch 11 gleich 10 ist.
+- `p` : Die Prüfziffer wird gebildet, indem die ersten Ziffern jeweils mit der entsprechenden Position in der TIN multipliziert werden (erste Ziffer mit 1, zweite mit 2 usw.). Die Summe dieser Produkte wird durch 11 geteilt; der Rest der Division entspricht `p` an der zehnten Stelle [[MOD-11#index]] Variante. Ein Geburtenzähler wird nicht vergeben, wenn der Rest der Division durch 11 gleich 10 ist.
     
 
 #### Beispiele
@@ -23,7 +23,7 @@ Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf 
 
 #### Prüfzeichensystem
 <!-- in chrom funktioniert der link: -->
-Es wird eine Variante des [[MOD 11 #i Verfahrens|MOD-11#i]] verwendet.
+Es wird eine Variante des [[MOD 11 #i Verfahrens|MOD-11#index]] verwendet.
 
 #### Quellen
 - [Wikipedia (hu) Adóazonosító jel](https://hu.wikipedia.org/wiki/Ad%C3%B3azonos%C3%ADt%C3%B3_jel)
