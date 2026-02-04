@@ -1,13 +1,13 @@
 <!--- ### TIN_HU --->
 
 ### UNGARN adóazonosító jel
-Ungarn stellt sowohl natürlichen als auch juristischen Personen TINs aus. Für natürlichen Personen heißt die TIN „adóazonosító jel“. Sie wird nicht auf amtlichen Identitätsnachweisen aufgeführt. Die TIN ist auf dem Chip des aktuellen Personalausweises gespeichert.
+Ungarn stellt sowohl natürlichen als auch juristischen Personen TINs aus. Für natürlichen Personen heißt die TIN „adóazonosító jel“. Die TIN ist auf dem Chip des aktuellen Personalausweises gespeichert.
 
 Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerpflichtiges Einkommen erhält oder staatliche Subventionen beantragt. Die Zahlstelle muss diese Nummer in den Zahlungsunterlagen angeben. 
 
 #### Abkürzungen
 - adóazonosító jel : 10 Ziffern
-- Adószám : 11-stellige Steuernummer für jur.Personen
+- Adószám : 11-stellige Steuernummer für jur.Personen `xxxxxxxp-y-zz`
 
 #### Aufbau
 - `8gebtt999p` : 10 Ziffern. adóazonosító jel beginnend mit const `8`
@@ -15,7 +15,6 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
 - `999` : Geburtenzähler, um am selben Tag Geborene zu unterscheiden 
 - `p` : Die Prüfziffer wird gebildet, indem die ersten Ziffern jeweils mit der entsprechenden Position in der TIN multipliziert werden (erste Ziffer mit 1, zweite mit 2 usw.). Die Summe dieser Produkte wird durch 11 geteilt; der Rest der Division entspricht `p` an der zehnten Stelle [[MOD-11#i]] Variante. Ein Geburtenzähler wird nicht vergeben, wenn der Rest der Division durch 11 gleich 10 ist.
     
-- `xxxxxxxp-y-zz` : Adószám : 11-stellige Steuernummer
 
 #### Beispiele
 Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf der ungarischen TIN Karte. Bei Personalausweisen, die nach dem 1.1.2016 ausgestellt wurden, ist die TIN auf dem Chip gespeichert. 
