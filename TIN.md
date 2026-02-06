@@ -46,12 +46,12 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_FR]]| |  | TODO
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
 [[TIN_HU]]| adóazonosító jel | $${\color{black}8 \color{orange}23456 \color{grey}999 \color{blue}p}$$ | [[MOD-11]]
-[[TIN_IE]]| |  |
-[[TIN_IT]]| |  | todo
+[[TIN_IE]]| | Personal Public Service Number | todo
+[[TIN_IT]]| | Codice fiscale | todo
 [[TIN_LT]]<br>(PID)| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
-[[TIN_LU]]| |  |
+[[TIN_LU]]| |  | todo
 [[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
-[[TIN_MT]]| |  |
+[[TIN_MT]]| |  | todo
 [[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | VATidPT
 [[TIN_PL]]<br>(PID)| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
 [[TIN_PT]]| Número de identificação fiscal (NIF) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
