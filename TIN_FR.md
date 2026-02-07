@@ -13,7 +13,7 @@ Die NIF sollte nicht mit der Nummer der Sozialversicherung (NIRPP oder NIR) verw
 - NIRPP : numéro d'inscription au répertoire des personnes physiques
 
 #### Aufbau
-- `99 99 999 999 999` : die erste Ziffer ist eine „0“, eine „1“, eine „2“ oder eine „3“. Für die EDV-Verarbeitung muss die Nummer als Block von 13 Ziffern ohne Leerschritte werden 
+- `99 99 999 999 ppp` : die erste Ziffer ist eine „0“, „1“, „2“ oder eine „3“. Für die EDV-Verarbeitung muss die Nummer als Block von 13 Ziffern ohne Leerschritte werden, die numerischen Prüfzeichen sind 3-stellig.
 
 #### Beispiele
 - `30 23 217 600 053` : gültig, 
@@ -22,6 +22,7 @@ Die NIF sollte nicht mit der Nummer der Sozialversicherung (NIRPP oder NIR) verw
 - `3999999999331` : gültig, die größt mögliche mit $${ \left( \color{red}3 \color{grey}999999999 \right) \space {mod} \space 511 = \color{blue}331 }$$
 
 #### Prüfzeichensystem
+Das verwendete, einfache [[MOD-511]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 - Concaténer C1, C2, C3, C4, C5, C6, C7, C8, C9, C10 ;
 - Obtenir le résultat **modulo 511** du résultat précédent
