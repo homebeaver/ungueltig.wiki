@@ -46,8 +46,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_FR]]| numéro d’identification fiscale (NIF) | $${\color{red}3 \color{grey}234567890 \color{blue}ppp}$$ | [[MOD-511]]
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
 [[TIN_HU]]| adóazonosító jel | $${\color{black}8 \color{orange}23456 \color{grey}999 \color{blue}p}$$ | [[MOD-11]]
-[[TIN_IE]]| | Personal Public Service Number | todo
-[[TIN_IT]]| | Codice fiscale | todo
+[[TIN_IE]]| Personal Public Service Number (PPS) | $${\color{grey}1234567 \color{blue}P}$$ <br> $${\color{grey}1234567 \color{blue}P \color{red}W}$$| [[MOD-23]]
+[[TIN_IT]]| Codice fiscale | | todo
 [[TIN_LT]]<br>(PID)| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | VATidLT
 [[TIN_LU]]| |  | todo
 [[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV

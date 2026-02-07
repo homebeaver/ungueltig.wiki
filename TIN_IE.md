@@ -4,8 +4,7 @@
 Die zur Identifizierung der Steuerpflichtigen verwendete Nummer ist die Personal Public Service Number (PPS-Nummer). Diese Nummer wird vom Amt für soziale Absicherung vergeben, dient jedoch auch dem Finanzamt zur Identifikation von Steuerpflichtigen.  
 
 #### Abkürzungen
-- PPS
-- PPSN : Personal Public Service Number
+- PPS : Personal Public Service
 
 #### Aufbau
 - `9999999P(W)` : 7 Ziffern + 1 (Prüfzeichen) und optional Buchstabe `W`
