@@ -5,11 +5,12 @@ Die französischen Steuerbehörden erteilen allen natürlichen Personen, die zur
 
 Für juristische Personen ist die entsprechende Kennung die 9-stellige [[SIREN-Nummer|SIRENE#SIREN]].
 
-Die NIF sollte nicht mit der Nummer der Sozialversicherung verwechselt werden.
+Die NIF sollte nicht mit der Nummer der Sozialversicherung (NIRPP oder NIR) verwechselt werden.
 
 #### Abkürzungen
 - NIF : numéro d’identification fiscale
 - SPI : simplification des procédures d'imposition
+- NIRPP : numéro d'inscription au répertoire des personnes physiques
 
 #### Aufbau
 - `99 99 999 999 999` : die erste Ziffer ist eine „0“, eine „1“, eine „2“ oder eine „3“. Für die EDV-Verarbeitung muss die Nummer als Block von 13 Ziffern ohne Leerschritte werden 
