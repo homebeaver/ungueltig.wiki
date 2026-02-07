@@ -15,7 +15,8 @@ In France, the INSEE code is used as a social insurance number, a national ident
 #### Beispiele
 - `30 23 217 600 053` : gültig, 
 3023217600 mod 511 = 53
-- `0000000001001` : gültig, die kleinst mögliche $${ \left( 0000000001 \right) \space {mod} \space 511 = \color{blue}001 }$$
+- `0000000001001` : gültig, die kleinst mögliche mit $${ \left( 0000000001 \right) \space {mod} \space 511 = \color{blue}001 }$$
+- `3999999999311` : gültig, die größt mögliche mit $${ \left( 3999999999 \right) \space {mod} \space 511 = \color{blue}311 }$$
 
 #### Prüfzeichensystem
 
