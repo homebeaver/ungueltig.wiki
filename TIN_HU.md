@@ -20,11 +20,11 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
 Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf der ungarischen TIN Karte. Bei Personalausweisen, die nach dem 1.1.2016 ausgestellt wurden, ist die TIN auf dem Chip gespeichert. 
  
 - `8234560018` : erfunden, valide
-- `840000001¿` : 2te Person am 8. Juli 1976 geboren 
+- `8400000021` : 2te Person am 8. Juli 1976 geboren 
 
 #### Prüfzeichensystem
 <!-- in chrom funktioniert der link: -->
-Es wird eine Variante des [[MOD 11 #i Verfahrens|MOD-11#index]] verwendet.
+Es wird eine Variante des [[MOD 11 Verfahrens|MOD-11#i]] verwendet.
 
 #### Quellen
 - [Wikipedia (hu) Adóazonosító jel](https://hu.wikipedia.org/wiki/Ad%C3%B3azonos%C3%ADt%C3%B3_jel)
