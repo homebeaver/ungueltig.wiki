@@ -11,7 +11,7 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
 
 #### Aufbau
 - `8gebtt999p` : 10 Ziffern. adóazonosító jel beginnend mit const `8`
-- `gebtt` : Geburtsdatum, Anzahl der Tage seit dem 1. Januar 1867
+- `gebtt` : Geburtsdatum, Anzahl der Tage seit dem 1. Januar 1867, bei `36500` haben wir den 8. Dezember 1966
 - `999` : Geburtenzähler, um am selben Tag Geborene zu unterscheiden 
 - `p` : Die Prüfziffer wird gebildet, indem die ersten Ziffern jeweils mit der entsprechenden Position in der TIN multipliziert werden (erste Ziffer mit 1, zweite mit 2 usw.). Die Summe dieser Produkte wird durch 11 geteilt; der Rest der Division entspricht `p` an der zehnten Stelle [[MOD-11#index]] Variante. Ein Geburtenzähler wird nicht vergeben, wenn der Rest der Division durch 11 gleich 10 ist.
     
