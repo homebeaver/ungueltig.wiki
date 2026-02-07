@@ -5,9 +5,10 @@ Die zur Identifizierung der Steuerpflichtigen verwendete Nummer ist die Personal
 
 #### Abkürzungen
 - PPS
+- PPSN : Personal Public Service Number
 
 #### Aufbau
-- `9999999L(L)` : 7 Ziffern + 1 oder 2 Buchstaben
+- `9999999P(W)` : 7 Ziffern + 1 (Prüfzeichen) und optional Buchstabe `W`
 
 The format of the PPS number was defined as being nine characters in length, consisting of 7 digits in positions 1 to 7, followed by a check character in position 8, with either a space or the letter "W" in position 9. However, from 1 January 2013 a new range of PPS numbers were introduced by including an additional alphabetic character, other than "W", in position 9.
 
@@ -16,12 +17,10 @@ The character in position 8 still operates as the check character for all existi
 The check character is calculated using a weighted addition of all the numbers and modulus calculation (known as Modulus 23). It therefore checks for incorrectly entered digits and for digit transposition (digits in the wrong order will alter the sum due to weightings). 
 
 #### Beispiele
-- `123456783` : gültig ΚΟΛΛΑΡΟΣ ΑΝΤΩΝΙΟΣ ΕΥΑΓΓΕΛΟΣ. Quelle: pruefziffernberechnung.de
-- `040127797` : valide, Quelle: SAP 
-- `023456780` : valide, aus https://old.formvalidation.io/validators/vat/
+- `1234567FA` : gültig, mit PrüfZeichen `F`. Quelle: wikipedia
 
 #### Prüfzeichensystem
-Es wird eine Variante des [[MOD 23]] Verfahrens verwendet, wie [[VATIN_EL]].
+Das verwendete [[MOD-23]] Verfahren (wie [[VATIN_IE]]) ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Ireland) 
