@@ -7,7 +7,7 @@ Die zur Identifizierung der Steuerpflichtigen verwendete Nummer ist die Personal
 - PPS : Personal Public Service
 
 #### Aufbau
-- `9999999P(W)` : 7 Ziffern + 1 (Prüfzeichen) und optional Buchstabe `W`
+- `9999999P(A)` : 7 Ziffern + apha-Prüfzeichen und optional Buchstaben `A` bis `I`
 
 The format of the PPS number was defined as being nine characters in length, consisting of 7 digits in positions 1 to 7, followed by a check character in position 8, with either a space or the letter "W" in position 9. However, from 1 January 2013 a new range of PPS numbers were introduced by including an additional alphabetic character, other than "W", in position 9.
 

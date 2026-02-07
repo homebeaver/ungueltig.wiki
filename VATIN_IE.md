@@ -21,7 +21,7 @@ Ab 01.01.2013 8 oder 9 Zeichen. Beim neunstelligen Format ist die Prüfziffer an
 - IE `6433435F` : gültig EOBO LIMITED, SHANNON aus https://old.formvalidation.io/validators/vat/
 - IE `6433435OA` : valide, aber ungültig, aus https://old.formvalidation.io/validators/vat/
 - IE `9950958B` : gültig HAUPPAUGE DIGITAL EUROPE SARL, DUBLIN aus [adresslabor.de](https://www.adresslabor.de/en/products/vat-id-no-check.html) und
-- IE `2251597K`, `8Y93637V` (old Style), `6693587J` alle ungültig
+- IE `8Z49289F`, `2251597K`, `8Y93637V` (old Style), `6693587J` alle ungültig
 
 #### Länge und Formate
 - (alt) acht, die zweite Stelle kann und die letzte Stelle muss ein Buchstabe sein 
@@ -31,7 +31,7 @@ oder
 - $${\color{grey}1234567 \color{blue}P \color{red}A}$$
 
 #### Prüfzeichensystem
-Das verwendete MOD 23 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD-23]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]] enthält Infos für drei Formate: Version 1 (old Style), Version 2 (new Style 8 characters), Version 3 (new Style 9 characters)
