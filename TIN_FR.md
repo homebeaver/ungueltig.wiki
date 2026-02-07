@@ -3,7 +3,7 @@
 ### FRANKREICH numéro d’identification fiscale (NIF)
 Die französischen Steuerbehörden erteilen allen natürlichen Personen, die zur Abgabe einer Steuererklärung verpflichtet sind, eine Steuer-Identifikationsnummer (numéro d’identification fiscale – NIF). Ursprünglich hieß die Nummer SPI.
 
-Für juristische Personen ist die entsprechende Kennung die 9-stellige [[SIREN-Nummer|SIRENE#SIREN]].
+Für juristische Personen ist die entsprechende Kennung die 9-stellige [[SIREN-Nummer|SIRENE#siren]].
 
 Die NIF sollte nicht mit der Nummer der Sozialversicherung (NIRPP oder NIR) verwechselt werden.
 
@@ -24,7 +24,7 @@ Die NIF sollte nicht mit der Nummer der Sozialversicherung (NIRPP oder NIR) verw
 #### Prüfzeichensystem
 
 - Concaténer C1, C2, C3, C4, C5, C6, C7, C8, C9, C10 ;
-- Obtenir le résultat modulo 511 du résultat précédent
+- Obtenir le résultat **modulo 511** du résultat précédent
 - Vérifier le nombre = Reste. Si reste <100, C11 = 0. Si reste <10, C11 = 0 et C12 = 0
 
 #### Quellen
