@@ -1,4 +1,4 @@
-<!--- ### MOD 10 --->
+<!--- ### MOD-10 --->
 
 ### MOD 10 Prüfzeichensystem
 Der bekannteste Vertreter dieses Systems ist der [[LUHN]]-Algorithmus.
