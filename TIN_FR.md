@@ -3,7 +3,9 @@
 ### FRANKREICH numéro d’identification fiscale (NIF)
 Die französischen Steuerbehörden erteilen allen natürlichen Personen, die zur Abgabe einer Steuererklärung verpflichtet sind, eine Steuer-Identifikationsnummer (numéro d’identification fiscale – NIF). Ursprünglich hieß die Nummer SPI.
 
-In France, the INSEE code is used as a social insurance number, a national identification number, for taxation purposes, for employment, etc.
+Für juristische Personen ist die entsprechende Kennung die 9-stellige [[SIREN-Nummer|SIRENE#SIREN]].
+
+Die NIF sollte nicht mit der Nummer der Sozialversicherung verwechselt werden.
 
 #### Abkürzungen
 - NIF : numéro d’identification fiscale
