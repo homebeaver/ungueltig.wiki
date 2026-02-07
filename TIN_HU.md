@@ -20,6 +20,7 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
 Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf der ungarischen TIN Karte. Bei Personalausweisen, die nach dem 1.1.2016 ausgestellt wurden, ist die TIN auf dem Chip gespeichert. 
  
 - `8234560018` : erfunden, valide
+- `840000002¿` : 2te Person am 8. Juli 1976 geboren 
 
 #### Prüfzeichensystem
 <!-- in chrom funktioniert der link: -->
