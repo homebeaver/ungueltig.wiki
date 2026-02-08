@@ -9,16 +9,16 @@ Die einzige zulässige TIN ist die von der Finanzbehörde (Agenzia delle Entrate
 Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
 
 - `SSSNNN99M99Z999P` : 16 Zeichen (6 Buchstaben + 2 Ziffern + 1 Buchstabe + 2 Ziffern + 1 Buchstabe + 3 Ziffern + 1 Buchstabe)  
-- `SSSNNN` : Name und Vorname
-SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); <br> NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
-
-- `99M99` : Geburtsdatum und Geschlecht 
-YY are the last digits of the birth year; M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); 
-
-- `Z999` : Geburtsort
+- `SSSNNN` : Name und Vorname <br>
+SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); <br> 
+NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
+- `99M99` : Geburtsdatum und Geschlecht <br>
+YY are the last digits of the birth year; <br>
+M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); <br>
+DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); 
+- `Z999` : Geburtsort <br>
 Z999 is an area code specific to the municipality where the person was born—country-wide codes are used for foreign countries; 
-
-P is a parity character as calculated by adding together characters in the even and odd positions, and dividing them by 26.
+- `P` is a parity character as calculated by adding together characters in the even and odd positions, and dividing them by 26.
 
 #### Beispiele
 Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsnachweisen angeführt. Sie ist jedoch auf der Krankenversicherungskarte und auf der TIN-Karte angegeben: 
