@@ -68,3 +68,4 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 - [[NORWEGEN fødselsnummer|TIN_NO]]
 - [[ISLAND kennitala|TIN_IS]]
 - [[BRASILIEN Cadastro de Pessoas Físicas (CPF)|CPF]]
+- [[CHILE Rol Único Nacional|TIN_CL]]

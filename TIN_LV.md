@@ -1,13 +1,7 @@
 <!--- ### TIN_LV --->
 
-TODO : Niederlanden ( burgerservicenummer ) , Frankreich ( code INSEE ), Chile ( Rol Único Nacional oder RUN ).
-
-
 ### LETTLAND personas kods
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) und [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
-
-Die von Lettland vergebenen persönlichen Identifikationscodes (PIC, PK) sind auf amtlichen Identitätsnachweisen angeführt. Die PIC dient als TIN. Sie findet in jedem amtlichen Dokument und bei jedem offiziellen Vorgang Anwendung. Die Zuweisung erfolgt durch das Amt für Staatsbürgerschafts- und Einwanderungsangelegenheiten des Innenministeriums im Zuge der Aufnahme und Aktualisierung von Daten über natürliche Personen im Bevölkerungsregister. Der 
-persönliche Identifikationscode bleibt unverändert, es sei denn, dass ein Geburtsdatum präzisiert oder eine Person adoptiert wird. 
+Die von Lettland vergebenen persönlichen Identifikationscodes (PIC, PK) sind auf amtlichen Identitätsnachweisen angeführt. Die PIC dient als TIN. Sie findet in jedem amtlichen Dokument und bei jedem offiziellen Vorgang Anwendung. Die Zuweisung erfolgt durch das Amt für Staatsbürgerschafts- und Einwanderungsangelegenheiten des Innenministeriums im Zuge der Aufnahme und Aktualisierung von Daten über natürliche Personen im Bevölkerungsregister. Der persönliche Identifikationscode bleibt unverändert, es sei denn, dass ein Geburtsdatum präzisiert oder eine Person adoptiert wird. 
 
 Der einzige Unterschied zwischen der PIC und der TIN ist der Bindestrich zwischen der 6. und der 7. Stelle: In der TIN entfällt der Bindestrich. Infolge der Änderungen der nationalen Rechtsvorschriften werden ab dem 1. Juli 2017 persönliche Identifikationscodes ohne Angabe des Geburtsdatums vergeben. Ab dem 1. Juli 2017 ausgegebene persönliche bestehen weiterhin aus 11 Ziffern; jeder persönliche Identifikationscode wird nur einmal vergeben. Bis zum 30. Juni 2017 werden wie bisher persönliche Identifikationscodes vergeben, deren erste sechs Ziffern aus dem Geburtsdatum bestehen. Die Struktur der vor dem 1. Juli 2017 ausgegebenen persönlichen Identifikationscodes wird sich nicht ändern. 
 <!-- 
@@ -41,6 +35,9 @@ Die CNP ist auf den diversen amtlichen Identitätsnachweisen angeführt:
 Das verwendete MOD-11 Verfahren (wie bei [[VATIN_LV]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) 
+- [Personas kods (lv)](https://lv.wikipedia.org/wiki/Personas_kods_(Latvija))
+- [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_LV.pdf|pdf/TIN_-_country_sheet_LV_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#kods
 

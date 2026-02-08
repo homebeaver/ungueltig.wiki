@@ -13,9 +13,13 @@ Für natürliche Personen mit maltesischer Staatsangehörigkeit verwendet Malta 
 Die TIN ist auf den folgenden amtlichen Identitätsnachweisen angeführt: 
 - Passport
 - Personalausweis
+
+https://www.consilium.europa.eu/prado/en/MLT-BO-04001/image-364636.html
+https://www.consilium.europa.eu/prado/en/MLT-BO-03001/image-261329.html
+
 - `00110M` : Quelle: passport.de
-- `040127797` : valide, Quelle: SAP 
-- `023456780` : valide, aus https://old.formvalidation.io/validators/vat/
+- `13751801` : image-364636.html
+- `0346979M` : image-261329.html
 
 #### Prüfzeichensystem
 Es wird eine Variante des [[MOD 11-2]] Verfahrens verwendet, wie [[VATIN_EL]].
