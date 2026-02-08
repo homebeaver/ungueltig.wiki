@@ -10,9 +10,7 @@ Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten ital
 
 - `SSSNNN99M99Z999P` : 16 Zeichen (6 Buchstaben + 2 Ziffern + 1 Buchstabe + 2 Ziffern + 1 Buchstabe + 3 Ziffern + 1 Buchstabe)  
 - `SSSNNN` : Name und Vorname
-SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); 
-
-NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
+SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); <br> NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
 
 - `99M99` : Geburtsdatum und Geschlecht 
 YY are the last digits of the birth year; M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); 
