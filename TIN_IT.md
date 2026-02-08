@@ -30,6 +30,7 @@ Italien stellt eine öffentliche Website zur Verifizierung von TINs bereit, unte
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Italy) 
 - [Wikipedia (it)](https://it.wikipedia.org/wiki/Codice_fiscale)
+- https://github.com/DavidePastore/codice-fiscale/blob/master/src/Validator.php
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_IT.pdf|pdf/TIN_-_country_sheet_IT_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
 
