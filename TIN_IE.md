@@ -7,7 +7,7 @@ Die zur Identifizierung der Steuerpflichtigen verwendete Nummer ist die Personal
 - PPS : Personal Public Service
 
 #### Aufbau
-- `9999999P(A)` : 7 Ziffern + apha-Prüfzeichen und optional Buchstaben `A` bis `I`
+- `9999999P(A)` : 7 Ziffern + apha-Prüfzeichen und optional Buchstaben `A` bis `I` und `W`
 
 The format of the PPS number was defined as being nine characters in length, consisting of 7 digits in positions 1 to 7, followed by a check character in position 8, with either a space or the letter "W" in position 9. However, from 1 January 2013 a new range of PPS numbers were introduced by including an additional alphabetic character, other than "W", in position 9.
 
@@ -17,6 +17,7 @@ The check character is calculated using a weighted addition of all the numbers a
 
 #### Beispiele
 - `1234567FA` : gültig, mit PrüfZeichen `F`. Quelle: wikipedia
+- `8473625EW` : gültig, mit PrüfZeichen `E` und `W` (number assigned before 1 January 2013)
 
 #### Prüfzeichensystem
 Das verwendete [[MOD-23]] Verfahren (wie [[VATIN_IE]]) ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
