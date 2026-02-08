@@ -19,8 +19,8 @@ SSS are the first three consonants in the family name (the first vowel and then 
 Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsnachweisen angeführt. Sie ist jedoch auf der Krankenversicherungskarte und auf der TIN-Karte angegeben: 
 
 - `MRTMTT91D08F205J` : aus wikipedia
-- `040127797` : valide, Quelle: SAP 
-- `023456780` : valide, aus https://old.formvalidation.io/validators/vat/
+- `MRYWLM80A01H501H` : valide
+- `MRWYLM80A01H501H` : valide, zwei Zeichen vertauscht 
 
 #### Prüfzeichensystem
 Es wird eine Variante des [[?????MOD 11-2]] Verfahrens verwendet, wie [[VATIN_EL]].
