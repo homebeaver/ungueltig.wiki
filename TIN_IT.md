@@ -21,6 +21,7 @@ Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsna
 - `MRTMTT91D08F205J` : aus wikipedia
 - `MRYWLM80A01H501H` : valide
 - `MRWYLM80A01H501H` : valide, zwei Zeichen vertauscht 
+- `MRN LCU 00A01 H501 J` : aus https://it.wikipedia.org/wiki/Omocodia
 
 #### Prüfzeichensystem
 Es wird eine Variante des [[?????MOD 11-2]] Verfahrens verwendet, wie [[VATIN_EL]].
