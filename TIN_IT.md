@@ -8,18 +8,17 @@ Die einzige zulässige TIN ist die von der Finanzbehörde (Agenzia delle Entrate
 #### Aufbau
 Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
 
-- `SSSNNN99L99Z999P` : 16 Zeichen (6 Buchstaben + 
-2 Ziffern + 1 Buchstabe + 
-2 Ziffern + 1 Buchstabe + 
-3 Ziffern + 1 Buchstabe)  
-
+- `SSSNNN99M99Z999P` : 16 Zeichen (6 Buchstaben + 2 Ziffern + 1 Buchstabe + 2 Ziffern + 1 Buchstabe + 3 Ziffern + 1 Buchstabe)  
+- `SSSNNN` : Name und Vorname
 SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); 
 
 NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
 
+- `99M99` : Geburtsdatum und Geschlecht 
 YY are the last digits of the birth year; M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); 
 
-ZZZZ is an area code specific to the municipality where the person was born—country-wide codes are used for foreign countries; 
+- `Z999` : Geburtsort
+Z999 is an area code specific to the municipality where the person was born—country-wide codes are used for foreign countries; 
 
 P is a parity character as calculated by adding together characters in the even and odd positions, and dividing them by 26.
 
@@ -32,7 +31,7 @@ Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsna
 - `MRN LCU 00A01 H501 J` : aus https://it.wikipedia.org/wiki/Omocodia
 
 #### Prüfzeichensystem
-Es wird eine Variante des [[?????MOD 11-2]] Verfahrens verwendet, wie [[VATIN_EL]].
+Es wird eine proprietäres [[MOD-26IT]] Verfahren verwendet.
 
 Italien stellt eine öffentliche Website zur Verifizierung von TINs bereit, unter der sowohl die tatsächliche Existenz einer TIN als auch die Übereinstimmung einer TIN mit den vorliegenden Identitätsdaten werden kann. Zudem kann ein spezielles Softwareprogramm Überprüfung italienischer TINs von der Website der italienischen Finanzbehörde (Agenzia delle Entrate) heruntergeladen werden (zu diesem Zweck auf der linken Seite „Programma“ auswählen). 
 
