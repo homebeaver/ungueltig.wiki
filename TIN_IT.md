@@ -6,14 +6,22 @@ Die einzige zulässige TIN ist die von der Finanzbehörde (Agenzia delle Entrate
 #### Abkürzungen
 
 #### Aufbau
-- `LLLLLL99L99L999L` : 16 Zeichen (6 Buchstaben + 
+Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
+
+- `SSSNNN99L99Z999P` : 16 Zeichen (6 Buchstaben + 
 2 Ziffern + 1 Buchstabe + 
 2 Ziffern + 1 Buchstabe + 
 3 Ziffern + 1 Buchstabe)  
 
-Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
+SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); 
 
-SSS are the first three consonants in the family name (the first vowel and then an X are used if there are not enough consonants); NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; YY are the last digits of the birth year; M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); ZZZZ is an area code specific to the municipality where the person was born—country-wide codes are used for foreign countries; X is a parity character as calculated by adding together characters in the even and odd positions, and dividing them by 26.
+NNN is the first name, of which the first, third and fourth consonants are used—exceptions are handled as in family names; 
+
+YY are the last digits of the birth year; M is the letter for the month of birth—letters are used in alphabetical order, but only the letters A to E, H, L, M, P, R to T are used (thus, January is A and October is R); DD is the day of the month of birth—in order to differentiate between genders, 40 is added to the day of birth for women (thus a woman born on 3 May has ...E43...); 
+
+ZZZZ is an area code specific to the municipality where the person was born—country-wide codes are used for foreign countries; 
+
+P is a parity character as calculated by adding together characters in the even and odd positions, and dividing them by 26.
 
 #### Beispiele
 Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsnachweisen angeführt. Sie ist jedoch auf der Krankenversicherungskarte und auf der TIN-Karte angegeben: 
