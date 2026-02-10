@@ -9,13 +9,11 @@ Die einzige zulässige TIN ist die von der Finanzbehörde (Agenzia delle Entrate
 Codice Fiscale wird aus Name, Vorname, Geburtsdatum, Geschlecht und Geburtsort errechnet. Bei diesem Verfahren sind Dubletten möglich. Diese Fälle, [Omocodia](https://it.wikipedia.org/wiki/Omocodia) genannt, werden im Steuerregister eliminiert. Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
 
 - `SSSNNN99M99Z999P` : 16 Zeichen (mit maximal 7 Ziffern)  
-- `SSSNNN` : Name und Vorname <br>
-SSS 3 Konsonanten des Nachnamens; <br> 
-NNN 3 Konsonanten des Vornamens; 
+- `SSSNNN` : Name und Vorname, drei Konsonanten des Nachnamens und drei Konsonanten des Vornamens; 
 - `99M99` : Geburtsdatum und Geschlecht <br>
-YY Jahr ohne Jahrhundert; <br>
-M Kodierung des Monats A-E, H, L, M, P, R-T (A für Januar, B für Februar, R für Oktober); <br>
-DD Tag im Monat, bei Frauen wird 40 addiert (damit ist auch das Geschlecht kodiert); 
+`YY` Jahr ohne Jahrhundert; <br>
+`M` Kodierung des Monats A-E, H, L, M, P, R-T (A für Januar, B für Februar, R für Oktober); <br>
+`DD` Tag im Monat, bei Frauen wird 40 addiert (damit ist auch das Geschlecht kodiert); 
 - `Z999` : Geburtsregion, [Belfiore-Code](https://it.wikipedia.org/wiki/Codice_catastale) (Gemeindeschlüssel des Geburtsortes oder Staates); 
 - `P` : Prüfbuchstabe nach einem proprietären Modulo 26 Verfahren.
 
