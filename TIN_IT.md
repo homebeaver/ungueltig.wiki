@@ -19,13 +19,16 @@ DD Tag im Monat, bei Frauen wird 40 addiert (damit ist auch das Geschlecht kodie
 - `Z999` : Geburtsregion, [Belfiore-Code](https://it.wikipedia.org/wiki/Codice_catastale) (Gemeindeschlüssel des Geburtsortes oder Staates); 
 - `P` : Prüfbuchstabe nach einem proprietären Modulo 26 Verfahren.
 
+#### Omocodia
+Dubletten werden eliminiert, indem die Ziffern durch Buchstaben ersetzt werden. Das Prüfzeichen wird neu berechnet.
+
 #### Beispiele
 Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsnachweisen angeführt. Sie ist jedoch auf der Krankenversicherungskarte und auf der TIN-Karte angegeben: 
 
 - `MRTMTT91D08F205J` : aus wikipedia
 - `MRYWLM80A01H501H` : valide
 - `MRWYLM80A01H501H` : valide, zwei Zeichen vertauscht 
-- `MRNLCU00A01H501J` : aus https://it.wikipedia.org/wiki/Omocodia
+- `MRNLCU00A01H501J` : aus https://it.wikipedia.org/wiki/Omocodia kann eine TIN für Lucio Marano oder Luca Moreno sein. Beide am 1.Jan.2000 in Rom geboren.
 
 #### Prüfzeichensystem
 Es wird eine proprietäres [[MOD-26]] Verfahren verwendet.
