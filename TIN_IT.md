@@ -29,7 +29,7 @@ Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsna
 - `MRNLCU00A01H501J` : aus https://it.wikipedia.org/wiki/Omocodia kann eine TIN für Lucio Marano oder Luca Moreno sein. Beide am 1.Jan.00 in Rom geboren.
 
 #### Prüfzeichensystem
-Es wird eine proprietäres [[MOD-26]] Verfahren verwendet.
+Es wird eine proprietäres [[MOD-26]] https://github.com/homebeaver/standard-validator/commit/84f62ee7b951978149cf5d84944f55e22e911a08#diff-6fcacdd56b7b12ac3383727cda84d1aeedf87a572c988b5e617c1546ffb1e121 Verfahren verwendet.
 
 Italien stellt angeblich eine öffentliche Website zur Verifizierung von TINs bereit, unter der sowohl die tatsächliche Existenz einer TIN als auch die Übereinstimmung einer TIN mit den vorliegenden Identitätsdaten werden kann. Zudem kann ein spezielles Softwareprogramm Überprüfung italienischer TINs von der Website der italienischen Finanzbehörde (Agenzia delle Entrate) heruntergeladen werden (zu diesem Zweck auf der linken Seite „Programma“ auswählen). Beides habe ich nicht gefunden.
 
