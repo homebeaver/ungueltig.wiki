@@ -73,6 +73,9 @@ Die Formel für Berechnung der Prüfziffer ist dann
  
 $${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
+Sie wird für [[TIN_HU]] und [[ECIndexNumber]] (mit $${\color{blue}p = X}$$
+) verwendet.
+
 #### andere Gewichtungen 
 
 #### 234567

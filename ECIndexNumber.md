@@ -11,5 +11,5 @@ Die [Indexnummer (de.wikipedia)](https://de.wikipedia.org/wiki/Indexnummer_(EU))
 
 #### Prüfzeichensystem
 
-[[MOD 11]]
+[[MOD 11#ileft]]
 
