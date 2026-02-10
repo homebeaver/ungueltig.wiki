@@ -31,6 +31,16 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
+Implementierung in `class Modulus11iWeightCheckDigit` und in Unterklassen:
+
+```java 
+public final class VATidSICheckDigit extends Modulus11iWeightCheckDigit { ...
+
+public class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
+
+public class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
+```
+
 $${ G_i = i }$$ wird auch für [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
 
 ```
