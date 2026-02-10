@@ -6,7 +6,7 @@ Die einzige zulässige TIN ist die von der Finanzbehörde (Agenzia delle Entrate
 #### Abkürzungen
 
 #### Aufbau
-Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
+Codice Fiscale wird aus Name, Vorname, Geburtsdatum, Geschlecht und Geburtsort errechnet. Bei diesem Verfahren sind Dubletten möglich. Diese Fälle, [Omocodia](https://it.wikipedia.org/wiki/Omocodia) genannt, und werden im Steuerregister eliminiert. Eine TIN ist gültig, wenn sie im von der Agenzia delle Entrate verwalteten italienischen Steuerregister eingetragen ist.
 
 - `SSSNNN99M99Z999P` : 16 Zeichen (mit maximal 7 Ziffern)  
 - `SSSNNN` : Name und Vorname <br>
