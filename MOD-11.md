@@ -41,7 +41,7 @@ public class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
 public class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
 ```
 
-$${ G_i = i }$$ wird auch für [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
+$${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
 
 ```
 // implementierung:
@@ -62,6 +62,15 @@ Modulus11XCheckDigit (position, from right to left, with X)
 Modulus11XiLeftCheckDigit (from left to right, with X)
  for EC index numbers
 ```
+
+#### Gewichtung i von links nach rechts
+Dazu muss die **Nummer mit Prüfziffer** anders dargestellt werden
+
+$${Z_1 Z_2 Z_3 Z_4 \ldots Z_n \color{blue}p}$$
+
+Die Formel für Berechnung der Prüfziffer ist dann
+ 
+$${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
 #### andere Gewichtungen 
 
