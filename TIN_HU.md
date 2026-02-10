@@ -24,7 +24,7 @@ Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf 
 
 #### Prüfzeichensystem
 <!-- in chrom funktioniert der link: -->
-Es wird eine Variante des [[MOD 11 Verfahrens|MOD-11#i]] verwendet.
+Es wird eine Variante des [[MOD 11 Verfahrens|MOD-11#ileft]] verwendet.
 
 #### Quellen
 - [Wikipedia (hu) Adóazonosító jel](https://hu.wikipedia.org/wiki/Ad%C3%B3azonos%C3%ADt%C3%B3_jel)

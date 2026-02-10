@@ -63,7 +63,8 @@ Modulus11XiLeftCheckDigit (from left to right, with X)
  for EC index numbers
 ```
 
-#### Gewichtung i von links nach rechts
+#### Gewichtung $${i}$$ von links nach rechts
+<a name="ileft"></a>
 Dazu muss die **Nummer mit Prüfziffer** anders dargestellt werden
 
 $${Z_1 Z_2 Z_3 Z_4 \ldots Z_n \color{blue}p}$$
