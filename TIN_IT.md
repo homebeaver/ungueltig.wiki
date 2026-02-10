@@ -17,7 +17,7 @@ YY Jahr ohne Jahrhundert; <br>
 M Kodierung des Monats A-E, H, L, M, P, R-T (A für Januar, B für Februar, R für Oktober); <br>
 DD Tag im Monat, bei Frauen wird 40 addiert (damit ist auch das Geschlecht kodiert); 
 - `Z999` : Geburtsregion <br>
-Z999 Belfiore-Code (Gemeindeschlüssel des Geburtsortes); 
+Z999 [Belfiore-Code](https://it.wikipedia.org/wiki/Codice_catastale) (Gemeindeschlüssel des Geburtsortes oder Staates); 
 - `P` : Prüfbuchstabe nach einem proprietären Modulo 26 Verfahren.
 
 #### Beispiele
