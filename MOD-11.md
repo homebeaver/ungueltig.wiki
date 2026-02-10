@@ -33,6 +33,26 @@ Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnumme
 
 $${ G_i = i }$$ wird auch für [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
 
+```
+// implementierung:
+ModulusCheckDigit
+ |
+ |
+Modulus11iWeightCheckDigit (position, from right to left)
+ | | for TIN_NL, TIN_PT  |
+ | | VAT NL, SI, SK      |
+ | |                   Modulus11iLeftCheckDigit (from left to right)
+ | |                     for TIN_HU
+ | |
+ | VATidSICheckDigit
+ |
+Modulus11XCheckDigit (position, from right to left, with X)
+ | for ISBN, ISSN, extended in Modulus11FINCheckDigit
+ |
+Modulus11XiLeftCheckDigit (from left to right, with X)
+ for EC index numbers
+```
+
 #### andere Gewichtungen 
 
 #### 234567

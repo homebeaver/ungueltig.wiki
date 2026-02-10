@@ -28,8 +28,8 @@ Die TIN ist auf amtlichen Identitätsnachweisen (Pass, Perso, Führerschein) ang
 Das verwendete zweistufige MOD-11 Verfahren (wie bei [[VATIN_LT]]) ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Latvia) 
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Lithuania) 
 - [Wikipedia (lt)](https://lt.wikipedia.org/wiki/Asmens_kodas)
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_LT.pdf|pdf/TIN_-_country_sheet_LT_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
-- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#moduli-31
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#kods
