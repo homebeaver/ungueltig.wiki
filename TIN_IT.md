@@ -31,7 +31,7 @@ Die von Italien vergebenen Codice fiscale sind nicht auf amtlichen Identitätsna
 #### Prüfzeichensystem
 Es wird eine proprietäres [[MOD-26]] Verfahren verwendet.
 
-Italien stellt eine öffentliche Website zur Verifizierung von TINs bereit, unter der sowohl die tatsächliche Existenz einer TIN als auch die Übereinstimmung einer TIN mit den vorliegenden Identitätsdaten werden kann. Zudem kann ein spezielles Softwareprogramm Überprüfung italienischer TINs von der Website der italienischen Finanzbehörde (Agenzia delle Entrate) heruntergeladen werden (zu diesem Zweck auf der linken Seite „Programma“ auswählen). 
+Italien stellt angeblich eine öffentliche Website zur Verifizierung von TINs bereit, unter der sowohl die tatsächliche Existenz einer TIN als auch die Übereinstimmung einer TIN mit den vorliegenden Identitätsdaten werden kann. Zudem kann ein spezielles Softwareprogramm Überprüfung italienischer TINs von der Website der italienischen Finanzbehörde (Agenzia delle Entrate) heruntergeladen werden (zu diesem Zweck auf der linken Seite „Programma“ auswählen). Beides habe ich nicht gefunden.
 
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Italy) 
