@@ -10,8 +10,11 @@ The number does not contain any information about the person to whom it is assig
 - sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
-- `99999999P` : 9 Ziffern, oft im Format NNNN.NN.NNN
+- $${Z_8 \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
+ : 9 Ziffern, oft im Format `NNNN.NN.NNP`
 - `P` : Prüfziffer 
+
+$${ \left( \sum_{i=1}^8 i+1 \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
 Berechnung (Algorithmus): \(((N_{1}\times 9)+(N_{2}\times 8)+(N_{3}\times 7)+(N_{4}\times 6)+(N_{5}\times 5)+(N_{6}\times 4)+(N_{7}\times 3)+(N_{8}\times 2))\quad (\mod 11)=N_{9}\).
 
