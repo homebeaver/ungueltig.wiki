@@ -34,13 +34,13 @@ Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnumme
 Implementierung in `Modulus11iBSNCheckDigit` für [[TIN_NL]] und [[VATIN_NL]], `Modulus11iWeightCheckDigit` mit Unterklassen:
 
 ```java 
-public final class Modulus11iBSNCheckDigit extends ModulusCheckDigit { ...
+class Modulus11iBSNCheckDigit extends ModulusCheckDigit { ...
 
-public final class VATidSICheckDigit extends Modulus11iWeightCheckDigit { ...
+final class VATidSICheckDigit extends Modulus11iWeightCheckDigit { ...
 
-public class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
+class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
 
-public class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
+final class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
 ```
 
 $${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
@@ -61,7 +61,7 @@ Modulus11iWeightCheckDigit (position, from right to left)
  | VATidSICheckDigit
  |
 Modulus11XCheckDigit (position, from right to left, with X)
- | for ISBN, ISSN, extended in Modulus11FINCheckDigit
+ | for ISBN, ISSN, superclass for Modulus11FINCheckDigit
  |
 Modulus11XiLeftCheckDigit (from left to right, with X)
  for EC index numbers
