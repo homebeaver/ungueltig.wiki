@@ -14,11 +14,15 @@ The number does not contain any information about the person to whom it is assig
  : 9 Ziffern, oft im Format `NNNN.NN.NNP`
 - `P` : Prüfziffer 
 
-$${ \left( \sum_{i=1}^8 i+1 \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
+Berechnung der Prüfziffer:
 
+$${ \left( \sum_{i=1}^8 (i+1) \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
+
+<!--
 Berechnung (Algorithmus): \(((N_{1}\times 9)+(N_{2}\times 8)+(N_{3}\times 7)+(N_{4}\times 6)+(N_{5}\times 5)+(N_{6}\times 4)+(N_{7}\times 3)+(N_{8}\times 2))\quad (\mod 11)=N_{9}\).
 
 Die niederländische Burgerservicenummer (BSN) ist eine 9-stellige Zahl, deren letzte Ziffer eine Prüfziffer ist, um die Gültigkeit durch das [11-er Prüfverfahren (Modulo 11)](https://www.iri.com/blog/test-data/netherlands-social-fiscal/) zu bestätigen. Der Algorithmus gewichtet die ersten 8 Ziffern absteigend von 9 bis 2, berechnet die Summe, und die Prüfziffer wird so gewählt, dass die Gesamtsumme durch 11 teilbar ist.
+-->
 
 #### Beispiele
 Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Führerschein und im Reisepass.
