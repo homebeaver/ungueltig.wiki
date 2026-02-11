@@ -31,9 +31,11 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
-Implementierung in `class Modulus11iWeightCheckDigit` und in Unterklassen:
+Implementierung in `Modulus11iBSNCheckDigit` für [[TIN_NL]] und [[VATIN_NL]], `Modulus11iWeightCheckDigit` mit Unterklassen:
 
 ```java 
+public final class Modulus11iBSNCheckDigit extends ModulusCheckDigit { ...
+
 public final class VATidSICheckDigit extends Modulus11iWeightCheckDigit { ...
 
 public class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
@@ -41,18 +43,20 @@ public class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
 public class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
 ```
 
-$${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[NL|VATIN_NL]], [[TIN_NL]], [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
+$${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
 
 ```
 // implementierung:
 ModulusCheckDigit
- |
+ |  |
+ | Modulus11iBSNCheckDigit
+ |  for TIN_NL, superclass for VATIN_NL
  |
 Modulus11iWeightCheckDigit (position, from right to left)
- | | for TIN_NL, TIN_PT  |
- | | VAT NL, SI, SK      |
- | |                   Modulus11iLeftCheckDigit (from left to right)
- | |                     for TIN_HU
+ | | for TIN_PT   |
+ | | VAT SI, SK   |
+ | |            Modulus11iLeftCheckDigit (from left to right)
+ | |              for TIN_HU
  | |
  | VATidSICheckDigit
  |
