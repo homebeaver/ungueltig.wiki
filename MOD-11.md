@@ -71,8 +71,9 @@ Modulus11XiLeftCheckDigit (from left to right, with X)
 ```
 -->
 
-#### Gewichtung $${i}$$ von links nach rechts
 <a name="ileft"></a>
+
+#### Gewichtung $${i}$$ von links nach rechts
 Dazu muss die **Nummer mit Prüfziffer** anders dargestellt werden
 
 $${Z_1 Z_2 Z_3 Z_4 \ldots Z_n \color{blue}p}$$
@@ -81,11 +82,10 @@ Die Formel für Berechnung der Prüfziffer ist dann
  
 $${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
-Sie wird für [[TIN_HU]] und [[ECIndexNumber]] (mit $${\color{blue}p = X}$$
-) verwendet.
-
 #### Übersicht der Anwendungen 
-Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist ist die Prüfziffer selber: es ist entweder der `moduls 11` der gewichteten Summe oder die Differenz zu 11.
+Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist ist die Prüfziffer selber: 
+- es ist entweder der `moduls 11` der gewichteten Summe 
+- oder die Differenz zu 11
 
 index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 ------ | ---------------- | -------------------- | -------------
