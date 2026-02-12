@@ -85,17 +85,18 @@ Sie wird für [[TIN_HU]] und [[ECIndexNumber]] (mit $${\color{blue}p = X}$$
 ) verwendet.
 
 #### Übersicht der Anwendungen 
+Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist ist die Prüfziffer selber: es ist entweder der `moduls 11` der gewichteten Summe oder die Differenz zu 11.
 
-index  | Prüfziffer 10 | Prüfziffer MOD | Anwendungen
------- | ---------------- | -------------- | -------------
-[i](#i) | `0`               | modulus 11     | [[TIN_NL]] <br> [[VATIN_NL]]
-[i](#i) | `0` (0 ist ungültig) | modulus 11     | [[TIN_SI]] <br> [[VATIN_SI]]
-[i](#i) | `0`               | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]]
-[i](#i) | `P` neuberechnen  | modulus 11           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
-[ileft](#ileft) | nicht vergeben | modulus 11          | [[TIN_HU]]   
-[i](#i)    | `X`            | (11 - modulusResult) | [[ISBN]]   
-[i](#i)    | `X`            | (11 - modulusResult) | [[ISSN]]   
-[ileft](#ileft) | `X`     | modulus 11           | [[ECIndexNumber]]   
+index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
+------ | ---------------- | -------------------- | -------------
+[i](#i) | `0`             | `moduls 11`            | [[TIN_NL]] <br> [[VATIN_NL]]
+[i](#i) | 0 wird nicht vergeben <br> bei 10 `0` verwendet | `moduls 11` | [[TIN_SI]] <br> [[VATIN_SI]]
+[i](#i) | `0`             | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]]
+[i](#i) | `P` neuberechnen | `moduls 11`           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
+[ileft](#ileft) | nicht vergeben | `moduls 11`     | [[TIN_HU]]   
+[i](#i)    | `X`           | (11 - modulusResult) | [[ISBN]]   
+[i](#i)    | `X`           | (11 - modulusResult) | [[ISSN]]   
+[ileft](#ileft) | `X`     | `moduls 11`            | [[ECIndexNumber]]   
 
 #### andere Gewichtungen 
 
