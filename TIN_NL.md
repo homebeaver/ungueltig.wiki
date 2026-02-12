@@ -10,14 +10,14 @@ The number does not contain any information about the person to whom it is assig
 - sofinummer (acronym) : sofi stands for so-ciaal (social) fi-scaal (fiscal)
 
 #### Aufbau
-- $${Z_8 \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
+- $${Z_9 Z_8 \ldots Z_4 Z_3 Z_2 \color{blue}P}$$
  : 9 Ziffern, oft im Format `NNNN.NN.NNP`
 
 Berechnung der Prüfziffer:
 
-$${ \left( \sum_{i=1}^8 (i+1) \cdot Z_i \right) \space {mod} \space 11 \space {mod} \space 10 = \color{blue}p }$$
+$${ \left( \sum_{i=2}^9 i \cdot Z_i \right) \space {mod} \space 11 \space {mod} \space 10 = \color{blue}P }$$
 
-Der Algorithmus gewichtet die ersten 8 Ziffern absteigend von 9 bis 2, berechnet die Summe, und die Prüfziffer wird so gewählt, dass die Gesamtsumme durch 11 teilbar ist. Ist die Prüfziffer 10, so wird $${ \color{blue}p = 0 }$$ 
+Der Algorithmus gewichtet die ersten 8 Ziffern absteigend von 9 bis 2, berechnet die Summe, und die Prüfziffer wird so gewählt, dass die Gesamtsumme durch 11 teilbar ist. Ist die Prüfziffer 10, so wird $${ \color{blue}P = 0 }$$ 
 
 #### Beispiele
 Die Burgerservicenummer ist auf der Rückseite vom Personalausweis, auf dem Führerschein und im Reisepass.

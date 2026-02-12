@@ -49,14 +49,16 @@ $${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[PT|VATIN_PT]], [
 // implementierung:
 ModulusCheckDigit
  |  |
- | Modulus11iBSNCheckDigit
- |  for TIN_NL, superclass for VATIN_NL
+ | Modulus11iBSNCheckDigit (position, from right to left)
+ |  for TIN_NL,   |
+ |  superclass    |
+ |  for VATIN_NL  |
+ |               Modulus11iLeftCheckDigit (from left to right)
+ |                for TIN_HU, superclass for VATIN_LT TIN_LT TIN_EE
  |
 Modulus11iWeightCheckDigit (position, from right to left)
- | | for TIN_PT   |
- | | VAT SI, SK   |
- | |            Modulus11iLeftCheckDigit (from left to right)
- | |              for TIN_HU
+ | | for TIN_PT
+ | | VAT SI, SK
  | |
  | VATidSICheckDigit
  |
