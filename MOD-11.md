@@ -74,7 +74,7 @@ Modulus11XiLeftCheckDigit (from left to right, with X)
 <a name="ileft"></a>
 
 #### Gewichtung $${i}$$ von links nach rechts
-Dazu muss die **Nummer mit Prüfziffer** anders dargestellt werden
+Dazu muss die **Nummer mit Prüfziffer** anders dargestellt werden. Die Ziffern werden von links nach rechts durchnummeriert
 
 $${Z_1 Z_2 Z_3 Z_4 \ldots Z_n \color{blue}p}$$
 
