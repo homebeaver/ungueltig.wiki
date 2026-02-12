@@ -31,6 +31,7 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
+<!--
 Implementierung in `Modulus11iBSNCheckDigit` für [[TIN_NL]] und [[VATIN_NL]], `Modulus11iWeightCheckDigit` mit Unterklassen:
 
 ```java 
@@ -68,6 +69,7 @@ Modulus11XCheckDigit (position, from right to left, with X)
 Modulus11XiLeftCheckDigit (from left to right, with X)
  for EC index numbers
 ```
+-->
 
 #### Gewichtung $${i}$$ von links nach rechts
 <a name="ileft"></a>
@@ -81,6 +83,19 @@ $${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue
 
 Sie wird für [[TIN_HU]] und [[ECIndexNumber]] (mit $${\color{blue}p = X}$$
 ) verwendet.
+
+#### Übersicht der Anwendungen 
+
+index  | Prüfziffer 10 | Prüfziffer MOD | Anwendungen
+------ | ---------------- | -------------- | -------------
+[[#i]] | `0`               | modulus 11     | [[TIN_NL]] <br> [[VATIN_NL]
+[[#i]] | `0` (0 ist ungültig) | modulus 11     | [[TIN_SI]] <br> [[VATIN_SI]
+[[#i]] | `0`               | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]
+[[#i]] | `P` neuberechnen  | modulus 11           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
+[[ileft]] | nicht vergeben | modulus 11          | [[TIN_HU]]   
+[[#i]]    | `X`            | (11 - modulusResult) | [[ISBN]]   
+[[#i]]    | `X`            | (11 - modulusResult) | [[ISSN]]   
+[[ileft]] | `X`            | modulus 11           | [[ECIndexNumber]]   
 
 #### andere Gewichtungen 
 
