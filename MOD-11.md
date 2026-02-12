@@ -89,13 +89,13 @@ Sie wird für [[TIN_HU]] und [[ECIndexNumber]] (mit $${\color{blue}p = X}$$
 index  | Prüfziffer 10 | Prüfziffer MOD | Anwendungen
 ------ | ---------------- | -------------- | -------------
 [i](#i) | `0`               | modulus 11     | [[TIN_NL]] <br> [[VATIN_NL]]
-[i](#i) | `0` (0 ist ungültig) | modulus 11     | [[TIN_SI]] <br> [[VATIN_SI]
+[i](#i) | `0` (0 ist ungültig) | modulus 11     | [[TIN_SI]] <br> [[VATIN_SI]]
 [i](#i) | `0`               | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]]
 [i](#i) | `P` neuberechnen  | modulus 11           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
-[ileft](./#ileft) | nicht vergeben | modulus 11          | [[TIN_HU]]   
+[ileft](#ileft) | nicht vergeben | modulus 11          | [[TIN_HU]]   
 [i](#i)    | `X`            | (11 - modulusResult) | [[ISBN]]   
 [i](#i)    | `X`            | (11 - modulusResult) | [[ISSN]]   
-[ileft](./#ileft) | `X`     | modulus 11           | [[ECIndexNumber]]   
+[ileft](#ileft) | `X`     | modulus 11           | [[ECIndexNumber]]   
 
 #### andere Gewichtungen 
 
