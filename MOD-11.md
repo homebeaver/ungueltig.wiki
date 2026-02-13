@@ -107,20 +107,20 @@ Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]]
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
-<!-- 
-#### 7,9,10,5,8,4,2
-Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|VATIN_FI]] verwendet. Nummern mit $${\color{blue}p}$$ = `X` = `10` werden nicht vergeben.
--->
-
-#### 657234567
-
-Diese Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
-
 #### 75321
 
 Diese Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
 
 <a name="andere"></a>
+
+#### 657234567
+
+Diese Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]] verwendet.
+
+<!-- 
+#### 7,9,10,5,8,4,2
+Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|VATIN_FI]] verwendet. Nummern mit $${\color{blue}p}$$ = `X` = `10` werden nicht vergeben. ===> [[MOD 11-2]] Variante
+-->
 
 #### 2,7,9,1,4,6,3,5,8
 
@@ -128,4 +128,4 @@ Diese Gewichtungen werden für [[RUMÄNIENs Codul de înregistrare fiscală (CIF
 
 #### Varianten
 
-[[EG‐Nummer]], [[VATIN_BG]], [[VATIN_CZ]], [[VATIN_LV]] 
+[[EG‐Nummer]], [[TIN_BG]] und[[VATIN_BG]], [[TIN_CZ]] und [[VATIN_CZ]], [[VATIN_LV]] 

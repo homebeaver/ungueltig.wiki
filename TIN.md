@@ -36,15 +36,15 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 ------- | ------------------ | ------ | ---
 [[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35-123/456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]<br>(PID)| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | VATidBE
-[[TIN_BG]]<br>(PID)| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | VATidBG
+[[TIN_BG]]<br>(PID)| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}pp}$$ | [[MOD-11#andere]]
 [[TIN_CY]]| Tax Identification Code (TIC) | $${\color{red}0 \color{grey}234567 \color{blue}P}$$ | Modulus26CY
-[[TIN_CZ]]<br>(PID)| Identifikační číslo osoby IČO | $${\color{orange}90g231 \color{grey}/999 \color{blue}p}$$ | MOD 11
+[[TIN_CZ]]<br>(PID)| Identifikační číslo osoby IČO | $${\color{orange}90g231 \color{grey}/999 \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
-[[TIN_DK]]<br>(PID)| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | Modulus11DK
+[[TIN_DK]]<br>(PID)| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | [[MOD-11#234567]]
 [[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | [[MOD-11#i]]
-[[TIN_ES]]<br>(PID)| número de identificación fiscal NIF | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | VATidES
+[[TIN_ES]]<br>(PID)| número de identificación fiscal NIF | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
 [[TIN_FI]]<br>(PID)| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | Modulus31
-[[TIN_GR]]| Arithmos Forologikou Mitroou AFM | $${\color{grey}12345678 \color{blue}p}$$ | VATidEL
+[[TIN_GR]]| Arithmos Forologikou Mitroou AFM | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD 11-2]] Variante
 [[TIN_FR]]| numéro d’identification fiscale (NIF) | $${\color{red}3 \color{grey}234567890 \color{blue}ppp}$$ | [[MOD-511]]
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
 [[TIN_HU]]| adóazonosító jel | $${\color{black}8 \color{orange}23456 \color{grey}999 \color{blue}p}$$ | [[MOD-11#ileft]]
@@ -52,7 +52,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_IT]]| Codice fiscale | $${\color{grey}SSSNNN \color{orange}90Ag8 \color{grey}Z999 \color{blue}P}$$ | [[TidITCheckDigit]]
 [[TIN_LT]]<br>(PID)| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_LU]]| |  | todo
-[[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | VATidLV
+[[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_MT]]| |  | todo
 [[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_PL]]<br>(PID)| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
