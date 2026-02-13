@@ -36,7 +36,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[VATIN_AT]] | Umsatzsteuer-Identifikationsnummer (UID-Nr)                | $${\color{black}U \color{grey}9999999 \color{blue}p}$$ | MOD 10 Variante
 [[VATIN_BE]] | Numéro T.V.A. BTW-nummer (Nº TVA BTW-nr.)                  | $${\color{grey}02345678 \color{blue}pp}$$              | [[MOD 97-10]] Variante
 [[VATIN_BG]] | Dank dobawena stoinost (DDS)                               | $${\color{grey}12345678 \color{blue}p}$$ <br> $${\color{orange}901231  \color{grey}01 \color{orange}2 \color{blue}p}$$  | [[MOD-11#andere]] <br> MOD 10
-[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | $${\color{red}02 \color{grey}345678 \color{blue}P}$$   | Modulus26CY
+[[VATIN_CY]] | Arithmos Egrafis FPA (ΦΠΑ)                                 | $${\color{red}02 \color{grey}345678 \color{blue}P}$$   | [[MOD-26_CY]]
 [[VATIN_CZ]] | danove identifikacni cislo (DIC)                           | $${\color{red}8 \color{grey}234567 \color{blue}p}$$ <br> $${\color{black}6 \color{grey}4090392 \color{blue}p}$$ <br> $${\color{orange}901231 \color{grey}012 \color{blue}p}$$ | [[MOD-11#andere]]
 [[VATIN_DE]] | Umsatzsteuer-Identifikationsnummer (USt-IdNr)              | $${\color{grey}12345678 \color{blue}p}$$               | [[MOD 11,10]]
 [[VATIN_DK]] | momsregistreringsnummer (SE-nr.)                           | $${\color{grey}12345678}$$                             | [[MOD-11#234567]]

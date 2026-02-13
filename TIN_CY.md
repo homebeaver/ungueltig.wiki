@@ -21,7 +21,7 @@ In Zypern ausgestellte TINs werden nicht auf amtlichen Identitätsnachweisen auf
 
 
 #### Prüfzeichensystem
-Das verwendete MOD 26 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD-26_CY]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_CY.pdf|pdf/TIN_-_country_sheet_CY_de.pdf]]

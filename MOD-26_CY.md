@@ -1,7 +1,7 @@
 <!--- ### MOD-26_CY --->
 
 ### MOD 26 Prüfzeichensystem (Zypern)
-Das System mit einem alpha Prüfzeichen wird in Zypern für die [Steuernummer] (./TIN_CY#prüfzeichensystem) und [VATIN](./VATIN_CY#prüfzeichensystem) verwendet.
+Das System mit einem alpha Prüfzeichen wird in Zypern für die [Steuernummer](./TIN_CY#prüfzeichensystem) und [VATIN](./VATIN_CY#prüfzeichensystem) verwendet.
 
 #### Format
 $${Z_1 Z_2 Z_3 Z_4 Z_5 Z_6 Z_7 Z_8 \color{blue}P}$$

@@ -21,8 +21,9 @@ Algorithmus unter [stdnum-js](https://github.com/koblas/stdnum-js/blob/main/src/
 - `C1 C2` Can not be 12 (e.g. 12000139V is invalid).
 
 #### Prüfzeichensystem
-Das verwendete MOD 26 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD-26_CY]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
+<!--
 <code>N(1-8)+C(1)
 N(1)={0,1,3,4,5,9} 
 N(1,3,5,7){0,1,2,3,4,5,6,7,8,9} → N(1,3,5,7){1,0,5,7,9,13,15,17,19,21}
@@ -30,6 +31,7 @@ S=N(1)+N(2)+N(3)+N(4)+N(5)+N(6)+N(7)+N(8)
 C(1)=S%26
 C{0-25} → C{A-Z} 
 </code>
+-->
 
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]]
