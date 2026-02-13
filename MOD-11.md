@@ -98,7 +98,7 @@ index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 [i](#i)    | `X`           | (11 - modulusResult) | [[ISSN]]   
 [ileft](#ileft) | `X`     | `moduls 11`            | [[ECIndexNumber]]   
 
-#### andere Gewichtungen 
+### andere Gewichtungen 
 
 #### 234567
 Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
@@ -121,6 +121,10 @@ Diese Gewichtungen werden für [[POLENs Numer identyfikacji podatkowej|VATIN_PL]
 Diese Gewichtungen werden für [[RUMÄNIENs cod de înregistrare în scopuri de TVA|VATIN_RO]] verwendet.
 
 <a name="andere"></a>
+
+#### 2,7,9,1,4,6,3,5,8
+
+Diese Gewichtungen werden für [[RUMÄNIENs Codul de înregistrare fiscală (CIF)|TIN_RO]] verwendet.
 
 #### Varianten
 

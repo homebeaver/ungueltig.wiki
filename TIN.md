@@ -18,20 +18,19 @@ Nicht einheitliche Kodierung (in [[TIN_HU]] als $${\color{orange}DDDDD}$$), manc
 Um die Steuernummer eindeutig zu machen, werden vielfach sogenannte Geburtenzähler verwendet für Personen, die am selben Tag geboren sind. Eine gebräuchliche Praxis ist, für Frauen gerade Zahlen, für Männer ungerade zu nutzen.
 
 #### PIDs ändern sich zeitlebens nicht
-Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$. In Lettland kann jeder seine TIN ändern lassen.n
+Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$. In Lettland kann jeder seine TIN ändern lassen.
 
 ### Tabelle TINs in der EUU
 Die folgende Tabelle verschafft einen Überblick.
-
 <!-- $${\color{black}U}$$ : Konstanter Wert <br>
-  -- wird nicht verwendet -->
+  -- wird nicht verwendet -->>
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
 $${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31 <br>
 $${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
 $${\color{orange}c}$$ : Kodierung des Jahrhunderts, <br>
 $${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts <br>
-$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
+$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>>
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
@@ -58,7 +57,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_PL]]<br>(PID)| Numer PESEL | $${\color{orange}90c231 \color{grey}999g \color{blue}p}$$ | [[MOD-10#9731]]
 [[TIN_PT]]| Número de identificação fiscal (NIF) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
-[[TIN_RO]]<br>(PID)| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}zz \color{grey}999 \color{blue}p}$$ | TidRO
+[[TIN_RO]]<br>(PID)| Codul de înregistrare fiscală (CIF) | $${\color{grey}x \color{orange}901231 \color{red}zz \color{grey}999 \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_SE]]<br>(PID)| personnummer | $${\color{orange}901231 \color{red}- \color{grey}99g \color{blue}p}$$ <br> $${\color{orange}901231 \color{red}+ \color{grey}99g \color{blue}p}$$ | [[LUHN]]
 [[TIN_SI]]| davčna številka | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_SK]]| Daňové identifikačné číslo (DIČ) | $${\color{red}1 \color{grey}234567890}$$ | [[MOD 11#wert]]
