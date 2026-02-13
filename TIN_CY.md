@@ -8,7 +8,7 @@ In Zypern wird eine TIN bei der Registrierung in der Datenbank der Steuerbehörd
 
 #### Aufbau
 
-- `02345678P` : 8 Ziffern und 1 Buchstabe, bei natürlichen Personen ist die erste Ziffer immer 0 (null), 6 (sechs) oder 9 (neun). 
+- `02345678P` : 8 Ziffern und 1 Buchstabe, bei natürlichen Personen ist die erste Ziffer immer `0`, `6` oder `9`. 
 - `P` Prüfzeichen
 
 #### Beispiele
@@ -24,6 +24,5 @@ In Zypern ausgestellte TINs werden nicht auf amtlichen Identitätsnachweisen auf
 Das verwendete MOD 26 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- [Wikipedia (??? fi)](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_CY.pdf|pdf/TIN_-_country_sheet_CY_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
