@@ -20,17 +20,17 @@ Um die Steuernummer eindeutig zu machen, werden vielfach sogenannte Geburtenzäh
 #### PIDs ändern sich zeitlebens nicht
 Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$. In Lettland kann jeder seine TIN ändern lassen.
 
-### Tabelle TINs in der EUU
+### Tabelle TINs in der EU
 Die folgende Tabelle verschafft einen Überblick.
 <!-- $${\color{black}U}$$ : Konstanter Wert <br>
-  -- wird nicht verwendet -->>
+  -- wird nicht verwendet -->
 $${\color{grey}0123 \space ABC}$$ : Ziffern oder Buchstaben <br>
 $${\color{red}01 \space ab}$$ : eingeschränkter Zeichenvorrat <br>
 $${\color{orange}901231}$$ : speziell z.B. Datum 90-12-31 <br>
 $${\color{orange}g}$$ : Kodierung des Geschlechts, <br>
 $${\color{orange}c}$$ : Kodierung des Jahrhunderts, <br>
 $${\color{grey}x}$$ : Kodierung des Jahrhunderts und Geschlechts <br>
-$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>>
+$${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
