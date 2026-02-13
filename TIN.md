@@ -3,7 +3,7 @@
 ## TAX identification number (TIN)
 
 ### EU
-Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Kennzeichen für Personen (PID) und ist in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen aufgeführt. Personenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes).
+Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Kennzeichen für Personen (PID) und ist in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen aufgeführt. Personenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes). Im [[Codice Fiscale|TIN_IT]] sind Geschlecht, Geburtsdatum und -region und sogar der Name kodiert.
 
 #### Region
 Historisch bedingt werden in einigen Personenkennzeichen oder TINs Regionen kodiert, was sich manchmal als überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer wo die TIN vergeben wurde (`46` für Linz). Seit 2021 werden diese Ziffern nicht mehr so vergeben, denn die Finanzämter wurden in einer Reform zentralisiert.
@@ -14,10 +14,13 @@ Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Zi
 #### Geburtsdatum
 Nicht einheitliche Kodierung (in [[TIN_HU]] als $${\color{orange}DDDDD}$$), manchmal $${\color{orange}JJMMTT}$$, manchmal $${\color{orange}TTMMJJ}$$, ohne Jahrhundert. Das Jahrhundert wird in einer Ziffer $${\color{orange}c}$$ kodiert. Die Ziffer kann der Monat sein, z.B. [[TIN_BG]] oder in [[Polen|TIN_PL]], wo bei Geburten vor 1900 zum Monat 80 addiert wird: `999231` bedeutet 31.Dez.1899. Es gibt Fälle, bei denen das genaue Geburtsdatum nicht bekannt ist - dann wird `00` oder `01` als Tag oder `0000`, `0101` als Monat und Tag kodiert. Diese Praxis hat dazu geführt, dass in Gegenden mit starkem Migrantenzuzug passende Nummern am Monatsanfang ausgehen.
 
-#### PIDs ändern sich zeitlebens nicht
-Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$.
+#### Geburtenzähler
+Um die Steuernummer eindeutig zu machen, werden vielfach sogenannte Geburtenzähler verwendet für Personen, die am selben Tag geboren sind. Eine gebräuchliche Praxis ist, für Frauen gerade Zahlen, für Männer ungerade zu nutzen.
 
-### Tabelle TINs in der EU
+#### PIDs ändern sich zeitlebens nicht
+Diese Aussage ist ein Wunsch. Denn in [[Schweden|TIN_SE]] ändert sich die TIN sobald man Hundert wird. Das Jahrhundert wird mit $${\color{red}-}$$ kodiert, bei Hundertjährigen ändert es sich zu $${\color{orange}+}$$. In Lettland kann jeder seine TIN ändern lassen.n
+
+### Tabelle TINs in der EUU
 Die folgende Tabelle verschafft einen Überblick.
 
 <!-- $${\color{black}U}$$ : Konstanter Wert <br>
