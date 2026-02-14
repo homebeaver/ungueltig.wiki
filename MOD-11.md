@@ -128,4 +128,4 @@ Diese Gewichtungen werden für [[RUMÄNIENs Codul de înregistrare fiscală (CIF
 
 #### Varianten
 
-[[EG‐Nummer]], [[TIN_BG]] und[[VATIN_BG]], [[TIN_CZ]] und [[VATIN_CZ]], [[VATIN_LV]] 
+[[EG‐Nummer]], [[TIN_BG]] und [[VATIN_BG]], [[TIN_CZ]] und [[VATIN_CZ]], [[VATIN_LV]] 

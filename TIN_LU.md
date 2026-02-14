@@ -7,12 +7,12 @@ In Luxemburg werden zurzeit keine TIN im eigentlichen Sinn vergeben, doch seit d
 - die dem Gesetz entsprechend in einer Akte einer öffentlichen Verwaltung eingetragen sind, 
 - die die luxemburgische Staatsangehörigkeit besitzen und im Ausland wohnen.
 
-Für juristische Personen ist die TIN elfstellig.
+Für juristische Personen ist die TIN elfstellig. Angeblich wurde dies im Jahre 2014 geändert und auch juristische Personen haben eine 13-stellige TIN. Das Datum ist das Gründungsdatum der Firma.
 
 #### Abkürzungen
 
 #### Aufbau
-- `1234567890P` : 11 Ziffern für juristische Personen
+<!-- `1234567890P` : 11 Ziffern für juristische Personen obsolet -->
 - `YYYYMMDD901LV` : 13 Ziffern für natürliche Personen
 - `YYYYMMDD` : Geburtsdatum 
 - `901` : Geburtenzähler 
@@ -30,7 +30,7 @@ TINs sind im  Sozialversicherungsausweis eingetragen
 
 #### Prüfzeichensystem
 Es gibt drei verschiedene Verfahren, 
-- eines für `P` bei juristischen Personen
+- eines für `P` bei juristischen Personen (obsolet)
 - zwei, die auf die ersten elf Ziffern bei natürliche Personen angewendet werden: [[LUHN]] und Verhoeff
 
 #### Quellen
