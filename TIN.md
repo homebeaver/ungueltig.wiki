@@ -51,7 +51,7 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_IE]]| Personal Public Service Number (PPS) | $${\color{grey}1234567 \color{blue}P}$$ <br> $${\color{grey}1234567 \color{blue}P \color{red}A}$$| [[MOD-23]]
 [[TIN_IT]]| Codice fiscale | $${\color{grey}SSSNNN \color{orange}90Ag8 \color{grey}Z999 \color{blue}P}$$ | [[TidITCheckDigit]]
 [[TIN_LT]]<br>(PID)| asmens kodas | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | [[MOD-11#i]]
-[[TIN_LU]]| |  | todo
+[[TIN_LU]]| Tax Identification Number | $${\color{grey}1234567890 \color{blue}p}$$ <br> $${\color{orange}19901231 \color{grey}999 \color{blue}pp}$$ | [[MOD-11#andere]] <br> [[LUHN]] + Verhoeff
 [[TIN_LV]]<br>(PID)| personas kods | $${\color{orange}3 \color{grey}2 \color{orange}1290 \color{grey}c99g \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_MT]]| |  | todo
 [[TIN_NL]]<br>(PID)| Burgerservicenummer (BSN) | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD-11#i]]
