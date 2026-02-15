@@ -6,6 +6,7 @@ Ungarn stellt sowohl natürlichen als auch juristischen Personen TINs aus. Für 
 Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerpflichtiges Einkommen erhält oder staatliche Subventionen beantragt. Die Zahlstelle muss diese Nummer in den Zahlungsunterlagen angeben. 
 
 #### Abkürzungen
+- ÁFA : Umsatzsteuer
 - adóazonosító jel : 10 Ziffern
 - Adószám : 11-stellige Steuernummer für jur.Personen `xxxxxxxp-y-zz`
 
@@ -17,11 +18,19 @@ Eine natürliche Person erhält eine TIN-Karte spätestens, wenn sie ein steuerp
     
 $${ \left( \sum_{i=1}^9 i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
+#### Aufbau Adószám
+- `1234567p-y-zz` : sieben Ziffern und Prüfziffer, die sich nur aus den ersten 7 Ziffern berechnet (wie bei [[VATIN_HU]])
+- `y` : Umsatzsteuercode 1..5 (ÁFA-kódok)
+- `zz` : Territorialcode 02..51 (Területi kódok)
+
 #### Beispiele
 Die TIN wird nicht auf amtlichen Identitätsnachweisen aufgeführt, sondern auf der ungarischen TIN Karte. Bei Personalausweisen, die nach dem 1.1.2016 ausgestellt wurden, ist die TIN auf dem Chip gespeichert. 
  
 - `8234560018` : erfunden, valide
 - `8400000021` : 2te Person am 8. Juli 1976 geboren 
+- `10663103-2-18` : aus https://innowest.hu/hu/impresszum/
+- `12188224-2-43` : aus https://iranyasereg.hu/impresszum
+- `21588017-2-44` : aus https://www.lidl.hu/c/impresszum/
 
 #### Prüfzeichensystem
 <!-- in chrom funktioniert der link: -->
@@ -32,4 +41,4 @@ Es wird eine Variante des [[MOD 11 Verfahrens|MOD-11#ileft]] verwendet.
 - [Wikipedia (en) National_identification_number](https://en.wikipedia.org/wiki/National_identification_number#Hungary) 
 - [Wikipedia (hu) Adószám](https://hu.wikipedia.org/wiki/Ad%C3%B3sz%C3%A1m)
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_HU.pdf|pdf/TIN_-_country_sheet_HU_de.pdf]]
-- [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
+- [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin), verifiziert keine TINs für jur.Personen
