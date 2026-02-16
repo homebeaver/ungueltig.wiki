@@ -22,6 +22,7 @@ Die kennitala findet man auf der Rückseite vom Personalausweis:
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/e/ef/2024_Iceland_ID_card_%28Nafnsk%C3%ADrteini%29_-_back.png)
 
 - `121212-1239` : siehe oben
+- `120160-3389` : Wikipedia
 
 #### Prüfzeichensystem
 Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
@@ -29,4 +30,4 @@ Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfah
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Iceland) 
 - [Kennitala (is)](https://is.wikipedia.org/wiki/Kennitala)
-- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#f-num
+- https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#kennitala
