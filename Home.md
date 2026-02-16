@@ -27,7 +27,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] ([[VATIN]])
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 ### [[MOD 10/731|MOD 10#731]]
-- [[Reisedokumente|ICAO9303]]
+- [[ICAO Reisedokumente|ICAO9303]]
 ### [[MOD 10/LUHN|LUHN]]
 - [[Kreditkarten|CreditCard]]-Nummern 
 - [[Bahncard]] der DB
