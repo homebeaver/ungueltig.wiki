@@ -94,8 +94,7 @@ index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 [i](#i) | `0`             | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]]
 [i](#i) | `P` neuberechnen | `moduls 11`           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
 [ileft](#ileft) | nicht vergeben | `moduls 11`     | [[TIN_HU]]   
-[i](#i)    | `X`           | (11 - modulusResult) | [[ISBN]]   
-[i](#i)    | `X`           | (11 - modulusResult) | [[ISSN]]   
+[i](#i)    | `X`           | (11 - modulusResult) | [[ISBN]] <br> [[ISSN]]   
 [ileft](#ileft) | `X`     | `moduls 11`            | [[ECIndexNumber]]   
 
 ### andere Gewichtungen 
