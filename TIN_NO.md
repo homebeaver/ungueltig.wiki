@@ -1,12 +1,8 @@
 <!--- ### TIN_NO --->
 
-Schweden ( personnummer ), Norwegen ( fødselsnummer ), Dänemark ( personnummer oder CPR-nummer ), Island ( kennitala ), Estland ( isikukood ), den Niederlanden ( burgerservicenummer ) , Belgien ( rijksregisternummer ), Frankreich ( code INSEE ), Litauen ( asmens kodas ) Chile ( Rol Único Nacional oder RUN ).
-
-
 ### NORWEGEN fødselsnummer
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
-
-Ab 2032 wird sich dies in NO ändern
+Norwegen ist kein EU-Land.
+Ab 2032 wird sich in NO was ändern!
 
 #### Abkürzungen
 
@@ -34,6 +30,6 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
 Das verwendete zweistufige MOD-11 Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
-- https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de
-- [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
+- [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway)
+- [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
 - https://tarkistusmerkit.teppovuori.fi/tarkmerk.htm#f-num
