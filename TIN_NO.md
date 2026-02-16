@@ -13,11 +13,12 @@ Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt s
 - `DDMMYY` der Geburtstag 
 - `ZZG` individuelle Nummer, gerade für weiblich
 - `PP` Prüfzeichen, nach zwei mod-11 Verfahren berechnet
+- `376189452` : Gewichte für p1
+- `5432765432` : Gewichte für p2
 
-- `376189452`
-k1 = 11 - ((3 ×d1 + 7 ×d2 + 6 ×m1 + 1 ×m2 + 8 ×y1 + 9 ×y2 + 4 ×z1 + 5 ×z2 + 2 ×g3 ) mod 11)
+p1 = 11 - ((3 ×d1 + 7 ×d2 + 6 ×m1 + 1 ×m2 + 8 ×y1 + 9 ×y2 + 4 ×z1 + 5 ×z2 + 2 ×g3 ) mod 11)
 
-k2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 ×  z1 + 4 ×  z2 + 3 ×  g3 + 2 ×  k1 ) mod 11).
+p2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 ×  z1 + 4 ×  z2 + 3 ×  g3 + 2 ×  k1 ) mod 11).
 
 #### Beispiele
 Die TIN findet man auf der Rückseite vom Personalausweis: 
