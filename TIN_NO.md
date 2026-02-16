@@ -3,6 +3,7 @@
 ### NORWEGEN fødselsnummer
 Norwegen ist kein EU-Land.
 Ab 2032 wird sich in NO was ändern!
+_In 2017, the Norwegian Ministry of Finance approved changes to the numbering system. After the changes, the number will no longer indicate gender, and the first check digit will be 'released' to become part of the individual number._
 
 #### Abkürzungen
 
@@ -11,9 +12,10 @@ Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt s
 - `DDMMYYZZGPP` : zehn Zeichen 
 - `DDMMYY` der Geburtstag 
 - `ZZG` individuelle Nummer, gerade für weiblich
-- `PP` Prüfzeichen, nach einem mod-11 Verfahren berechnet
+- `PP` Prüfzeichen, nach zwei mod-11 Verfahren berechnet
 
-k1 = 11 - ((3  × d1 + 7 ×  d2 + 6 ×  m1 + 1  × m2 + 8  × y1 + 9 ×  y2 + 4 ×  z1 + 5 ×  z2 + 2 ×  g3 ) mod 11)
+- `376189452`
+k1 = 11 - ((3 ×d1 + 7 ×d2 + 6 ×m1 + 1 ×m2 + 8 ×y1 + 9 ×y2 + 4 ×z1 + 5 ×z2 + 2 ×g3 ) mod 11)
 
 k2 = 11 - ((5  × d1 + 4 ×  d2 + 3  ×  m1 + 2 ×  m2 + 7 ×  y1 + 6 × y2 + 5 ×  z1 + 4 ×  z2 + 3 ×  g3 + 2 ×  k1 ) mod 11).
 
