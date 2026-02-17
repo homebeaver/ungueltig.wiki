@@ -34,11 +34,11 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
 #### 234567
-Die Gewichte lassen sich aus _i_ ermitteln: $${ G_1 = i+1 }$$ 
+Die Gewichte lassen sich ermitteln: $${ G_i = i + 1 }$$:
 
 $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
 
-Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]] bzw. [[CPR-nummer (TIN)|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
+Dieses Verfahren wird [[ISLAND|TIN_IS]], [[NORWEGEN|TIN_NO]] und in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]] bzw. [[CPR-nummer (TIN)|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
@@ -62,12 +62,14 @@ Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdin
 index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 ------ | ---------------- | -------------------- | -------------
 [i](#i) | `0`             | `moduls 11`            | [[TIN_NL]] <br> [[VATIN_NL]]
+[i](#234567) | keine      | `moduls 11`            | [[TIN_DK]] <br> [[VATIN_DK]]
+[i](#234567) | `0`        | (11 - modResult)      | [[TIN_IS]]
 [i](#i) | 0 wird nicht vergeben <br> bei 10 `0` verwendet | `moduls 11` | [[TIN_SI]] <br> [[VATIN_SI]]
-[i](#i) | `0`             | (11 - modulusResult) | [[TIN_PT]] <br> [[VATIN_PT]]
-[i](#i) | `P` neuberechnen | `moduls 11`           | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
-[ileft](#ileft) | nicht vergeben | `moduls 11`     | [[TIN_HU]]   
-[i](#i)    | `X`           | (11 - modulusResult) | [[ISBN]] <br> [[ISSN]]   
-[ileft](#ileft) | `X`     | `moduls 11`            | [[ECIndexNumber]]   
+[i](#i) | `0`             | (11 - modResult)     | [[TIN_PT]] <br> [[VATIN_PT]]
+[i](#i) | `P` neuberechnen | `moduls 11`          | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
+[ileft](#ileft) | nicht vergeben | `moduls 11`    | [[TIN_HU]]   
+[i](#i)    | `X`           | (11 - modResult)   | [[ISBN]] <br> [[ISSN]]   
+[ileft](#ileft) | `X`     | `moduls 11`           | [[ECIndexNumber]]   
 
 ### andere Gewichtungen 
 
