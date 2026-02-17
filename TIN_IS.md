@@ -10,8 +10,9 @@ PZ ist an vorletzten Stelle!
 #### Aufbau
 Eine kennitala besteht aus zehn Ziffern, dem Geburtsdatum, einem Trennzeichen, einer Zufallszahl, der Prüfziffer und einem Jahrhundertzeichen:
 - `DDMMYY-NNPc` : zehn Zeichen 
-- `DDMMYY` der Geburtstag 
+- `DDMMYY` der Geburtstag, $${ D_1 > 3 }$$ für juristische Personen
 - `P` Prüfzeichen, nach mod-11 Verfahren aus den ersten 8 Ziffern berechnet
+- `c` : 8, 9, 0 für das Jahrhundert 
 
 Gewichte:  3, 2, 7, 6, 5, 4, 3 und 2 
 
