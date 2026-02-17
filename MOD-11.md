@@ -23,53 +23,25 @@ Ist die Gewichtung konstant $${ G_i = 1}$$, so entspricht die Summe der [Quersum
 #### Wert
 Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert der Nummer zur Basis 10. Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] und [[TIN_SK]] verwendet. 
 
-#### i
+
 <a name="index"></a>
+
+#### i
 Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
 
 ![zehnstellige ISBN](https://upload.wikimedia.org/wikipedia/commons/d/d8/ISBNundEAN.jpg)
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10).
 
-<!--
-Implementierung in `Modulus11iBSNCheckDigit` für [[TIN_NL]] und [[VATIN_NL]], `Modulus11iWeightCheckDigit` mit Unterklassen:
+#### 234567
+Die Gewichte lassen sich aus _i_ ermitteln: $${ G_1 = i+1 }$$ 
 
-```java 
-class Modulus11iBSNCheckDigit extends ModulusCheckDigit { ...
+$${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
 
-final class VATidSICheckDigit extends Modulus11iWeightCheckDigit { ...
+Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]] bzw. [[CPR-nummer (TIN)|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
 
-class Modulus11XCheckDigit extends Modulus11iWeightCheckDigit { ...
+$${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
-final class Modulus11FINCheckDigit extends Modulus11XCheckDigit { ...
-```
-
-$${ G_i = i }$$ wird auch für ISSN, [[TIN]] und [[VATIN]] in [[PT|VATIN_PT]], [[TIN_PT]] und [[SI|VATIN_SI]], [[TIN_SI]] verwendet.
-
-```
-// implementierung:
-ModulusCheckDigit
- |  |
- | Modulus11iBSNCheckDigit (position, from right to left)
- |  for TIN_NL,   |
- |  superclass    |
- |  for VATIN_NL  |
- |               Modulus11iLeftCheckDigit (from left to right)
- |                for TIN_HU, superclass for VATIN_LT TIN_LT TIN_EE
- |
-Modulus11iWeightCheckDigit (position, from right to left)
- | | for TIN_PT
- | | VAT SI, SK
- | |
- | VATidSICheckDigit
- |
-Modulus11XCheckDigit (position, from right to left, with X)
- | for ISBN, ISSN, superclass for Modulus11FINCheckDigit
- |
-Modulus11XiLeftCheckDigit (from left to right, with X)
- for EC index numbers
-```
--->
 
 <a name="ileft"></a>
 
@@ -98,13 +70,6 @@ index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 [ileft](#ileft) | `X`     | `moduls 11`            | [[ECIndexNumber]]   
 
 ### andere Gewichtungen 
-
-#### 234567
-Die Ziffern der Gewichte werden von rechts nach links angegeben: $${ G_1 = 2 , G_2 = 3 , \dots , G_6 = 7}$$ und dann bei Bedarf wiederholt  $${ G_7 = 2 , G_8 = 3 , \dots }$$.
-
-Dieses Verfahren wird in DÄNEMARKs [[momsregistreringsnummer (VATIN)|VATIN_DK]] bzw. [[CPR-nummer (TIN)|TIN_DK]] verwendet. Die letzte Ziffer $${\color{blue}p}$$ wird so gewählt, dass die gewichtete Summe durch 11 teilbar ist.
-
-$${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
 #### 75321
 
