@@ -24,7 +24,7 @@ Die TIN findet man auf der Rückseite vom Personalausweis:
  
 ![ID-Card](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Norwegian_national_identity_card_%28back%29.png/960px-Norwegian_national_identity_card_%28back%29.png)
 
-- `230456 12345` : siehe oben
+- `230456 12345` : siehe oben, invalid cd
 - `020161 26007` : [matematikk.org](https://web.archive.org/web/20070815200826/http://www.matematikk.org/pub/mattetekst/Persnr/)
 - `091285 17526` : teppo
 

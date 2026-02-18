@@ -56,20 +56,20 @@ $${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue
 
 #### Übersicht der Anwendungen 
 Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist ist die Prüfziffer selber: 
-- es ist entweder der `moduls 11` der gewichteten Summe 
+- es ist entweder der `modulus_11` der gewichteten Summe 
 - oder die Differenz zu 11
 
 index  | Prüfziffer 10    | Prüfziffer MOD       | Anwendungen
 ------ | ---------------- | -------------------- | -------------
-[i](#i) | `0`             | `moduls_11`            | [[TIN_NL]] <br> [[VATIN_NL]]
-[234567](#234567) | keine PZ | `moduls_11`            | [[TIN_DK]] <br> [[VATIN_DK]]
-[234567](#234567) | `0`   | (11 - modResult)      | [[TIN_IS]]
-[i](#i) | 0 wird nicht vergeben <br> bei 10 `0` verwendet | `moduls_11` | [[TIN_SI]] <br> [[VATIN_SI]]
-[i](#i) | `0`             | (11 - modResult)     | [[TIN_PT]] <br> [[VATIN_PT]]
-[i](#i) | `P` neuberechnen | `moduls_11`          | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
-[ileft](#ileft) | nicht vergeben | `moduls_11`    | [[TIN_HU]]   
-[i](#i)    | `X`           | (11 - modResult)   | [[ISBN]] <br> [[ISSN]]   
-[ileft](#ileft) | `X`     | `moduls_11`           | [[ECIndexNumber]]   
+[i](#i) | `0`             | `modulus_11`            | [[TIN_NL]] <br> [[VATIN_NL]]
+[234567](#234567) | keine PZ | `modulus_11`            | [[TIN_DK]] <br> [[VATIN_DK]]
+[234567](#234567) | `0`   | (11 - modulus_11)     | [[TIN_IS]], [[TIN_NO]]
+[i](#i) | 0 wird nicht vergeben <br> bei 10 `0` verwendet | `modulus_11` | [[TIN_SI]] <br> [[VATIN_SI]]
+[i](#i) | `0`             | (11 - modulus_11)     | [[TIN_PT]] <br> [[VATIN_PT]]
+[i](#i) | `P` neuberechnen | `modulus_11`          | [[TIN_LT]] <br> [[TIN_EE]] <br> [[VATIN_LT]]
+[ileft](#ileft) | nicht vergeben | `modulus_11`    | [[TIN_HU]]   
+[i](#i)    | `X`           | (11 - modulus_11)   | [[ISBN]], [[ISSN]]   
+[ileft](#ileft) | `X`     | `modulus_11`           | [[ECIndexNumber]]   
 
 ### andere Gewichtungen 
 
