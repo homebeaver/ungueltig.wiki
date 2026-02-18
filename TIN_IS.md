@@ -26,7 +26,7 @@ Die kennitala findet man im Pass, Führerschein und auf der Rückseite vom  Pers
 Das verwendete [[MOD-11#234567]] Verfahren ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 Etwas Unklarheit herrscht bei der Behandlung des Modulowertes 10:
 - auf Kennitala wiki Seite wird bei 10 die Prüfziffer `0`
-- auf Science web wird bei 10 keine Prüfziffer vergeben.
+- laut Science web wird bei 10 keine Prüfziffer vergeben, das schreibt auch teppo
 
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Iceland) 
