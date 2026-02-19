@@ -55,7 +55,8 @@ Die Formel für Berechnung der Prüfziffer ist dann
 $${ \left( \sum_{i=1}^n i \cdot Z_i \right) \space {mod} \space 11 = \color{blue}p }$$
 
 #### Übersicht der Anwendungen 
-Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist ist die Prüfziffer selber: 
+Viele Anwendungen nutzen die index Gewichtungen. Sie unterscheiden sich allerdings in der Weise wie verfahren wird, wenn als Prüfziffer 10 errechnet wird. Ein anderer Verfahrensunterschied ist
+ die Prüfziffer selber: 
 - es ist entweder der `modulus_11` der gewichteten Summe 
 - oder die Differenz zu 11
 
