@@ -25,7 +25,7 @@ Da `standard-validator.jar` den commons.validator von apache erweitert, sind all
 
 In `validator.routines.checkdigit` sind Verfahren zur Berechnung und zum Validieren von Prüfziffern implementiert, nicht aber die Struktur der codes. Alle Verfahren implementieren das Interface [CheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/CheckDigit.html#method-summary) mit den Methoden `calculate(code)` und `isValid(code)`.
 
-Die Validatoren in `validator.routines` prüfen die Struktur und die Pfüfziffer.
+Die Validatoren in `validator.routines` prüfen die Struktur und Prüfziffer.
 
 #### java Dokumentation
 
