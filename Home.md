@@ -8,7 +8,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [wikipedia Identifikatoren](https://de.wikipedia.org/wiki/Identifikator#Beispiele)
 - [wikipedia ISO/IEC_7064 Norm](https://de.wikipedia.org/wiki/ISO/IEC_7064#Normierte_Systeme)
 - [wikipedia Luhn ISO/IEC 7812-1](https://de.wikipedia.org/wiki/Luhn-Algorithmus)
-- Projekt [[standard-validator]]
+- [wikipedia MRTD Reisedokumente ISO/IEC 7501](https://de.wikipedia.org/wiki/Machine_Readable_Travel_Documents)
+- Projekt [[standard-validator]],  Artifact [standard-validator.jar](https://mvnrepository.com/artifact/io.github.homebeaver/standard-validator)
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 ## [[Ländercode]]s 
