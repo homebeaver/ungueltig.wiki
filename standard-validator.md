@@ -21,9 +21,8 @@ Das [standard-validator](https://mvnrepository.com/artifact/io.github.homebeaver
 - Rechtsträger-Kennung [LEI (Legal Entity Identifier)](https://de.wikipedia.org/wiki/Legal_Entity_Identifier),  ISO-17442
 
 #### package Struktur
-Da `standard-validator.jar` den commons.validator von apache erweitert, sind alle packages nach diesem benannt und genauso strukturiert. Wichtig ist der Unterschied zwischen den Paketen
-- [validator.routines](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/package-summary.html) und
-- [validator.routines.checkdigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/package-summary.html)
+Da `standard-validator.jar` den commons.validator von apache erweitert, sind alle packages nach diesem benannt und genauso strukturiert. Wichtig ist der Unterschied zwischen den Paketen [validator.routines.checkdigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/package-summary.html) und [validator.routines](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/package-summary.html).
+
 
 #### java Dokumentation
 
