@@ -23,7 +23,35 @@ Das [standard-validator](https://mvnrepository.com/artifact/io.github.homebeaver
 #### package Struktur
 Da `standard-validator.jar` den commons.validator von apache erweitert, sind alle packages gleich benannt und genauso strukturiert. Wichtig ist der Unterschied zwischen den Paketen [validator.routines.checkdigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/package-summary.html) und [validator.routines](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/package-summary.html).
 
-In `validator.routines.checkdigit` sind Verfahren zur Berechnung und zum Validieren von Prüfziffern implementiert, nicht aber die Struktur der codes. Alle Verfahren implementieren das Interface [CheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/CheckDigit.html#method-summary) mit den Methoden `calculate(code)` und `isValid(code)`.
+In `validator.routines.checkdigit` sind Verfahren zur Berechnung und zum Validieren von Prüfziffern implementiert, nicht aber die Struktur der codes. Alle Verfahren implementieren das Interface [CheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/CheckDigit.html#method-summary) mit den Methoden `calculate(code)` und `isValid(code)` und leiten sich ab von [ModulusCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/ModulusCheckDigit.html)
+
+```java
+abstract class AbstractCheckDigit implements CheckDigit ...
+// bzw.
+public abstract class ModulusCheckDigit extends AbstractCheckDigit ...
+    public ModulusCheckDigit(int modulus) {
+        this.modulus = modulus;
+    }
+    public int getModulus() {
+        return modulus;
+    }
+    public String calculate(final String code) // implements interface mathod
+...
+        int modulusResult = calculateModulus(code, false);
+        int charValue = (modulus - modulusResult) % modulus;
+        return toCheckDigit(charValue);
+    }
+    protected int calculateModulus(String code, boolean includesCheckDigit) {
+...
+        return total % modulus;
+    }
+    public boolean isValid(final String code) // implements interface mathod
+... 
+        int modulusResult = calculateModulus(code, true);
+        return modulusResult == 0;
+    }
+
+```
 
 Die Validatoren in `validator.routines` prüfen die Struktur und Prüfziffer.
 
