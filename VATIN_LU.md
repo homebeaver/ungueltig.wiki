@@ -23,7 +23,7 @@ Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Z
 - acht, nur Ziffern; die zwei letzten sind Prüfzeichen
 
 #### Prüfzeichensystem
-Das verwendete [[MOD 89|andere-Moduli#mod-89]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[Wert mit Modulus 89|andere-Moduli#mod-89]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 $${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$
 
