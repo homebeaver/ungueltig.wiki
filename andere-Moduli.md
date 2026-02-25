@@ -15,19 +15,24 @@ $${ G_i }$$ ist die Gewichtung von $${ Z_i }$$. Alternativ wird $${\color{blue}p
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \right) \space mod_{XYZ} = 0}$$
 
+<a name="mod-11"></a>
 
-#### Wert
+#### Wert mit Modulus 11
 Bei der Gewichtung $${ G_i = 10 ^ {i-1} }$$ entspricht die Summe dem Wert der Zahl $${Z}$$ zur Basis 10. 
 
 Für $${ XYZ = 11 }$$ kann man dann schreiben $${ wert \left( Z \right) \space mod_{11} = \color{blue}p }$$
 
 In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \color{blue}p = 0 }$$ ist und man läßt es weg.
 
-#### Wert mit Modulus 31 
+<a name="mod-31"></a>
+
+#### Wert mit Modulus 31
 
 Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}p }$$ so gewählt werden, dass $${ \left( wert \left( Z \right) + \color{blue}p \color{black} \right) \space mod_{31} = 0 }$$. 
 
 Die Prüfziffer ist alphanumerisch mit $${ A = 10, B = 11 , \ldots \space , Z = 31 }$$.
+
+<a name="mod-89"></a>
 
 #### Wert mit Modulus 89
 
@@ -35,8 +40,16 @@ $${ XYZ = 89 }$$
 
 Luxemburg 
 
+<a name="mod-97"></a>
+
 #### Wert mit Modulus 97
 
 $${ XYZ = 97 }$$
 
 Belgien
+
+<a name="mod-511"></a>
+
+$${ XYZ = 511 }$$
+
+Frankreich
