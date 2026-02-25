@@ -35,6 +35,8 @@ Besonderheiten:
 
 Die verwendete Variante des [[MOD 97-10]] Verfahrens ist kein [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
+$${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_1 p_2 }$$
+
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]]
 - Das Beispiel auf [[pruefziffernberechnung.de|Quelle#pruefziffernberechnung]] basiert auf dem "alten" neunstelligen Format, ist aber korrekt und der Algorithmus funktioniert auch mit dem zehnstelligen Format
