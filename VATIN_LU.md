@@ -17,13 +17,18 @@ Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Z
 - LU `15894580` : L'ALLIANCE REVISION SARL
 - LU `13669580` : valide, aber ungültig. Aus sap-docu und [pruefziffernberechnung.de](http://www.pruefziffernberechnung.de/U/USt-IdNr.shtml#PZLU)
 - LU `10000356` : valide, aber ungültig. Aus BMF_UID_Konstruktionsregeln.
-- LU `14729500 `: ATA, SA
+- LU `14729500` : ATA, SA
 
 #### Länge und Formate
 - acht, nur Ziffern; die zwei letzten sind Prüfzeichen
 
 #### Prüfzeichensystem
 Das verwendete [[MOD 89|andere-Moduli#mod-89]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+
+$${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$
+
+$${ wert \left( 147295 \right) \space mod_{89} = \color{blue}00 }$$
+
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/bmfgvat/finanzonline/fuer-softwarehersteller/sonstige-erklaerungen/Zusammenfassende-Meldung/BMF_UID_Konstruktionsregeln_Stand_November-2020.pdf) enthält Infos auch für andere Länder
