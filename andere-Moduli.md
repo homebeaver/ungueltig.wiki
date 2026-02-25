@@ -23,3 +23,10 @@ Für $${ XYZ = 11 }$$ kann man dann schreiben $${ wert \left( Z \right) \space m
 
 In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \color{blue}p = 0 }$$ ist und man läßt es weg.
 
+#### $${ XYZ = 31 }$$
+
+Finland
+
+#### $${ XYZ = 97 }$$
+
+Belgien
