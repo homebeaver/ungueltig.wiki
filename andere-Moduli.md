@@ -25,8 +25,10 @@ In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \
 
 #### Wert mit Modulus 31 
 
-Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}p }$$ so gewählt werden, dass $${ \left( wert \left( Z \right) + \color{blue}p \color{black} \right) \space mod_{31} = 0 }$$. Die Prüfziffer ist alphanumerisch mit $${ A = 10, B = 11 \cdot Z = 31 }$$.
+Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}p }$$ so gewählt werden, dass $${ \left( wert \left( Z \right) + \color{blue}p \color{black} \right) \space mod_{31} = 0 }$$. Die Prüfziffer ist alphanumerisch mit $${ A = 10, B = 11 \ldots Z = 31 }$$.
 
-#### $${ XYZ = 97 }$$
+#### Wert mit Modulus 97
+
+$${ XYZ = 97 }$$
 
 Belgien
