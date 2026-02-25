@@ -9,7 +9,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [wikipedia ISO/IEC_7064 Norm](https://de.wikipedia.org/wiki/ISO/IEC_7064#Normierte_Systeme)
 - [wikipedia Luhn ISO/IEC 7812-1](https://de.wikipedia.org/wiki/Luhn-Algorithmus)
 - [wikipedia MRTD Reisedokumente ISO/IEC 7501](https://de.wikipedia.org/wiki/Machine_Readable_Travel_Documents)
-- Projekt [[standard-validator]],  Artifact [standard-validator.jar](https://mvnrepository.com/artifact/io.github.homebeaver/standard-validator)
+- Projekt [[standard-validator]] mit Artifact [standard-validator.jar](https://mvnrepository.com/artifact/io.github.homebeaver/standard-validator)
 
 # [[einfache Codes ohne Prüfziffern|einfache-Codes]]
 ## [[Ländercode]]s 
@@ -43,6 +43,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[EC index number|ECIndexNumber]] für Gefahrenstoffe 
 - [[EG‐Nummer]] im Chemikalienrecht
 - [Führerschein](https://de.wikipedia.org/wiki/F%C3%BChrerscheinnummer)e
+
+### [[andere Moduli]]
 
 ### [[ISO/IEC_7064]] Norm
 In der Norm werden fünf **reine** Systeme (pure) mit einen Divisor und drei **hybride** Systeme formal beschrieben.
