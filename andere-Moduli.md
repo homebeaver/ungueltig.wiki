@@ -19,4 +19,7 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i  + \color{blue}p \color{black} \space \rig
 #### Wert
 Bei der Gewichtung $${ G_i = 10 ^ {i-1} }$$ entspricht die Summe dem Wert der Zahl $${Z}$$ zur Basis 10. 
 
-Diese einfache Methode wird für [[Identifikačné číslo pre daň z pridanej hodnoty in der SLOWAKEI|VATIN_SK]] und [[TIN_SK]] verwendet. 
+Für $${ XYZ = 11 }$$ kann man dann schreiben $${ wert \left( Z \right) \space mod_{11} = \color{blue}p }$$
+
+In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \color{blue}p = 0 }$$ ist und man läßt es weg.
+
