@@ -27,7 +27,9 @@ Das verwendete [[MOD 89|andere-Moduli#mod-89]] Verfahren ist **kein** [ISO 7064 
 
 $${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$
 
-Beispiel: $${ wert \left( 147295 \right) \space mod_{89} = \color{blue}00 }$$
+Beispiel: 
+
+$${ wert \left( 147295 \right) \space mod_{89} = \color{blue}00 }$$
 
 
 #### Quellen
