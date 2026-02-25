@@ -48,6 +48,8 @@ $${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_1 
 
 <a name="mod-511"></a>
 
-$${ XYZ = 511 }$$
+#### Wert mit Modulus 511
+
+$${ XYZ = 511 }$$ dreistellige PZ
 
 Frankreich
