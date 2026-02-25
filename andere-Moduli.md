@@ -37,6 +37,8 @@ Die Prüfziffer ist alphanumerisch mit $${ A = 10, B = 11 , \ldots \space , Z = 
 #### Wert mit Modulus 89
 Die zweistellige numerische Prüfziffer der [[numéro d’identification à la taxe sur la valeur ajoutée in LUXEMBURG|VATIN_LU]] berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Prüfziffer 00 ist erlaubt.
 
+$${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$. 
+
 <a name="mod-97"></a>
 
 #### Wert mit Modulus 97
