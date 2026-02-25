@@ -36,6 +36,10 @@ Das verwendete [[MOD 97|andere-Moduli#mod-97]] Verfahren ist **kein** [ISO 7064 
 
 $${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_1 p_2 }$$
 
+Beispiel:
+
+$${ 97 - \left( wert \left( 7760919 \right) \space mod_{97} \right) = 97 - 46 = \color{blue}51 }$$
+
 #### Quellen
 - [[AT BMF 2020|Quelle#at_bmf-2020]]
 - Das Beispiel auf [[pruefziffernberechnung.de|Quelle#pruefziffernberechnung]] basiert auf dem "alten" neunstelligen Format, ist aber korrekt und der Algorithmus funktioniert auch mit dem zehnstelligen Format
