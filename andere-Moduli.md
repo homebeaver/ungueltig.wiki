@@ -29,6 +29,12 @@ Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}p }
 
 Die Prüfziffer ist alphanumerisch mit $${ A = 10, B = 11 , \ldots \space , Z = 31 }$$.
 
+#### Wert mit Modulus 89
+
+$${ XYZ = 89 }$$
+
+Luxemburg 
+
 #### Wert mit Modulus 97
 
 $${ XYZ = 97 }$$
