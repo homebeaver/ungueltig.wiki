@@ -7,7 +7,7 @@ Zur Erinnerung: eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und
 
 $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
 
-Die Prüfziffer kann aus mehreren Zeichen bestehen. Die Nummer ist korrekt, wenn $${\color{blue}p}$$ der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) $${ mod_XYZ }$$ Wert der gewichteten Quersumme gleicht 
+Die Prüfziffer kann aus mehreren Zeichen bestehen. Die Nummer ist korrekt, wenn $${\color{blue}p}$$ der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) $${ mod_{XYZ} }$$ Wert der gewichteten Quersumme gleicht 
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space {mod} \space XYZ = \color{blue}p }$$
 
