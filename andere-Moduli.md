@@ -23,9 +23,9 @@ Für $${ XYZ = 11 }$$ kann man dann schreiben $${ wert \left( Z \right) \space m
 
 In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \color{blue}p = 0 }$$ ist und man läßt es weg.
 
-#### $${ XYZ = 31 }$$
+#### Wert mit Modulus 31 
 
-Finland
+Für die Finnische HETU mit $${ XYZ = 31 }$$ gilt $${ \left( wert \left( Z \right) + \color{blue}p \color{black} \right) \space mod_{31} = 0 }$$. $${ \color{blue}p }$$ ist alphanumerisch.
 
 #### $${ XYZ = 97 }$$
 
