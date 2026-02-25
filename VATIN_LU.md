@@ -23,7 +23,7 @@ Die zweistellige Prüfziffer berechnet sich einfach als Modulo 89 der ersten 6 Z
 - acht, nur Ziffern; die zwei letzten sind Prüfzeichen
 
 #### Prüfzeichensystem
-Das verwendete MOD 89 Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
+Das verwendete [[MOD 89|andere-Moduli#mod-89]] Verfahren ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064).
 
 #### Quellen
 - [BMF_UID_Konstruktionsregeln.pdf bmf.gv.at](https://www.bmf.gv.at/dam/bmfgvat/finanzonline/fuer-softwarehersteller/sonstige-erklaerungen/Zusammenfassende-Meldung/BMF_UID_Konstruktionsregeln_Stand_November-2020.pdf) enthält Infos auch für andere Länder
