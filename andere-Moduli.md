@@ -42,10 +42,9 @@ $${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$
 <a name="mod-97"></a>
 
 #### Wert mit Modulus 97
+Auch die Steuernummern in Belgien [[TIN_BE]] und [[VATIN_BE]] sind zweistellig.
 
-$${ XYZ = 97 }$$
-
-Belgien
+$${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_1 p_2 }$$
 
 <a name="mod-511"></a>
 
