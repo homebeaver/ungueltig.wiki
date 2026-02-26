@@ -22,7 +22,7 @@ proprietär, unterschiedlich verwendet in [[SPANIEN (Personenkennzahl DNI)|VATIN
 proprietär, unterschiedlich verwendet in [[ITALIEN (Codice fiscale)|TIN_IT]] und [[Zypern|MOD-26_CY]].
 
 #### Modulus 37
-proprietär, verwendet in [[Malta (VAT No)|VATIN_MT]].
+proprietär, verwendet in [[MALTA (VAT No)|VATIN_MT]].
 
 
 <a name="mod-11"></a>
