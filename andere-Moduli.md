@@ -18,7 +18,7 @@ $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space mod_{XYZ} = XYZ - \color{bl
 <a name="mod-11"></a>
 
 #### Wert mit Modulus 11
-Bei der Gewichtung $${ G_i = 10 ^ {i-1} }$$ entspricht die Summe dem Wert der Zahl $${Z}$$ zur Basis 10. 
+Bei der Gewichtung $${ G_i = 10 ^ {i-1} }$$ entspricht die Summe dem Wert der Zahl $${Z}$$ zur Basis 10. Siehe auch [[MOD-11#wert]].
 
 Für $${ XYZ = 11 }$$ kann man dann schreiben $${ wert \left( Z \right) \space mod_{11} = \color{blue}p }$$
 
