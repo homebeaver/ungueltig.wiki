@@ -15,6 +15,13 @@ $${ G_i }$$ ist die Gewichtung von $${ Z_i }$$. Alternativ wird $${\color{blue}p
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space mod_{XYZ} = XYZ - \color{blue}p }$$
 
+#### Modulus 23
+proprietär, verwendet in [[SPANIEN (Personenkennzahl DNI)|VATIN_ES]].
+
+#### Modulus 26
+proprietär, unterschiedlich verwendet in [[ITALIEN (Codice fiscale)|TIN_IT]] und [[Zypern|MOD-26_CY]].
+
+
 <a name="mod-11"></a>
 
 #### Wert mit Modulus 11
