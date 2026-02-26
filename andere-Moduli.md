@@ -28,9 +28,9 @@ In der SLOWAKEI wird die [[TIN_SK]] und die [[VATIN_SK]] so gebildet, dass $${ \
 
 #### Wert mit Modulus 31
 
-Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}p }$$ so gewählt werden, dass $${ wert \left( Z \right) \space mod_{31} = \color{blue}p }$$. 
+Für die [[Finnische HETU|TIN_FI]] mit $${ XYZ = 31 }$$ muss $${ \color{blue}P }$$ so gewählt werden, dass $${ wert \left( Z \right) \space mod_{31} = \color{blue}P }$$. 
 
-Die Prüfziffer ist alphanumerisch, ohne `G, I, O, Q, Z` um Verwechselung mit ähnlichen Ziffern zu vermeiden, also mit $${ A = 10, B = 11, \ldots \space , J = 17, \ldots \space , Y = 31 }$$.
+Damit das Prüfzeichen einstellig bleibt, ist es alphanumerisch, ohne `G, I, O, Q, Z` um Verwechselung mit ähnlichen Ziffern zu vermeiden, also mit $${ A = 10, B = 11, \ldots \space , J = 17, \ldots \space , Y = 31 }$$.
 
 <a name="mod-89"></a>
 
