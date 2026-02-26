@@ -5,7 +5,7 @@ Neben den [[MOD 10]] und [[MOD 11]] Verfahren gibt es andere Moduli $${ XYZ }$$,
 
 Zur Erinnerung: eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziffer 
 
-$${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p}$$
+$${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p_3 p_2 p_1 \color{black} = Z \color{blue}p }$$
 
 Die Prüfziffer kann aus mehreren Zeichen bestehen. Die Nummer ist korrekt, wenn $${\color{blue}p}$$ der [Modulo](https://de.wikipedia.org/wiki/Division_mit_Rest#Modulo) $${ mod_{XYZ} }$$ Wert der gewichteten Quersumme gleicht 
 
@@ -37,14 +37,14 @@ Die Prüfziffer ist alphanumerisch, ohne `G, I, O, Q, Z` um Verwechselung mit ä
 #### Wert mit Modulus 89
 Die zweistellige numerische Prüfziffer der [[numéro d’identification à la taxe sur la valeur ajoutée in LUXEMBURG|VATIN_LU]] berechnet sich einfach als Modulo 89 der ersten 6 Ziffern. Prüfziffer 00 ist erlaubt.
 
-$${ wert \left( Z \right) \space mod_{89} = \color{blue}p_1 p_2 }$$
+$${ wert \left( Z \right) \space mod_{89} = \color{blue}p_2 p_1 }$$
 
 <a name="mod-97"></a>
 
 #### Wert mit Modulus 97
 Auch die Steuernummern in Belgien [[TIN_BE]] und [[VATIN_BE]] sind zweistellig.
 
-$${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_1 p_2 }$$
+$${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}p_2 p_1 }$$
 
 <a name="mod-511"></a>
 
