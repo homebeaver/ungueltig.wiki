@@ -3,7 +3,7 @@
 ### MOD XYZ Prüfzeichensystem
 Neben den [[MOD 10]] und [[MOD 11]] Verfahren gibt es andere Moduli $${ XYZ }$$, die für die Berechnung der Prüfziffern verwendet werden.
 
-Zur Erinnerung: eine **Nummer mit Prüfziffer** ist eine Folge von n Ziffern und einer Prüfziffer 
+Zur Erinnerung: eine **Nummer mit Prüfziffer** ist eine Folge von n Zeichen und Prüfzeichen 
 
 $${Z_n \ldots Z_4 Z_3 Z_2 Z_1 \color{blue}p_3 p_2 p_1 \color{black} = Z \color{blue}p }$$
 
