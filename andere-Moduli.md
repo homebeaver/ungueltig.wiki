@@ -50,6 +50,6 @@ $${ 97 - \left( wert \left( Z \right) \space mod_{97} \right) = \color{blue}P_2 
 
 #### Wert mit Modulus 511
 
-$${ XYZ = 511 }$$ dreistellige PZ
+In der französischen [[NIF|TIN_FR]] mit $${ XYZ = 511 }$$ ist die Prüfziffer dreistellig. Siehe auch [[MOD-511]].
 
-Frankreich
+$${ wert \left( Z \right) \space mod_{511} = \color{blue}P_3 P_2 P_1 }$$
