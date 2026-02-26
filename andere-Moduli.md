@@ -11,7 +11,7 @@ Die Prüfziffer kann aus mehreren Zeichen bestehen. Die Nummer ist korrekt, wenn
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space mod_{XYZ} = \color{blue}p }$$
 
-$${ G_i }$$ ist die Gewichtung von $${ Z_i }$$. Alternativ wird $${\color{blue}p}$$ als Differenz zu $${ mod_{XYZ} }$$ gewählt.
+$${ G_i }$$ ist die Gewichtung von $${ Z_i }$$. Alternativ wird $${\color{blue}p}$$ als Differenz zu $${ XYZ }$$ gewählt.
 
 $${ \left( \sum_{i=1}^n G_i \cdot Z_i \right) \space mod_{XYZ} = XYZ - \color{blue}p }$$
 
