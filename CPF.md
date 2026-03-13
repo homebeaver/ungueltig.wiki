@@ -28,15 +28,17 @@ Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
 $${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
+<!--
 $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
 
 $${ P_1 = p_1 - 1, \space sonst }$$
+-->
 
 $$
 P_1 =
 \begin{cases}
-0 \space wenn \space p_1 = 0 \\ 
-p_1 - 1 \space sonst
+0, \space wenn \space p_1 = 0 \\ 
+p_1 - 1, \space sonst
 \end{cases}
 $$
 
