@@ -35,8 +35,8 @@ $${ P_1 = p_1 - 1, \space sonst }$$
 $$
 P_1 =
 \begin{cases}
-0 \text{wenn $p_1 \eq 0$}\\ 
-p_1 - 1 \text{sonst}
+0 \space wenn \space p_1 = 0 \\ 
+p_1 - 1 \space sonst
 \end{cases}
 $$
 
