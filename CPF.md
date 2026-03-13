@@ -10,7 +10,7 @@ Länge | Struktur + PZ
 -- | --
 11 | x1x2x3.x4x5x6.x7x8x9-p1p2 | x1 | x2 | x3 | . | x4 | x5 | x6 | . | x7 | x8 | x9 | - | p1 | p2
 
-$${Z_1 Z_2 Z_3 \dot Z_4 Z_5 Z_6 /dot Z_7 Z_8 Z_9 - \color{blue} P_1 P_2}$$ 
+$${Z_1 Z_2 Z_3 . Z_4 Z_5 Z_6 . Z_7 Z_8 Z_9 - \color{blue} P_1 P_2}$$ 
 
 Beispiel `043.033.407-90`
 
