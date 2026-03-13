@@ -28,6 +28,9 @@ Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
 $${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
+$${ P_1 = 0, wenn p_1 = 0 }$$
+
+$${ P_1 = p_1 - 1, sonst }$$
 
 #### Bemerkungen
 
