@@ -28,6 +28,8 @@ Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
 $${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
+$${ \left( \sum_{i=1}^9 i \cdot Z_i  + 10 \cdot \color{blue}p_1 \color{black} + \color{blue}p_2 \color{black}\space \right) \space {mod} \space 11 = 0}$$
+
 <!--
 $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
 
