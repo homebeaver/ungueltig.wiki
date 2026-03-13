@@ -33,10 +33,10 @@ $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
 $${ P_1 = p_1 - 1, \space sonst }$$
 
 $$
-f(x)=
+P_1 =
 \begin{cases}
-1/d_{ij} & \quad \text{when $d_{ij} \leq 160$}\\ 
-0 & \quad \text{otherwise}
+0 \text{wenn $p_1 \eq 0$}\\ 
+p_1 - 1 \text{sonst}
 \end{cases}
 $$
 
