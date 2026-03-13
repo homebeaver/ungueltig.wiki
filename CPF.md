@@ -28,7 +28,7 @@ Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
 $${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \right) \space {mod} \space 11 = 0}$$
 
-$${ \left( \sum_{i=1}^9 i \cdot Z_i  + 10 \cdot \color{blue}p_1 \color{black} + \color{blue}p_2 \color{black}\space \right) \space {mod} \space 11 = 0}$$
+$${ \left( \sum_{i=1}^9 i \cdot Z_i  + 10 \cdot \color{blue}p_1 \color{black} + \space \color{blue}p_2 \color{black}\space \right) \space {mod} \space 11 = 0}$$
 
 <!--
 $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
@@ -37,10 +37,10 @@ $${ P_1 = p_1 - 1, \space sonst }$$
 -->
 
 $$
-\color{blue}P_1 \color{black} =
+\color{blue}P_i \color{black} =
 \begin{cases}
-0, \space wenn \space  \color{blue}p_1 \color{black} = 0 \\ 
- \color{blue}p_1 \color{black} - 1, \space sonst
+0, \space wenn \space  \color{blue}p_i \color{black} = 0 \\ 
+ \color{blue}p_i \color{black} - 1, \space sonst
 \end{cases}
 $$
 
