@@ -26,6 +26,9 @@ Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 - Die ursprüngliche Ziffernfolge wird um die erste Prüfziffer ergänzt.
 - Die Schritte 1 - 3 werden entsprechend mit der verlängerten Ziffernfolge für die zweite Prüfziffer wiederholt.
 
+$${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \right) \space {mod} \space 11 = 0}$$
+
+
 #### Bemerkungen
 
 #### Referenzen
