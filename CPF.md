@@ -35,10 +35,10 @@ $${ P_1 = p_1 - 1, \space sonst }$$
 -->
 
 $$
-P_1 =
+\color{blue}P_1 \color{black} =
 \begin{cases}
-0, \space wenn \space p_1 = 0 \\ 
-p_1 - 1, \space sonst
+0, \space wenn \space  \color{blue}p_1 \color{black} = 0 \\ 
+ \color{blue}p_1 \color{black} - 1, \space sonst
 \end{cases}
 $$
 
