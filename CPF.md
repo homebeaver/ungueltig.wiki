@@ -40,7 +40,7 @@ $$
 \color{blue}P_i \color{black} =
 \begin{cases}
 0, \space wenn \space  \color{blue}p_i \color{black} = 0 \\ 
- \color{blue}p_i \color{black} - 1, \space sonst
+ \color{blue}p_i \color{black} - \space 1, \space sonst
 \end{cases}
 $$
 
