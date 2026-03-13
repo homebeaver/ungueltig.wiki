@@ -32,6 +32,14 @@ $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
 
 $${ P_1 = p_1 - 1, \space sonst }$$
 
+$$
+f(x)=
+\begin{cases}
+1/d_{ij} & \quad \text{when $d_{ij} \leq 160$}\\ 
+0 & \quad \text{otherwise}
+\end{cases}
+$$
+
 #### Bemerkungen
 
 #### Referenzen
