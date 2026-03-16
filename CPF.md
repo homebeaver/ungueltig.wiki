@@ -50,3 +50,4 @@ $$
 #### Quelle
 - [[pruefziffernberechnung|Quelle#pruefziffernberechnung]]
 - https://web.archive.org/web/20221224003424/http://clubes.obmep.org.br/blog/a-matematica-nos-documentos-cpf/
+- https://servicos.receita.fazenda.gov.br/Servicos/CPF/ConsultaSituacao/ConsultaPublica.asp
