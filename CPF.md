@@ -16,6 +16,9 @@ Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständi
 
 #### Prüfziffer
 
+Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. In der brasilianischen Wikipedia Seiten ist der Algorithmus anders beschrieben.
+
+<!--
 - Alle Ziffern werden von links nach rechts absteigend mit ihrer Position in der Ziffernfolge gewichtet.
 - Die Produkte werden summiert.
 - Von der Produktsumme wird die Differenz zum nächst kleineren Vielfachen von 11 bestimmt (modulo 11).
@@ -42,6 +45,7 @@ $$
 \end{cases}
 $$
 
+-->
 #### Bemerkungen
 
 #### Referenzen
