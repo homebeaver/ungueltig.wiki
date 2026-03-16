@@ -14,11 +14,12 @@ Beispiel `043.033.407-90`, `280.012.389−38`, `123.456.789-09`
 
 Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion
 
-#### Prüfziffer
-
+#### Bemerkungen
 Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. In der brasilianischen Wikipedia Seiten ist der Algorithmus anders beschrieben.
 
 <!--
+#### Prüfziffer
+
 - Alle Ziffern werden von links nach rechts absteigend mit ihrer Position in der Ziffernfolge gewichtet.
 - Die Produkte werden summiert.
 - Von der Produktsumme wird die Differenz zum nächst kleineren Vielfachen von 11 bestimmt (modulo 11).
@@ -31,11 +32,11 @@ $${ \left( \sum_{i=1}^9 i \cdot Z_i  + \color{blue}p_1 \color{black} \space \rig
 
 $${ \left( \sum_{i=1}^9 i \cdot Z_i  + 10 \cdot \color{blue}p_1 \color{black} + \space \color{blue}p_2 \color{black}\space \right) \space {mod} \space 11 = 0}$$
 
-<!--
+<! --
 $${ P_1 = 0, \space wenn \space p_1 = 0 }$$
 
 $${ P_1 = p_1 - 1, \space sonst }$$
--->
+-- >
 
 $$
 \color{blue}P_i \color{black} =
@@ -46,7 +47,7 @@ $$
 $$
 
 -->
-#### Bemerkungen
+
 
 #### Referenzen
 - [http://WWW.Linux.dct.ufms.BR/~fundao/Algoritmos/chtml/CPF.html](https://web.archive.org/web/20250116085442/http://www.linux.dct.ufms.br/~fundao/Algoritmos/chtml/CPF.html)
