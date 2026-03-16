@@ -12,7 +12,7 @@ Länge | Struktur + PZ
 
 Beispiel `043.033.407-90`, `280.012.389−38`
 
-Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
+Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion
 
 #### Prüfziffer
 
