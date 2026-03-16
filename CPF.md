@@ -10,7 +10,7 @@ Länge | Struktur + PZ
 -- | --
 11 | $${Z_1 Z_2 Z_3 . Z_4 Z_5 Z_6 . Z_7 Z_8 Z_9 - \color{blue} P_1 P_2}$$ 
 
-Beispiel `043.033.407-90`, `280.012.389−38`
+Beispiel `043.033.407-90`, `280.012.389−38`, `012.345.678-90`
 
 Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion
 
@@ -49,5 +49,6 @@ $$
 
 #### Quelle
 - [[pruefziffernberechnung|Quelle#pruefziffernberechnung]]
+- https://pt.wikipedia.org/wiki/Cadastro_de_Pessoas_F%C3%ADsicas
 - https://web.archive.org/web/20221224003424/http://clubes.obmep.org.br/blog/a-matematica-nos-documentos-cpf/
 - https://servicos.receita.fazenda.gov.br/Servicos/CPF/ConsultaSituacao/ConsultaPublica.asp
