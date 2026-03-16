@@ -10,7 +10,7 @@ Länge | Struktur + PZ
 -- | --
 11 | $${Z_1 Z_2 Z_3 . Z_4 Z_5 Z_6 . Z_7 Z_8 Z_9 - \color{blue} P_1 P_2}$$ 
 
-Beispiel `043.033.407-90`
+Beispiel `043.033.407-90`, `280.012.389−38`
 
 Ob eine Unterstruktur vorliegt, ist mir nicht bekannt.
 
