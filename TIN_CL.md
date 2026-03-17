@@ -5,7 +5,7 @@ siehe [Wikipedia (es)](https://es.wikipedia.org/wiki/Rol_%C3%9Anico_Nacional).
 
 #### Abkürzungen
 - RUN : Rol Único Nacional 
-- ROT : Rol Único Tribunal (VATIN)
+- RUT : Rol Único Tribunal (VATIN)
 
 #### Aufbau
 Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
