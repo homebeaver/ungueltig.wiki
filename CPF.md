@@ -15,7 +15,7 @@ Beispiel `043.033.407-90`, `280.012.389-38`, `123.456.789-09`
 Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion.
 
 #### Bemerkungen
-Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. In der brasilianischen Wikipedia Seiten ist der Algorithmus anders beschrieben.
+Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. Auf der brasilianischen Wikipedia Seite ist der Algorithmus anders beschrieben.
 
 <!--
 #### Prüfziffer
