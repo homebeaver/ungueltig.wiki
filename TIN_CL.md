@@ -1,11 +1,11 @@
 <!--- ### TIN_CL --->
 
 ### CHILE Rol Único Nacional (RUN)
-siehe [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Norway) und [fødselsnummer (no)](https://no.wikipedia.org/wiki/F%C3%B8dselsnummer)
-
-PZ an vorletzten Stelle 
+siehe [Wikipedia (es)](https://es.wikipedia.org/wiki/Rol_%C3%9Anico_Nacional).
 
 #### Abkürzungen
+- RUN : Rol Único Nacional 
+- ROT : Rol Único Tribunal (VATIN)
 
 #### Aufbau
 Eine fødselsnummer besteht aus elf Ziffern, die in zwei Hauptteile unterteilt sind: das Geburtsdatum (sechs Ziffern) und die persönliche Identifikationsnummer (fünf Ziffern).
