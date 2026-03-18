@@ -57,4 +57,4 @@ Die Validatoren in `validator.routines` prüfen die Struktur und Prüfziffer.
 
 #### java Dokumentation
 
-[standard-validator 2.10.6 (Feb 2026)](https://homebeaver.github.io/standard-validator/apidocs/index.html)
+[standard-validator 2.10.7 (März 2026)](https://homebeaver.github.io/standard-validator/apidocs/index.html)
