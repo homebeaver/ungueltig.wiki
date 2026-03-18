@@ -27,7 +27,7 @@ Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert de
 <a name="index"></a>
 
 #### i
-Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$.
+Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$. Implementierung: 
 
 ![zehnstellige ISBN](https://upload.wikimedia.org/wikipedia/commons/d/d8/ISBNundEAN.jpg)
 
