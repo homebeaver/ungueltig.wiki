@@ -27,7 +27,7 @@ Ist die Gewichtung $${ G_i = 10 ^ {i-1} }$$, so entspricht die Summe dem Wert de
 <a name="index"></a>
 
 #### i
-Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$. Implementierung: 
+Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$$. Implementierung: [Modulus11iWeightCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/Modulus11iWeightCheckDigit.html)
 
 ![zehnstellige ISBN](https://upload.wikimedia.org/wikipedia/commons/d/d8/ISBNundEAN.jpg)
 
