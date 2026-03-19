@@ -17,7 +17,7 @@ Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständi
 #### Prüfzeichensystem
 Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
 
-Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Es wird für beide Prüfziffern verwendet. Bei 10 ist die PZ 0.
+Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Es wird für beide Prüfziffern verwendet.
 
 $$
 \color{blue}P_i \color{black} =
