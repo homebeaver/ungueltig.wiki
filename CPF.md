@@ -22,10 +22,11 @@ Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [I
 $$
 \color{blue}P_i \color{black} =
 \begin{cases}
-0, \space wenn \space  \color{blue}p_i \color{black} = 0 \\ 
- \color{blue}p_i \color{black} - \space 1, \space sonst
+0, \space wenn \space  \color{blue}p_i \color{black} = 10 \\ 
+ \color{blue}p_i \color{black} , \space sonst
 \end{cases}
 $$
+
 #### Bemerkungen
 Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. Auf der brasilianischen Wikipedia Seite ist der Algorithmus anders beschrieben.
 
