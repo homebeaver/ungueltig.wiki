@@ -15,8 +15,17 @@ Beispiel `043.033.407-90`, `280.012.389-38`, `123.456.789-09`
 Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion.
 
 #### Prüfzeichensystem
-Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Bei 10 wird nicht X, sondern 0 verwendet.
+Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
 
+Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Es wird für beide Prüfziffern verwendet. Bei 10 ist die PZ 0.
+
+$$
+\color{blue}P_i \color{black} =
+\begin{cases}
+0, \space wenn \space  \color{blue}p_i \color{black} = 0 \\ 
+ \color{blue}p_i \color{black} - \space 1, \space sonst
+\end{cases}
+$$
 #### Bemerkungen
 Die Beschreibung in [[pruefziffernberechnung|Quelle#pruefziffernberechnung]] ist nicht korrekt. Auf der brasilianischen Wikipedia Seite ist der Algorithmus anders beschrieben.
 
