@@ -20,6 +20,11 @@ Berechnung $${ \color{blue} P_2 }$$ :
 - `MOD11(123 + 9) = 0`
 - $${ \color{blue} P_2 }$$ ist also `9`
 
+Berechnung $${ \color{blue} P_1 }$$ mit $${ G_i = i }$$ auf gleiche Weise : 
+- gewichtete Summe ` = 165`
+- `MOD11(165 + 0) = 0`
+- $${ \color{blue} P_1 }$$ ist also `0`
+
 #### Prüfzeichensystem
 Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
 
