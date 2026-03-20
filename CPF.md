@@ -16,7 +16,9 @@ Die Ziffer $${Z_3}$$ kennzeichnet die für die Registrierung zuständige Steuerr
 
 Berechnung $${ \color{blue} P_2 }$$ :
 - $${ G_i = i - 1 }$$
-- die Summe ergibt sich aus `0*10 + 4*9 + 3*8 ...`
+- die Summe ergibt sich aus `0*10 + 4*9 + 3*8 ... = 123`
+- `MOD11(123 + 9) = 0`
+- $${ \color{blue} P_2 }$$ ist also `9`
 
 #### Prüfzeichensystem
 Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
