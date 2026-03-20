@@ -14,6 +14,10 @@ Beispiel `043.033.407-90`, `280.012.389-38`, `123.456.789-09`
 
 Die Ziffer $${Z_3}$$ kennzeichnet die für die Registrierung zuständige Steuerregion.
 
+Berechnung $${ \color{blue} P_2 }$$ :
+- $${ G_i = i - 1 }$$
+- die Summe ergibt sich aus `0*10 + 4*9 + 3*8 ...`
+
 #### Prüfzeichensystem
 Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
 
