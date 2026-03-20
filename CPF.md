@@ -8,7 +8,7 @@ In Brasilien dient die CPF zur Identifikation jedes dort lebenden Bürgers (egal
 
 Struktur | Anzahl Ziffern 
 -- | --
-$${Z_11 Z_10 Z_9 . Z_8 Z_7 Z_6 . Z_5 Z_4 Z_3 - \color{blue} P_2 P_1}$$ | 11
+$${Z_{11} Z_{10} Z_9 . Z_8 Z_7 Z_6 . Z_5 Z_4 Z_3 - \color{blue} P_2 P_1}$$ | 11
 
 Beispiel `043.033.407-90`, `280.012.389-38`, `123.456.789-09`
 
