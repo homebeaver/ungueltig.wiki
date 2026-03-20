@@ -6,18 +6,18 @@ In Brasilien dient die CPF zur Identifikation jedes dort lebenden Bürgers (egal
 
 #### Aufbau
 
-Länge | Struktur + PZ
+Struktur | Anzahl Ziffern 
 -- | --
-11 | $${Z_1 Z_2 Z_3 . Z_4 Z_5 Z_6 . Z_7 Z_8 Z_9 - \color{blue} P_1 P_2}$$ 
+$${Z_11 Z_10 Z_9 . Z_8 Z_7 Z_6 . Z_5 Z_4 Z_3 - \color{blue} P_2 P_1}$$ | 11
 
 Beispiel `043.033.407-90`, `280.012.389-38`, `123.456.789-09`
 
-Die neunte Ziffer, $${Z_9}$$ , kennzeichnet die für die Registrierung zuständige Steuerregion.
+Die Ziffer $${Z_3}$$ kennzeichnet die für die Registrierung zuständige Steuerregion.
 
 #### Prüfzeichensystem
 Implementierung: [TidBRCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/TidBRCheckDigit.html).
 
-Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Es wird für beide Prüfziffern verwendet.
+Das verwendete [[MOD 11 Verfahren|MOD-11#i]] mit $${ G_i = i }$$ bzw. $${ G_i = i - 1 }$$ ist **kein** [ISO 7064 Sicherheitsverfahren](https://de.wikipedia.org/wiki/ISO/IEC_7064). Es wird für beide Prüfziffern verwendet.
 
 $$
 \color{blue}P_i \color{black} =
