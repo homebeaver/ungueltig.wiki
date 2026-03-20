@@ -6,7 +6,7 @@
 Es gibt keine einheitliche Besteuerung von Privatpersonen in Europa. Jedes Land benennt die TIN anders, hat ein eigenes Format dieser Nummer, ein anders Prüfzifferverfahren. In vielen Ländern dient die Steuernummer als Kennzeichen für Personen (PID) und ist in amtlichen Dokumenten wie Personalausweisen, Pässen oder Führerscheinen aufgeführt. Personenkennzeichen ändern sich zeitlebens nicht. In ihnen sind oft Geburtsdatum und Geschlecht kodiert. Manchmal auch eine Region (der Geburt oder des Ausstellungsortes). Im [[Codice Fiscale|TIN_IT]] sind Geschlecht, Geburtsdatum und -region und sogar der Name kodiert. 
 
 #### Region
-Historisch bedingt werden in einigen Personenkennzeichen oder TINs Regionen kodiert, was sich manchmal als überholt heraustellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer wo die TIN vergeben wurde (`46` für Linz). Seit 2021 werden diese Ziffern nicht mehr so vergeben, denn die Finanzämter wurden in einer Reform zentralisiert.
+In einigen Personenkennzeichen oder TINs werden Regionen kodiert, was sich manchmal als überholt herausstellt. Beispiel: die [[österreichische TIN|TIN_AT]] beginnt mit zwei Ziffern, der Finanzamtsnummer wo die TIN vergeben wurde (`46` für Linz). Seit 2021 werden diese Ziffern nicht mehr so vergeben, denn die Finanzämter wurden in einer Reform zentralisiert.
 
 #### Kodierung des Geschlechts
 Um platzsparend das Geschlecht zu kodierten, wird in vielen Länder-PIDs eine Ziffer $${\color{orange}g}$$ bestimmt, aus der das Geschlecht abgeleitet werden kann. Gerade Ziffern stehen für weiblich. Auch diese Regelung wird in einigen Ländern als nicht mehr zeitgemäß betrachtet.
