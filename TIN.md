@@ -34,11 +34,11 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35\color{grey}-123/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35\color{grey}-123\text{/}456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]<br>(PID)| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | [[andere-Moduli#mod-97]]
 [[TIN_BG]]<br>(PID)| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_CY]]| Tax Identification Code (TIC) | $${\color{red}0 \color{grey}234567 \color{blue}P}$$ | [[MOD-26_CY]]
-[[TIN_CZ]]<br>(PID)| Identifikační číslo osoby IČO | $${\color{orange}90g231 \color{grey}/999 \color{blue}p}$$ | [[MOD-11#andere]]
+[[TIN_CZ]]<br>(PID)| Identifikační číslo osoby IČO | $${\color{orange}90g231 \color{grey}\text{/}999 \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_DE]]| persönliche Steuer-IdNr | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
 [[TIN_DK]]<br>(PID)| CPR-nummer | $${\color{orange}311290 \color{grey}-c99g}$$ | [[MOD-11#234567]]
 [[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | [[MOD-11#i]]
