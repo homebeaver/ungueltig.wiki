@@ -34,7 +34,7 @@ $${\color{blue}p \space P}$$ : Prüfziffer numerisch, alpha <br>
 
 Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedia.org/wiki/ISO/IEC_7064)
 ------- | ------------------ | ------ | ---
-[[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35\color{grey}-123\color{grey}/456 \color{blue}p}$$ | [[LUHN]]
+[[TIN_AT]]| Steuer-Id-Nummer <br> (Abgabenkontonummer) | $${\color{grey}35\color{grey}-123\color{grey}/\color{grey}456 \color{blue}p}$$ | [[LUHN]]
 [[TIN_BE]]<br>(PID)| Numéro National (NN) | $${\color{orange}90.12.31 \color{grey}-999. \color{blue}pp}$$ | [[andere-Moduli#mod-97]]
 [[TIN_BG]]<br>(PID)| einheitliche Zivilnummer ЕГН | $${\color{orange}901231 \color{grey}99 \color{orange}g \color{blue}p}$$ | [[MOD-11#andere]]
 [[TIN_CY]]| Tax Identification Code (TIC) | $${\color{red}0 \color{grey}234567 \color{blue}P}$$ | [[MOD-26_CY]]
