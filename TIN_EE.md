@@ -8,9 +8,9 @@ IK : isikukood
 
 #### Aufbau
 - `GYYMMDDSSSP` : elf Zeichen 
-- `G` : the person's sex and century of birth
+- `G` : the person's sex and century of birth, odd for male
 - `YYMMDD` der Geburtstag 
-- `SSS` individuelle Nummer, gerade für weiblich
+- `SSS` individuelle Nummer (Geburtenzähler)
 - `P` Prüfzeichen, nach einem mod-11 Verfahren berechnet
 
 #### Beispiele
