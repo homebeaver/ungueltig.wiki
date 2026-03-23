@@ -44,8 +44,8 @@ Details | Bezeichnung (kurz) | Format | [Prüfzeichensystem](https://de.wikipedi
 [[TIN_EE]]<br>(PID)| isikukood IK | $${\color{grey}x \color{orange}901231 \color{grey}999 \color{blue}p}$$ | [[MOD-11#i]]
 [[TIN_ES]]<br>(PID)| número de identificación fiscal NIF | $${\color{orange}X \color{grey}1234567 \color{blue}P}$$ | [[LUHN]] + MOD 23
 [[TIN_FI]]<br>(PID)| henkilötunnus (HETU) | $${\color{orange}901231 \color{grey}c999 \color{blue}p}$$ | [[andere-Moduli#mod-31]]
-[[TIN_GR]]| Arithmos Forologikou Mitroou AFM | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD 11-2]] Variante
 [[TIN_FR]]| numéro d’identification fiscale (NIF) | $${\color{red}3 \color{grey}234567890 \color{blue}ppp}$$ | [[MOD-511]]
+[[TIN_GR]]| Arithmos Forologikou Mitroou AFM | $${\color{grey}12345678 \color{blue}p}$$ | [[MOD 11-2]] Variante
 [[TIN_HR]]<br>(PID)| Osobni identifikacijski broj (OIB) | $${\color{red}1 \color{grey}234567890 \color{blue}p}$$ | [[MOD-11,10]]
 [[TIN_HU]]| adóazonosító jel | $${\color{black}8 \color{orange}23456 \color{grey}999 \color{blue}p}$$ | [[MOD-11#ileft]]
 [[TIN_IE]]| Personal Public Service Number (PPS) | $${\color{grey}1234567 \color{blue}P}$$ <br> $${\color{grey}1234567 \color{blue}P \color{red}A}$$| [[MOD-23]]
