@@ -28,7 +28,7 @@ Das verwendete einfache [[MOD 11#wert]] Verfahren ist **kein** [ISO 7064 Sicherh
 
 #### Quellen
 - [Wikipedia (en)](https://en.wikipedia.org/wiki/National_identification_number#Slovakia) 
-- [Wikipedia (sk)](https://sk.wikipedia.org/wiki/Da%C5%88ov%C3%A9_identifika%C4%8Dn%C3%A9_%C4%8D%C3%ADslo)
-- [Wikipedia (sk)](https://sk.wikipedia.org/wiki/Rodn%C3%A9_%C4%8D%C3%ADslo))
+- [Wikipedia DIČ (sk)](https://sk.wikipedia.org/wiki/Da%C5%88ov%C3%A9_identifika%C4%8Dn%C3%A9_%C4%8D%C3%ADslo)
+- [Wikipedia Rodné číslo (sk)](https://sk.wikipedia.org/wiki/Rodn%C3%A9_%C4%8D%C3%ADslo)
 - [taxation-customs.ec.europa.eu](https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation/tin-taxpayer-identification-number_de) : [[EU-TINsheet_SK.pdf|pdf/TIN_-_country_sheet_SK_de.pdf]]
 - [Online-Prüfmodul für TINs](https://ec.europa.eu/taxation_customs/tin/#/check-tin)
