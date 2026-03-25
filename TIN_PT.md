@@ -9,7 +9,7 @@ NIFs werden von der portugiesischen Steuerverwaltung zugewiesen.
 #### Aufbau
 - `12345678p` : neun Ziffern 
 
-Die ersten drei Ziffern haben eine Bedeutung:
+Die ersten zwei Ziffern haben eine Bedeutung:
 - 1-3 : natürliche Person
 - 45 : nicht ansässig
 - 5 : juristische Person
