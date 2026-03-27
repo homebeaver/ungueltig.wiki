@@ -33,6 +33,8 @@ Oft wird mit der Position in der Ziffernfolge gewichtet. Also mit $${ G_i = i }$
 
 Ein prominentes Beispiel für die Anwendung ist die zehnstellige [ISBN-Buchnummer](https://de.wikipedia.org/wiki/Internationale_Standardbuchnummer#ISBN-10). Implementierung: [Modulus11XCheckDigit](https://homebeaver.github.io/standard-validator/apidocs/org/apache/commons/validator/routines/checkdigit/Modulus11XCheckDigit.html)
 
+[[image/Modulus11iWeightCheckDigit.png]]
+
 #### 234567
 Die Gewichte lassen sich ermitteln: $${ G_i = i + 1 }$$:
 
