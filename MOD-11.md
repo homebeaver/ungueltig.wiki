@@ -95,6 +95,9 @@ Dieses Gewichtungen werden für [[FINNLANDs Arvonlisâverorekisterointi-numero|V
 
 Diese Gewichtungen werden für [[RUMÄNIENs Codul de înregistrare fiscală (CIF)|TIN_RO]] verwendet.
 
+#### 8,6,4,2,3,5,9,7 
+Diese Gewichtungen werden für den [S10 UPU Post Standard](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) verwendet.
+
 #### Varianten
 
 [[EG‐Nummer]], [[TIN_BG]] und [[VATIN_BG]], [[TIN_CZ]] und [[VATIN_CZ]], [[VATIN_LV]] 
