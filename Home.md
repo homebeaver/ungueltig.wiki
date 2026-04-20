@@ -43,6 +43,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [[EC index number|ECIndexNumber]] für Gefahrenstoffe 
 - [[EG‐Nummer]] im Chemikalienrecht
 - [Führerschein](https://de.wikipedia.org/wiki/F%C3%BChrerscheinnummer)e
+- [Postsendungen und Pakete](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29)
 
 ### [[andere Moduli]]
 
