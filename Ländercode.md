@@ -21,6 +21,7 @@ Im Laufe der Zeit verändert sich die Welt. So verlieren Codes ihre Gültigkeit,
 - alpha-2 kleingeschrieben als [Top-Level-Domain](https://de.wikipedia.org/wiki/Top-Level-Domain) im Internet, z.B. `bahn.de`
 - mit alpha-2 beginnen [IBANs](https://de.wikipedia.org/wiki/Internationale_Bankkontonummer)
 - als [Gebietsschemaparameter (Locale)](https://de.wikipedia.org/wiki/Locale) in Computerprogrammen, Beispiel: -Duser.language=fr -Duser.country=FR
+- der [UPU Standard](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) für Postsendungen und Pakete verwendet alpha-2
 
 ### alpha-3 
 In Reisedokumenten wird der [[ICAO alpha-3|ICAO9303]]-Code verwendet. Für Deutschland steht ausnahmsweise `D  ` statt `DEU`.
