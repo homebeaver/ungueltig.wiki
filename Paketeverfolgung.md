@@ -8,8 +8,9 @@ siehe https://franken-magazin.de/blog/00340-paket
 
 DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedia.org/wiki/Deutsche_Bundespost) hervor. Je nach Sparte werden verschiedene Trackingnummern verwendet
 * für Briefe wird der internationale S10 UPU Standard verwendet
-* 00340-Pakete in Deutschland
-* eCommerce-Pakete in anderen Ländern
+* Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit 00340 beginnt
+* DHL-Express Nummern sind 10-stellig
+* eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich (?)
 #### Hermes
 #### DPD
 #### GLS
