@@ -47,7 +47,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 <!-- [[image/Einschreiben.jpg]] -->
 <img src="image/Einschreiben.jpg" width="300" />
 
-- [Postsendungen (UPU Standard)](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) und [[Pakete|Paketeverfolgung]]
+- [Post- (UPU Standard)](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) und [[Paketsendungen|Paketeverfolgung]]
 
 ### [[andere Moduli]]
 
