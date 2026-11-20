@@ -45,9 +45,8 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 - [Führerschein](https://de.wikipedia.org/wiki/F%C3%BChrerscheinnummer)e
 
 <!-- [[image/Einschreiben.jpg]] -->
-<img src="image/Einschreiben.jpg" width="200" />
-
-- [Postsendungen und Pakete](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29)
+<img src="image/Einschreiben.jpg" width="300" />
+- [Postsendungen (UPU Standard)](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) und Pakete
 
 ### [[andere Moduli]]
 
