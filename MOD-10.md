@@ -32,6 +32,11 @@ Ist $${ G_i = 10^{i-1}}$$, so ist die Nummer der Wert der Ziffernfolge und $${ {
 Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $${ i }$$ ist $${ G_i = 1}$$, bei Geraden ist $${ G_i = 2}$$.
 
 #### andere Gewichtungen 
+#### 31
+DHL Paketnummern haben verschiedene Formate. Eines davon nutzt die Gewichtungen 3 und 1:
+Die Gewichte werden **von links nach rechts** angegeben: $${ G_n = 3 }$$, $${ G_{n-1} = 3 }$$ und wird dann wiederholt $${ G_{n-2} = 3 , G_{n-3} = 1 }$$.
+
+
 #### 731
 Die Gewichte werden **von links nach rechts** angegeben: $${ G_n = 7 }$$, $${ G_{n-1} = 3 }$$, $${ G_{n-2} = 1}$$ und wird dann wiederholt $${ G_{n-3} = 7 , G_{n-4} = 3 , G_{n-5} = 1}$$.
 
