@@ -33,9 +33,7 @@ Beim erwähnten [[LUHN]]-Algorithmus alterniert die Gewichtung. Für ungerade $$
 
 #### andere Gewichtungen 
 #### 31
-DHL Paketnummern haben verschiedene Formate. Eines davon nutzt die Gewichtungen 3 und 1:
-Die Gewichte werden **von links nach rechts** angegeben: $${ G_n = 3 }$$, $${ G_{n-1} = 3 }$$ und wird dann wiederholt $${ G_{n-2} = 3 , G_{n-3} = 1 }$$.
-
+DHL [[Paketnummern|Paketeverfolgung]] haben verschiedene Formate. Bei der Berechnung der Prüfziffer für 20-stellige Nummern der Standardpakete (Beispiel `00340433836214454077`) werden die Ziffern mit 3 und 1 gewichtet. Die Gewichte werden **von links nach rechts** angegeben: $${ G_n = 3 }$$, $${ G_{n-1} = 3 }$$ und wird dann wiederholt $${ G_{n-2} = 3 , G_{n-3} = 1 }$$. Auch die 12-stellige Paketnummer der GLS wird so berechnet.
 
 #### 731
 Die Gewichte werden **von links nach rechts** angegeben: $${ G_n = 7 }$$, $${ G_{n-1} = 3 }$$, $${ G_{n-2} = 1}$$ und wird dann wiederholt $${ G_{n-3} = 7 , G_{n-4} = 3 , G_{n-5} = 1}$$.
