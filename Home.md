@@ -25,6 +25,7 @@ Kodierungen haben eine begrenzte Gültigkeit. Beispiele: Anfang der 90 Jahre ver
 ### [[MOD 10]]
 - [[IMO-Schiffsnummer]]n
 - US-Bankleitzahlen [[ABA RTN]]
+- [[Paketnummern|Paketeverfolgung]]
 - [[ESTLAND Käibemaksukohustuslase registreeri-misnumber|VATIN_EE]] ([[VATIN]])
 - [[UNGARN közösségi adószám|VATIN_HU]] ([[VATIN]])
 ### [[MOD 10/731|MOD 10#731]]
