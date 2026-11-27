@@ -11,8 +11,20 @@ DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedi
 * Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit 00340 beginnt. Für die Pfüfziffer wird ein `Modulus10_31CheckDigit` Verfahren genutzt
 * DHL-Express Nummern sind 10-stellig mit einem `Modulus7CheckDigit` Verfahren
 * eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich (?)
+
 #### Hermes
 #### DPD
+12–14 Ziffern für Pakete in Europa.
+
 #### GLS
 Die Trackingnummer bei GLS ist 12-stellig und nutzt ein ähnliches Verfahren wie DHL für ihe Standard-Pakete 
+
+#### FedEx
+In der Regel 12 Ziffern, gültig für Express- und Ground-Sendungen.
+
+#### USPS 
+Meist 20–22 Ziffern, für die meisten Inlandszustellungen in den USA.
 #### UPS
+Sendungsnummern beginnen mit „1Z“, sind 18 Zeichen lang
+
+Quelle: https://www.17track.net/de/tracking
