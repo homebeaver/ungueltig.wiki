@@ -30,5 +30,6 @@ Sendungsnummern beginnen mit „1Z“, sind 18 Zeichen lang
 
 #### Quellen
 - https://de.wikipedia.org/wiki/Sendungsverfolgung
+- https://www.paketda.de/firmenkunden/paket-pruefziffern.html
 - https://franken-magazin.de/blog/00340-paket
 - https://www.17track.net/de/tracking
