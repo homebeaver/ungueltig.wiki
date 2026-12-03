@@ -11,6 +11,8 @@ DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedi
 * eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich. In Polen sind die Allegro Kurier Paketnummern 11-stellig und beginnen mit `318`, die Pfüfziffer wird nach dem [[MOD-10#49]] Verfahren berechnet
 
 #### Hermes
+14-stellig: 09133131530724
+
 #### DPD
 12–14 Ziffern für Pakete in Europa.
 
