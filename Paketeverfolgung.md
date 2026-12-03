@@ -29,7 +29,7 @@ In der Regel 12 Ziffern, gültig für Express- und Ground-Sendungen.
 Meist 20–22 Ziffern, für die meisten Inlandszustellungen in den USA.
 
 #### UPS
-Sendungsnummern beginnen mit „1Z“, sind 18 Zeichen lang `1ZX3483A0477773054`
+Sendungsnummern beginnen mit „1Z“, sind 18 Zeichen lang, Beispiel [https://commons.wikimedia.org/wiki/File:Paketaufkleber_UPS_Polen-Deutschland_2017.png|1ZX3483A0477773054]
 
 #### Quellen
 - https://de.wikipedia.org/wiki/Sendungsverfolgung
