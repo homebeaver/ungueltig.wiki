@@ -4,8 +4,6 @@
 Logistikdienstleitster versehen ihre Pakete mit Trackingnummern zur Sendungsverfolgung. Im Gegensatz zu [Einschreibebriefen (UPU Standard)](https://de.wikipedia.org/wiki/S10_%28UPU_Standard%29) gibt es keinen internationalen Standard für die Trackingnummern.
 
 #### DHL
-siehe https://franken-magazin.de/blog/00340-paket
-
 DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedia.org/wiki/Deutsche_Bundespost) hervor. Je nach Sparte werden verschiedene Trackingnummern verwendet
 * für Briefe wird der internationale S10 UPU Standard verwendet
 * Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit `00340` beginnt. Für die Pfüfziffer wird das [[MOD-10#31]] Verfahren genutzt
@@ -24,7 +22,11 @@ In der Regel 12 Ziffern, gültig für Express- und Ground-Sendungen.
 
 #### USPS 
 Meist 20–22 Ziffern, für die meisten Inlandszustellungen in den USA.
+
 #### UPS
 Sendungsnummern beginnen mit „1Z“, sind 18 Zeichen lang
 
-Quelle: https://www.17track.net/de/tracking
+#### Quellen
+- https://de.wikipedia.org/wiki/Sendungsverfolgung
+- https://franken-magazin.de/blog/00340-paket
+- https://www.17track.net/de/tracking
