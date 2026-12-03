@@ -16,6 +16,8 @@ x1 | x2 | x3 |   | x4 | x5 | x6 |   | x7 | x8 | p
 
 Beispiel 112 547 35p, p==1
 
+Die erste Ziffer der SIN gibt in der Regel die Provinz an, in der sie registriert wurde – von dieser Systematik wird manchmal abgewichen.
+
 ```
 1	Atlantische Provinzen: Neufundland & Labrador [NF], Neuschottland [NS], Neubrunswick [NB], Prinz-Edward-Insel [PE]
 2	Québec [QC]
