@@ -13,8 +13,8 @@ DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedi
 * 12-stellige Hermes/DHL Nummern nutzen auch [[MOD-10#49]] 
 
 #### Hermes
-12-stellig: 186728204451 Hermes/DHL [[MOD-10#49]]
-14-stellig: 09133131530724 [[MOD-10#31]]
+- 12-stellig: 186728204451 Hermes/DHL [[MOD-10#49]]
+- 14-stellig: 09133131530724 [[MOD-10#31]]
 
 #### DPD
 12–14 Ziffern für Pakete in Europa.
