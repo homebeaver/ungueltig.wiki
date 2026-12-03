@@ -8,9 +8,9 @@ siehe https://franken-magazin.de/blog/00340-paket
 
 DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedia.org/wiki/Deutsche_Bundespost) hervor. Je nach Sparte werden verschiedene Trackingnummern verwendet
 * für Briefe wird der internationale S10 UPU Standard verwendet
-* Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit 00340 beginnt. Für die Pfüfziffer wird ein `Modulus10_31CheckDigit` Verfahren genutzt
+* Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit `00340` beginnt. Für die Pfüfziffer wird das [[MOD-10#31]] Verfahren genutzt
 * DHL-Express Nummern sind 10-stellig mit einem `Modulus7CheckDigit` Verfahren
-* eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich (?)
+* eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich. In Polen sind die Allegro Kurier Paketnummern 11-stellig und beginnen mit `318`, die Pfüfziffer wird nach dem [[MOD-10#49]] Verfahren berechnet
 
 #### Hermes
 #### DPD
