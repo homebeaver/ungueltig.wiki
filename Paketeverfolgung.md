@@ -6,7 +6,7 @@ Logistikdienstleitster versehen ihre Pakete mit Trackingnummern zur Sendungsverf
 #### DHL
 DHL ging durch Privatisierung aus der [Deutschen Bundespost](https://de.wikipedia.org/wiki/Deutsche_Bundespost) hervor. Je nach Sparte werden verschiedene Trackingnummern verwendet
 * für Briefe wird der internationale S10 UPU Standard verwendet
-* beginnend mit JJD (z.B. `JJD1410302937991` oder `JJD000390000912072393`)
+* beginnend mit [JJD](https://upload.wikimedia.org/wikipedia/commons/0/01/B5_Size_Package_of_Amazon.co.jp_Sended_to_Taiwan_20170414a.jpg) (z.B. `JJD1410302937991` oder `JJD000390000912072393`, wg. Lesbarkeit in Gruppen `(J)JD 0010 4999 9281 9266`)
 * Standard-Pakete in Deutschland haben eine 20-stellige Sendungsnummer, die mit `00340` beginnt. Für die Pfüfziffer wird das [[MOD-10#31]] Verfahren genutzt. Auch die 14-stellige Hermes/DHL Nummer nutzt dieses Verfahren  
 * DHL-Express Nummern sind 10-stellig mit einem `Modulus7CheckDigit` Verfahren
 * eCommerce-Pakete in anderen Ländern sind ganz unterschiedlich. In Polen sind die Allegro Kurier Paketnummern 11-stellig und beginnen mit `318`, die Pfüfziffer wird nach dem [[MOD-10#49]] Verfahren berechnet
